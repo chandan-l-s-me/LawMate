@@ -1,0 +1,26 @@
+[
+  {
+    "method": "duplicate_2x",
+    "slots": 150,
+    "relevant": 120,
+    "precision": 0.8,
+    "ndcg5": 0.7148954292299204,
+    "ordered_lists_identical_to_2x": 30
+  },
+  {
+    "method": "duplicate_5x",
+    "slots": 150,
+    "relevant": 120,
+    "precision": 0.8,
+    "ndcg5": 0.6962158276452098,
+    "ordered_lists_identical_to_2x": 8
+  },
+  {
+    "method": "duplicate_10x",
+    "slots": 150,
+    "relevant": 120,
+    "precision": 0.8,
+    "ndcg5": 0.7009086447633431,
+    "ordered_lists_identical_to_2x": 5
+  }
+]

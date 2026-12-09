@@ -1,0 +1,31 @@
+fir_code,fir_id,sections,category,kannada_chars,sign_ratio,least_cited_section,main_section_judgments,police_station,district,eligible
+F01,BengaluruDist_HosakotePS0002/2024,307 34 504,Murder / attempt to murder,1289,0.369,53,115,Hosakote PS,Bengaluru Dist,True
+F02,Gadag_BetageriExtentionPS0005/2023,143 147 149 307 323 504,Murder / attempt to murder,1292,0.398,11,192,Betageri Extention PS,Gadag,True
+F03,Chamarajanagar_BegurPS0050/2021,114 307 323 324 34 341 447 504 506,Murder / attempt to murder,1045,0.392,20,192,Begur PS,Chamarajanagar,True
+F04,Kolar_GownapalliPS0002/2023,498A,Cruelty / dowry,755,0.377,151,151,Gownapalli PS,Kolar,True
+F05,BengaluruDist_AnekalPS0023/2026,323 34 498A 504 506,Cruelty / dowry,5256,0.368,53,192,Anekal PS,Bengaluru Dist,True
+F06,Bagalkot_BagalkotWomenPS0009/2021,149 323 498A 504 506,Cruelty / dowry,537,0.361,53,192,Bagalkot Women PS,Bagalkot,True
+F07,Gadag_GajendragadPS0006/2026,323 324 326 354 504 506,Sexual offences against women,1108,0.375,36,192,Gajendragad PS,Gadag,True
+F08,Bidar_BidarSubUrbanPS0003/2024,324 34 354 447 504 506,Sexual offences against women,1889,0.37,20,151,Bidar Sub Urban PS,Bidar,True
+F09,Haveri_AdurPS0003/2024,143 147 148 149 323 324 354 504 506,Sexual offences against women,734,0.379,11,192,Adur PS,Haveri,True
+F10,DakshinaKannada_DKCENCrimePS0002/2024,417 420,Cheating / breach of trust,1316,0.392,22,158,DK CEN Crime PS,Dakshina Kannada,True
+F11,Ballari_BallariCENCrimePS0008/2024,420,Cheating / breach of trust,623,0.388,158,158,Ballari CEN Crime PS,Ballari,True
+F12,Bagalkot_BagalkotTownPS0001/2021,406 408,Cheating / breach of trust,712,0.371,5,136,Bagalkot Town PS,Bagalkot,True
+F13,Chamarajanagar_BegurPS0013/2021,406 408 409,Cheating / breach of trust,678,0.382,5,136,Begur PS,Chamarajanagar,True
+F14,Bidar_BagdalPS0004/2023,379,Theft / house-breaking / robbery,1115,0.37,49,49,Bagdal PS,Bidar,True
+F15,BelagaviCity_BagewadiPS0005/2023,379,Theft / house-breaking / robbery,437,0.378,49,49,Bagewadi PS,Belagavi City,True
+F16,BengaluruCity_AdugodiPS0005/2023,379,Theft / house-breaking / robbery,612,0.371,49,49,Adugodi PS,Bengaluru City,True
+F17,MangaluruCity_BajpePS0010/2023,380 454,Theft / house-breaking / robbery,750,0.373,7,26,Bajpe PS,Mangaluru City,True
+F18,Ballari_SirigeriPS0013/2022,380 454,Theft / house-breaking / robbery,605,0.372,7,26,Sirigeri PS,Ballari,True
+F19,Kalaburagi_AllandPS0010/2023,143 147 149 448 504 506,Rioting / unlawful assembly,1726,0.36,11,151,Alland PS,Kalaburagi,True
+F20,Bagalkot_BadamiPS0003/2024,109 143 149 341 353 504,Rioting / unlawful assembly,1411,0.385,11,53,Badami PS,Bagalkot,True
+F21,Mandya_BasaraluPS0003/2023,143 149 323 341 447 504 506,Rioting / unlawful assembly,1783,0.354,11,192,Basaralu PS,Mandya,True
+F22,Hassan_ChannarayapatnaTrafficPS0002/2024,279 337,Road accident,1851,0.37,54,93,Channarayapatna Traffic PS,Hassan,True
+F23,BengaluruDist_AnekalPS0042/2025,279 427,Road accident,1196,0.365,39,93,Anekal PS,Bengaluru Dist,True
+F24,Bidar_AuradPS0015/2021,279 337 338,Road accident,1672,0.368,45,93,Aurad PS,Bidar,True
+F25,Chickballapura_ChickballapuraRuralPS0002/2024,279,Road accident,1191,0.391,93,93,Chickballapura Rural PS,Chickballapura,True
+F26,Kalaburagi_AllandPS0005/2023,279 338,Road accident,1608,0.36,45,93,Alland PS,Kalaburagi,True
+F27,KGF_AndersonpetPS0002/2023,34 341 504 506,Hurt / intimidation,718,0.38,51,151,Andersonpet PS,K.G.F,True
+F28,DakshinaKannada_SubramanyaPS0002/2026,34 341 504 506,Hurt / intimidation,1191,0.38,51,151,Subramanya PS,Dakshina Kannada,True
+F29,Bidar_ChintakiPS0001/2024,323 324 34 504,Hurt / intimidation,1682,0.364,53,192,Chintaki PS,Bidar,True
+F30,MysuruCity_JayalakshmipuramPS0010/2026,323 447 504 506,Hurt / intimidation,805,0.385,20,192,Jayalakshmipuram PS,Mysuru City,True

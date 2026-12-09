@@ -1,0 +1,34 @@
+# Core data / numeric stack
+numpy
+pandas
+scipy
+scikit-learn
+
+# Plotting
+matplotlib
+seaborn
+
+# Progress bars
+tqdm
+
+# Retrieval / embeddings
+faiss-cpu
+sentence-transformers
+
+# Transformers / fine-tuning / evaluation
+torch
+transformers
+accelerate
+sentencepiece
+rouge-score
+bert-score
+
+# Apple Silicon (MLX) fine-tuning + inference — macOS only, requires Apple Silicon
+mlx-lm
+
+# Integrated app: the PDF case report (Kannada needs HarfBuzz text shaping)
+fpdf2
+uharfbuzz
+
+# YEARWISE-FIR/rebuild_with_district_ids.py writes the .xlsx copies
+openpyxl

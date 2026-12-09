@@ -1,0 +1,451 @@
+grader,,fir,category,variant,nDCG@5,P@5,MRR,Mean grade
+lawyer akhilesh,0,F01,Murder / attempt to murder,A,0.25898641704898984,0.0,0.0,0.8
+lawyer akhilesh,1,F01,Murder / attempt to murder,B,0.7525360009859925,0.2,0.5,1.4
+lawyer akhilesh,2,F01,Murder / attempt to murder,C,0.709304780717202,0.2,0.5,1.2
+lawyer akhilesh,3,F01,Murder / attempt to murder,D,1.0,0.2,1.0,1.4
+lawyer akhilesh,4,F01,Murder / attempt to murder,E,1.0,0.2,1.0,1.4
+lawyer akhilesh,5,F02,Murder / attempt to murder,A,0.2520733770000682,0.0,0.0,0.6
+lawyer akhilesh,6,F02,Murder / attempt to murder,B,0.5283833395762048,0.2,0.25,1.2
+lawyer akhilesh,7,F02,Murder / attempt to murder,C,0.34919158103765746,0.0,0.0,0.8
+lawyer akhilesh,8,F02,Murder / attempt to murder,D,0.524199035297559,0.2,0.5,1.0
+lawyer akhilesh,9,F02,Murder / attempt to murder,E,0.4969985426943843,0.4,0.25,1.2
+lawyer akhilesh,10,F03,Murder / attempt to murder,A,0.35682235891081954,0.6,0.3333333333333333,1.4
+lawyer akhilesh,11,F03,Murder / attempt to murder,B,0.0,0.0,0.0,0.0
+lawyer akhilesh,12,F03,Murder / attempt to murder,C,0.5289356463281709,0.6,0.5,1.6
+lawyer akhilesh,13,F03,Murder / attempt to murder,D,0.29659013738956924,0.4,0.3333333333333333,1.2
+lawyer akhilesh,14,F03,Murder / attempt to murder,E,0.2085483677963217,0.2,0.25,0.8
+lawyer akhilesh,15,F04,Hurt / intimidation,A,0.48917488780562396,0.2,0.3333333333333333,1.2
+lawyer akhilesh,16,F04,Hurt / intimidation,B,0.18583510924552366,0.2,0.3333333333333333,0.4
+lawyer akhilesh,17,F04,Hurt / intimidation,C,0.49358105331235463,0.4,0.5,1.2
+lawyer akhilesh,18,F04,Hurt / intimidation,D,0.25908325394994836,0.2,0.2,0.8
+lawyer akhilesh,19,F04,Hurt / intimidation,E,0.25908325394994836,0.2,0.2,0.8
+lawyer akhilesh,20,F05,Murder / attempt to murder,A,0.6423984527479734,0.2,0.25,1.0
+lawyer akhilesh,21,F05,Murder / attempt to murder,B,0.5088013258915567,0.0,0.0,0.8
+lawyer akhilesh,22,F05,Murder / attempt to murder,C,0.5958337834156117,0.0,0.0,1.0
+lawyer akhilesh,23,F05,Murder / attempt to murder,D,0.5958337834156117,0.0,0.0,1.0
+lawyer akhilesh,24,F05,Murder / attempt to murder,E,0.3295833540079424,0.0,0.0,0.4
+lawyer akhilesh,25,F06,Hurt / intimidation,A,0.14606834984270645,0.0,0.0,0.2
+lawyer akhilesh,26,F06,Hurt / intimidation,B,0.4912596920895758,0.0,0.0,0.6
+lawyer akhilesh,27,F06,Hurt / intimidation,C,0.4703652827859579,0.0,0.0,0.4
+lawyer akhilesh,28,F06,Hurt / intimidation,D,0.5531464700081437,0.0,0.0,0.4
+lawyer akhilesh,29,F06,Hurt / intimidation,E,0.48522855511632257,0.0,0.0,0.4
+lawyer akhilesh,30,F07,Murder / attempt to murder,A,0.5993516528688179,0.2,0.2,1.2
+lawyer akhilesh,31,F07,Murder / attempt to murder,B,0.23323426801486458,0.0,0.0,0.6
+lawyer akhilesh,32,F07,Murder / attempt to murder,C,0.6357901029964336,0.2,0.3333333333333333,1.2
+lawyer akhilesh,33,F07,Murder / attempt to murder,D,0.6357901029964336,0.2,0.3333333333333333,1.2
+lawyer akhilesh,34,F07,Murder / attempt to murder,E,0.0,0.0,0.0,0.0
+lawyer akhilesh,35,F08,Murder / attempt to murder,A,0.582592898102022,0.2,0.3333333333333333,1.4
+lawyer akhilesh,36,F08,Murder / attempt to murder,B,0.037888416748190164,0.0,0.0,0.2
+lawyer akhilesh,37,F08,Murder / attempt to murder,C,0.24485034126441743,0.2,0.3333333333333333,0.6
+lawyer akhilesh,38,F08,Murder / attempt to murder,D,0.14691020475865046,0.0,0.0,0.4
+lawyer akhilesh,39,F08,Murder / attempt to murder,E,0.09794013650576697,0.0,0.0,0.2
+lawyer akhilesh,40,F09,Murder / attempt to murder,A,0.4524425241649567,0.2,0.25,1.0
+lawyer akhilesh,41,F09,Murder / attempt to murder,B,0.6156633900822389,0.2,0.5,1.0
+lawyer akhilesh,42,F09,Murder / attempt to murder,C,0.3942566020074922,0.0,0.0,0.8
+lawyer akhilesh,43,F09,Murder / attempt to murder,D,0.3942566020074922,0.0,0.0,0.8
+lawyer akhilesh,44,F09,Murder / attempt to murder,E,0.41247582707130004,0.0,0.0,0.8
+lawyer akhilesh,45,F10,Murder / attempt to murder,A,0.44523949530276624,0.2,0.5,1.0
+lawyer akhilesh,46,F10,Murder / attempt to murder,B,0.0,0.0,0.0,0.0
+lawyer akhilesh,47,F10,Murder / attempt to murder,C,0.8420809200104147,0.6,0.5,1.6
+lawyer akhilesh,48,F10,Murder / attempt to murder,D,0.7884282553641707,0.6,0.5,1.4
+lawyer akhilesh,49,F10,Murder / attempt to murder,E,0.5451460277895953,0.2,1.0,0.8
+lawyer akhilesh,50,F11,Murder / attempt to murder,A,0.2926628205020227,0.0,0.0,0.6
+lawyer akhilesh,51,F11,Murder / attempt to murder,B,0.6540093280602414,0.2,1.0,0.8
+lawyer akhilesh,52,F11,Murder / attempt to murder,C,0.2443968904342892,0.0,0.0,0.6
+lawyer akhilesh,53,F11,Murder / attempt to murder,D,0.49775787136334837,0.2,0.2,1.0
+lawyer akhilesh,54,F11,Murder / attempt to murder,E,0.6086067874378557,0.2,0.5,1.0
+lawyer akhilesh,55,F12,Murder / attempt to murder,A,0.871410280887656,0.8,1.0,2.2
+lawyer akhilesh,56,F12,Murder / attempt to murder,B,0.23173817286895723,0.2,0.3333333333333333,1.0
+lawyer akhilesh,57,F12,Murder / attempt to murder,C,0.4691439530344239,0.6,1.0,1.6
+lawyer akhilesh,58,F12,Murder / attempt to murder,D,0.4430847507670853,0.6,1.0,1.6
+lawyer akhilesh,59,F12,Murder / attempt to murder,E,0.08572588352041959,0.0,0.0,0.6
+lawyer akhilesh,60,F13,Cheating / breach of trust,A,0.6283297815089526,0.4,0.5,1.4
+lawyer akhilesh,61,F13,Cheating / breach of trust,B,0.3716702184910473,0.2,1.0,0.4
+lawyer akhilesh,62,F13,Cheating / breach of trust,C,0.8141648907544762,0.6,1.0,1.4
+lawyer akhilesh,63,F13,Cheating / breach of trust,D,0.6890278110034098,0.4,1.0,1.2
+lawyer akhilesh,64,F13,Cheating / breach of trust,E,0.6890278110034098,0.4,1.0,1.2
+lawyer akhilesh,65,F14,Theft / house-breaking / robbery,A,0.0,0.0,0.0,0.0
+lawyer akhilesh,66,F14,Theft / house-breaking / robbery,B,0.41618115554873086,0.0,0.0,0.4
+lawyer akhilesh,67,F14,Theft / house-breaking / robbery,C,0.0,0.0,0.0,0.0
+lawyer akhilesh,68,F14,Theft / house-breaking / robbery,D,0.9674679834891693,0.0,0.0,0.6
+lawyer akhilesh,69,F14,Theft / house-breaking / robbery,E,0.9674679834891693,0.0,0.0,0.6
+lawyer akhilesh,70,F15,Cheating / breach of trust,A,0.3937506751234175,0.0,0.0,0.8
+lawyer akhilesh,71,F15,Cheating / breach of trust,B,0.5845838454394389,0.2,0.5,0.6
+lawyer akhilesh,72,F15,Cheating / breach of trust,C,0.6704166459920575,0.2,0.3333333333333333,1.0
+lawyer akhilesh,73,F15,Cheating / breach of trust,D,0.6704166459920575,0.2,0.3333333333333333,1.0
+lawyer akhilesh,74,F15,Cheating / breach of trust,E,0.28911556581624914,0.0,0.0,0.4
+lawyer akhilesh,75,F16,Cheating / breach of trust,A,0.1117510832552397,0.0,0.0,0.2
+lawyer akhilesh,76,F16,Cheating / breach of trust,B,0.8381331244142978,0.2,1.0,0.8
+lawyer akhilesh,77,F16,Cheating / breach of trust,C,0.2157551967801994,0.0,0.0,0.6
+lawyer akhilesh,78,F16,Cheating / breach of trust,D,0.21085784515165001,0.0,0.0,0.6
+lawyer akhilesh,79,F16,Cheating / breach of trust,E,0.44865108653661845,0.2,0.25,0.8
+lawyer akhilesh,80,F17,Cheating / breach of trust,A,0.25145349307867243,0.0,0.0,0.6
+lawyer akhilesh,81,F17,Cheating / breach of trust,B,0.08051116699631379,0.0,0.0,0.2
+lawyer akhilesh,82,F17,Cheating / breach of trust,C,0.5846607834833523,0.2,1.0,0.6
+lawyer akhilesh,83,F17,Cheating / breach of trust,D,0.5846607834833523,0.2,1.0,0.6
+lawyer akhilesh,84,F17,Cheating / breach of trust,E,0.5894316607790868,0.4,0.3333333333333333,1.0
+lawyer akhilesh,85,F18,Cheating / breach of trust,A,0.0,0.0,0.0,0.0
+lawyer akhilesh,86,F18,Cheating / breach of trust,B,0.0,0.0,0.0,0.0
+lawyer akhilesh,87,F18,Cheating / breach of trust,C,0.0,0.0,0.0,0.0
+lawyer akhilesh,88,F18,Cheating / breach of trust,D,0.0,0.0,0.0,0.0
+lawyer akhilesh,89,F18,Cheating / breach of trust,E,0.5012658353418871,0.0,0.0,0.4
+lawyer akhilesh,90,F19,Other / none stated,A,0.0,0.0,0.0,
+lawyer akhilesh,91,F19,Other / none stated,B,0.9250256699929476,1.0,1.0,2.8
+lawyer akhilesh,92,F19,Other / none stated,C,0.9250256699929476,1.0,1.0,2.8
+lawyer akhilesh,93,F19,Other / none stated,D,0.3391602052736161,0.2,1.0,0.6
+lawyer akhilesh,94,F19,Other / none stated,E,0.3391602052736161,0.2,1.0,0.6
+lawyer akhilesh,95,F20,Cheating / breach of trust,A,0.749792720701011,0.2,0.5,1.0
+lawyer akhilesh,96,F20,Cheating / breach of trust,B,0.2802595260297114,0.0,0.0,0.4
+lawyer akhilesh,97,F20,Cheating / breach of trust,C,0.3067182175993625,0.0,0.0,0.6
+lawyer akhilesh,98,F20,Cheating / breach of trust,D,0.2145327032398032,0.0,0.0,0.4
+lawyer akhilesh,99,F20,Cheating / breach of trust,E,0.17921797188361427,0.0,0.0,0.4
+lawyer akhilesh,100,F21,Other / none stated,A,0.0,0.0,0.0,
+lawyer akhilesh,101,F21,Other / none stated,B,0.99273940647578,0.8,1.0,2.0
+lawyer akhilesh,102,F21,Other / none stated,C,0.99273940647578,0.8,1.0,2.0
+lawyer akhilesh,103,F21,Other / none stated,D,0.035676629324581606,0.0,0.0,0.2
+lawyer akhilesh,104,F21,Other / none stated,E,0.035676629324581606,0.0,0.0,0.2
+lawyer akhilesh,105,F22,Hurt / intimidation,A,0.0,0.0,0.0,0.0
+lawyer akhilesh,106,F22,Hurt / intimidation,B,1.0,0.8,1.0,1.8
+lawyer akhilesh,107,F22,Hurt / intimidation,C,0.0,0.0,0.0,0.0
+lawyer akhilesh,108,F22,Hurt / intimidation,D,0.0,0.0,0.0,0.0
+lawyer akhilesh,109,F22,Hurt / intimidation,E,0.0,0.0,0.0,0.0
+lawyer akhilesh,110,F23,Cheating / breach of trust,A,0.597444165018431,0.2,0.5,1.0
+lawyer akhilesh,111,F23,Cheating / breach of trust,B,0.5993516528688179,0.2,0.2,1.2
+lawyer akhilesh,112,F23,Cheating / breach of trust,C,0.6469527254158582,0.2,1.0,0.8
+lawyer akhilesh,113,F23,Cheating / breach of trust,D,0.44758445344522807,0.2,0.5,0.8
+lawyer akhilesh,114,F23,Cheating / breach of trust,E,0.44758445344522807,0.2,0.5,0.8
+lawyer akhilesh,115,F24,Cruelty / dowry,A,0.26168785390770666,0.0,0.0,0.6
+lawyer akhilesh,116,F24,Cruelty / dowry,B,0.06934506308715421,0.0,0.0,0.2
+lawyer akhilesh,117,F24,Cruelty / dowry,C,0.9807710461847231,0.6,1.0,1.6
+lawyer akhilesh,118,F24,Cruelty / dowry,D,1.0,0.6,1.0,1.6
+lawyer akhilesh,119,F24,Cruelty / dowry,E,0.946347335353756,0.6,1.0,1.4
+lawyer akhilesh,120,F25,Sexual offences against women,A,0.0,0.0,0.0,0.0
+lawyer akhilesh,121,F25,Sexual offences against women,B,0.3340480551035236,0.2,0.25,1.0
+lawyer akhilesh,122,F25,Sexual offences against women,C,0.035676629324581606,0.0,0.0,0.2
+lawyer akhilesh,123,F25,Sexual offences against women,D,0.7361741602193128,0.4,1.0,1.2
+lawyer akhilesh,124,F25,Sexual offences against women,E,0.9679536674375284,0.8,1.0,1.8
+lawyer akhilesh,125,F26,Cruelty / dowry,A,0.8063537385882463,0.6,1.0,1.8
+lawyer akhilesh,126,F26,Cruelty / dowry,B,0.0770959133043958,0.0,0.0,0.4
+lawyer akhilesh,127,F26,Cruelty / dowry,C,0.7225316360185615,0.6,1.0,1.8
+lawyer akhilesh,128,F26,Cruelty / dowry,D,0.7225316360185615,0.6,1.0,1.8
+lawyer akhilesh,129,F26,Cruelty / dowry,E,0.3389120469110673,0.4,0.3333333333333333,1.2
+lawyer akhilesh,130,F27,Murder / attempt to murder,A,0.8090683751073771,1.0,1.0,2.2
+lawyer akhilesh,131,F27,Murder / attempt to murder,B,0.030116110760625148,0.0,0.0,0.2
+lawyer akhilesh,132,F27,Murder / attempt to murder,C,0.29765305546371446,0.4,0.5,1.0
+lawyer akhilesh,133,F27,Murder / attempt to murder,D,0.29765305546371446,0.4,0.5,1.0
+lawyer akhilesh,134,F27,Murder / attempt to murder,E,0.0,0.0,0.0,0.0
+lawyer akhilesh,135,F28,Cheating / breach of trust,A,0.0,0.0,0.0,0.0
+lawyer akhilesh,136,F28,Cheating / breach of trust,B,0.31363437796487775,0.0,0.0,0.4
+lawyer akhilesh,137,F28,Cheating / breach of trust,C,0.0,0.0,0.0,0.0
+lawyer akhilesh,138,F28,Cheating / breach of trust,D,0.35753408824606947,0.0,0.0,0.4
+lawyer akhilesh,139,F28,Cheating / breach of trust,E,0.6863656220351223,0.2,0.3333333333333333,0.8
+lawyer akhilesh,140,F29,Theft / house-breaking / robbery,A,1.0,0.2,1.0,1.0
+lawyer akhilesh,141,F29,Theft / house-breaking / robbery,B,0.0,0.0,0.0,0.0
+lawyer akhilesh,142,F29,Theft / house-breaking / robbery,C,0.3288315337890528,0.0,0.0,0.4
+lawyer akhilesh,143,F29,Theft / house-breaking / robbery,D,0.31363437796487775,0.0,0.0,0.4
+lawyer akhilesh,144,F29,Theft / house-breaking / robbery,E,0.21922102252603518,0.0,0.0,0.2
+lawyer akhilesh,145,F30,Theft / house-breaking / robbery,A,0.0,0.0,0.0,0.0
+lawyer akhilesh,146,F30,Theft / house-breaking / robbery,B,0.5952621370614727,0.4,1.0,0.8
+lawyer akhilesh,147,F30,Theft / house-breaking / robbery,C,0.7652619595605827,0.4,1.0,1.2
+lawyer akhilesh,148,F30,Theft / house-breaking / robbery,D,0.7652619595605827,0.4,1.0,1.2
+lawyer akhilesh,149,F30,Theft / house-breaking / robbery,E,0.7652619595605827,0.4,1.0,1.2
+lawyer chinnappa,0,F01,Murder / attempt to murder,A,0.5755300860350051,1.0,1.0,2.0
+lawyer chinnappa,1,F01,Murder / attempt to murder,B,0.6421390127785805,0.8,1.0,1.8
+lawyer chinnappa,2,F01,Murder / attempt to murder,C,0.7397374638389677,1.0,1.0,2.2
+lawyer chinnappa,3,F01,Murder / attempt to murder,D,0.9478815954653227,1.0,1.0,2.4
+lawyer chinnappa,4,F01,Murder / attempt to murder,E,0.9478815954653227,1.0,1.0,2.4
+lawyer chinnappa,5,F02,Murder / attempt to murder,A,0.5289635809537698,0.4,1.0,1.0
+lawyer chinnappa,6,F02,Murder / attempt to murder,B,0.6608397947263838,0.8,0.5,1.6
+lawyer chinnappa,7,F02,Murder / attempt to murder,C,1.0,1.0,1.0,2.0
+lawyer chinnappa,8,F02,Murder / attempt to murder,D,0.8539316501572934,0.8,1.0,1.6
+lawyer chinnappa,9,F02,Murder / attempt to murder,E,0.42080338500822784,0.4,0.3333333333333333,1.2
+lawyer chinnappa,10,F03,Murder / attempt to murder,A,0.6886039320648765,1.0,1.0,2.0
+lawyer chinnappa,11,F03,Murder / attempt to murder,B,0.0,0.0,0.0,0.0
+lawyer chinnappa,12,F03,Murder / attempt to murder,C,0.8227149188007639,1.0,1.0,2.2
+lawyer chinnappa,13,F03,Murder / attempt to murder,D,0.6886039320648765,1.0,1.0,2.0
+lawyer chinnappa,14,F03,Murder / attempt to murder,E,0.5412521487608051,0.8,1.0,1.6
+lawyer chinnappa,15,F04,Hurt / intimidation,A,0.8227149188007639,1.0,1.0,2.2
+lawyer chinnappa,16,F04,Hurt / intimidation,B,0.03892450849189045,0.0,0.0,0.2
+lawyer chinnappa,17,F04,Hurt / intimidation,C,0.6886039320648765,1.0,1.0,2.0
+lawyer chinnappa,18,F04,Hurt / intimidation,D,0.5412521487608051,0.8,1.0,1.6
+lawyer chinnappa,19,F04,Hurt / intimidation,E,0.5412521487608051,0.8,1.0,1.6
+lawyer chinnappa,20,F05,Murder / attempt to murder,A,1.0,1.0,1.0,2.0
+lawyer chinnappa,21,F05,Murder / attempt to murder,B,0.5147714448836773,0.6,0.5,1.2
+lawyer chinnappa,22,F05,Murder / attempt to murder,C,1.0,1.0,1.0,2.0
+lawyer chinnappa,23,F05,Murder / attempt to murder,D,1.0,1.0,1.0,2.0
+lawyer chinnappa,24,F05,Murder / attempt to murder,E,0.3956869061525521,0.2,1.0,0.6
+lawyer chinnappa,25,F06,Hurt / intimidation,A,1.0,1.0,1.0,2.0
+lawyer chinnappa,26,F06,Hurt / intimidation,B,0.8304198973631919,0.8,1.0,1.6
+lawyer chinnappa,27,F06,Hurt / intimidation,C,1.0,1.0,1.0,2.0
+lawyer chinnappa,28,F06,Hurt / intimidation,D,1.0,1.0,1.0,2.0
+lawyer chinnappa,29,F06,Hurt / intimidation,E,1.0,1.0,1.0,2.0
+lawyer chinnappa,30,F07,Murder / attempt to murder,A,1.0,1.0,1.0,2.0
+lawyer chinnappa,31,F07,Murder / attempt to murder,B,0.49125969208957576,0.6,0.5,1.2
+lawyer chinnappa,32,F07,Murder / attempt to murder,C,1.0,1.0,1.0,2.0
+lawyer chinnappa,33,F07,Murder / attempt to murder,D,1.0,1.0,1.0,2.0
+lawyer chinnappa,34,F07,Murder / attempt to murder,E,0.0,0.0,0.0,0.0
+lawyer chinnappa,35,F08,Murder / attempt to murder,A,0.6244065393518927,1.0,1.0,2.2
+lawyer chinnappa,36,F08,Murder / attempt to murder,B,0.1922321883021267,0.2,0.2,0.8
+lawyer chinnappa,37,F08,Murder / attempt to murder,C,0.525699757694747,0.4,1.0,1.2
+lawyer chinnappa,38,F08,Murder / attempt to murder,D,0.6408467957034722,0.4,1.0,1.4
+lawyer chinnappa,39,F08,Murder / attempt to murder,E,0.43933947918820293,0.2,1.0,0.8
+lawyer chinnappa,40,F09,Murder / attempt to murder,A,0.6886039320648765,1.0,1.0,2.0
+lawyer chinnappa,41,F09,Murder / attempt to murder,B,0.5982555997830009,0.8,1.0,1.6
+lawyer chinnappa,42,F09,Murder / attempt to murder,C,1.0,1.0,1.0,2.2
+lawyer chinnappa,43,F09,Murder / attempt to murder,D,1.0,1.0,1.0,2.2
+lawyer chinnappa,44,F09,Murder / attempt to murder,E,0.8227149188007639,1.0,1.0,2.2
+lawyer chinnappa,45,F10,Murder / attempt to murder,A,1.0,1.0,1.0,2.0
+lawyer chinnappa,46,F10,Murder / attempt to murder,B,0.0,0.0,0.0,0.0
+lawyer chinnappa,47,F10,Murder / attempt to murder,C,1.0,1.0,1.0,2.0
+lawyer chinnappa,48,F10,Murder / attempt to murder,D,0.8687949224876581,0.8,1.0,1.6
+lawyer chinnappa,49,F10,Murder / attempt to murder,E,0.7860137352654724,0.8,1.0,1.6
+lawyer chinnappa,50,F11,Murder / attempt to murder,A,0.48522855511632257,0.4,1.0,0.8
+lawyer chinnappa,51,F11,Murder / attempt to murder,B,0.541694037697467,0.4,1.0,1.0
+lawyer chinnappa,52,F11,Murder / attempt to murder,C,1.0,1.0,1.0,2.0
+lawyer chinnappa,53,F11,Murder / attempt to murder,D,0.7738931964842558,0.8,0.5,1.8
+lawyer chinnappa,54,F11,Murder / attempt to murder,E,0.6312356866612375,0.6,0.3333333333333333,1.6
+lawyer chinnappa,55,F12,Murder / attempt to murder,A,0.8357926221960373,1.0,1.0,2.2
+lawyer chinnappa,56,F12,Murder / attempt to murder,B,0.6235576652135398,0.8,1.0,2.0
+lawyer chinnappa,57,F12,Murder / attempt to murder,C,0.5755300860350051,1.0,1.0,2.0
+lawyer chinnappa,58,F12,Murder / attempt to murder,D,0.5755300860350051,1.0,1.0,2.0
+lawyer chinnappa,59,F12,Murder / attempt to murder,E,0.32224328460151686,0.6,0.3333333333333333,1.4
+lawyer chinnappa,60,F13,Cheating / breach of trust,A,0.6084417613470554,1.0,1.0,2.2
+lawyer chinnappa,61,F13,Cheating / breach of trust,B,0.32876313793626144,0.4,1.0,1.2
+lawyer chinnappa,62,F13,Cheating / breach of trust,C,0.9278257471613418,1.0,1.0,2.6
+lawyer chinnappa,63,F13,Cheating / breach of trust,D,0.8387358373645061,1.0,1.0,2.4
+lawyer chinnappa,64,F13,Cheating / breach of trust,E,0.7235887993557807,1.0,1.0,2.4
+lawyer chinnappa,65,F14,Theft / house-breaking / robbery,A,0.0,0.0,0.0,0.0
+lawyer chinnappa,66,F14,Theft / house-breaking / robbery,B,0.20712185775754677,0.4,0.3333333333333333,0.8
+lawyer chinnappa,67,F14,Theft / house-breaking / robbery,C,0.0,0.0,0.0,0.0
+lawyer chinnappa,68,F14,Theft / house-breaking / robbery,D,0.8090683751073771,1.0,1.0,2.2
+lawyer chinnappa,69,F14,Theft / house-breaking / robbery,E,0.8090683751073771,1.0,1.0,2.2
+lawyer chinnappa,70,F15,Cheating / breach of trust,A,1.0,1.0,1.0,2.0
+lawyer chinnappa,71,F15,Cheating / breach of trust,B,0.5531464700081437,0.4,1.0,0.8
+lawyer chinnappa,72,F15,Cheating / breach of trust,C,1.0,1.0,1.0,2.0
+lawyer chinnappa,73,F15,Cheating / breach of trust,D,1.0,1.0,1.0,2.0
+lawyer chinnappa,74,F15,Cheating / breach of trust,E,1.0,1.0,1.0,2.0
+lawyer chinnappa,75,F16,Cheating / breach of trust,A,1.0,1.0,1.0,2.0
+lawyer chinnappa,76,F16,Cheating / breach of trust,B,0.4966197691292076,0.4,0.5,1.0
+lawyer chinnappa,77,F16,Cheating / breach of trust,C,1.0,1.0,1.0,2.0
+lawyer chinnappa,78,F16,Cheating / breach of trust,D,1.0,1.0,1.0,2.0
+lawyer chinnappa,79,F16,Cheating / breach of trust,E,0.9026211001048622,0.8,1.0,1.8
+lawyer chinnappa,80,F17,Cheating / breach of trust,A,0.6886039320648765,1.0,1.0,2.0
+lawyer chinnappa,81,F17,Cheating / breach of trust,B,0.11677352547567134,0.2,0.3333333333333333,0.4
+lawyer chinnappa,82,F17,Cheating / breach of trust,C,0.6886039320648765,1.0,1.0,2.0
+lawyer chinnappa,83,F17,Cheating / breach of trust,D,0.6886039320648765,1.0,1.0,2.0
+lawyer chinnappa,84,F17,Cheating / breach of trust,E,0.8443019660324382,1.0,1.0,2.2
+lawyer chinnappa,85,F18,Cheating / breach of trust,A,1.0,1.0,1.0,2.0
+lawyer chinnappa,86,F18,Cheating / breach of trust,B,0.2591217516005785,0.2,0.25,0.6
+lawyer chinnappa,87,F18,Cheating / breach of trust,C,0.9026211001048622,0.8,1.0,1.8
+lawyer chinnappa,88,F18,Cheating / breach of trust,D,0.9026211001048622,0.8,1.0,1.8
+lawyer chinnappa,89,F18,Cheating / breach of trust,E,1.0,1.0,1.0,2.0
+lawyer chinnappa,90,F19,Other / none stated,A,0.0,0.0,0.0,
+lawyer chinnappa,91,F19,Other / none stated,B,1.0,1.0,1.0,3.0
+lawyer chinnappa,92,F19,Other / none stated,C,1.0,1.0,1.0,3.0
+lawyer chinnappa,93,F19,Other / none stated,D,0.3939554006123783,0.2,1.0,1.0
+lawyer chinnappa,94,F19,Other / none stated,E,0.3939554006123783,0.2,1.0,1.0
+lawyer chinnappa,95,F20,Cheating / breach of trust,A,0.5755300860350051,1.0,1.0,2.0
+lawyer chinnappa,96,F20,Cheating / breach of trust,B,0.49454819775453057,0.6,1.0,1.4
+lawyer chinnappa,97,F20,Cheating / breach of trust,C,0.7056613541155212,1.0,1.0,2.2
+lawyer chinnappa,98,F20,Cheating / breach of trust,D,0.6876190593042905,1.0,1.0,2.2
+lawyer chinnappa,99,F20,Cheating / breach of trust,E,0.4914633560830409,0.8,1.0,1.6
+lawyer chinnappa,100,F21,Other / none stated,A,0.0,0.0,0.0,
+lawyer chinnappa,101,F21,Other / none stated,B,0.6762133787668818,1.0,1.0,2.2
+lawyer chinnappa,102,F21,Other / none stated,C,0.6762133787668818,1.0,1.0,2.2
+lawyer chinnappa,103,F21,Other / none stated,D,0.2863921604444767,0.2,0.25,1.0
+lawyer chinnappa,104,F21,Other / none stated,E,0.2863921604444767,0.2,0.25,1.0
+lawyer chinnappa,105,F22,Hurt / intimidation,A,0.4285714285714286,1.0,1.0,2.0
+lawyer chinnappa,106,F22,Hurt / intimidation,B,1.0,1.0,1.0,3.0
+lawyer chinnappa,107,F22,Hurt / intimidation,C,0.4285714285714286,1.0,1.0,2.0
+lawyer chinnappa,108,F22,Hurt / intimidation,D,0.4285714285714286,1.0,1.0,2.0
+lawyer chinnappa,109,F22,Hurt / intimidation,E,0.4285714285714286,1.0,1.0,2.0
+lawyer chinnappa,110,F23,Cheating / breach of trust,A,0.5092595013431674,1.0,1.0,2.0
+lawyer chinnappa,111,F23,Cheating / breach of trust,B,0.753741145977712,1.0,1.0,2.4
+lawyer chinnappa,112,F23,Cheating / breach of trust,C,0.6545588859738241,1.0,1.0,2.2
+lawyer chinnappa,113,F23,Cheating / breach of trust,D,0.6244065393518927,1.0,1.0,2.2
+lawyer chinnappa,114,F23,Cheating / breach of trust,E,0.6244065393518927,1.0,1.0,2.2
+lawyer chinnappa,115,F24,Cruelty / dowry,A,0.5954962245947353,1.0,1.0,2.2
+lawyer chinnappa,116,F24,Cruelty / dowry,B,0.30337783155394854,0.4,0.3333333333333333,1.2
+lawyer chinnappa,117,F24,Cruelty / dowry,C,0.7813043068729542,1.0,1.0,2.6
+lawyer chinnappa,118,F24,Cruelty / dowry,D,0.7667800750091858,1.0,1.0,2.6
+lawyer chinnappa,119,F24,Cruelty / dowry,E,0.6857289945482251,1.0,1.0,2.4
+lawyer chinnappa,120,F25,Sexual offences against women,A,0.022272477449208933,0.0,0.0,0.2
+lawyer chinnappa,121,F25,Sexual offences against women,B,0.3790362900234764,0.6,1.0,1.6
+lawyer chinnappa,122,F25,Sexual offences against women,C,0.24710725201600406,0.4,1.0,0.8
+lawyer chinnappa,123,F25,Sexual offences against women,D,0.5500198443489768,0.8,1.0,1.8
+lawyer chinnappa,124,F25,Sexual offences against women,E,0.8688881839864374,1.0,1.0,2.6
+lawyer chinnappa,125,F26,Cruelty / dowry,A,0.9165323715184533,1.0,1.0,2.8
+lawyer chinnappa,126,F26,Cruelty / dowry,B,0.13527790820550623,0.4,0.3333333333333333,0.8
+lawyer chinnappa,127,F26,Cruelty / dowry,C,0.7942545059558663,1.0,1.0,2.6
+lawyer chinnappa,128,F26,Cruelty / dowry,D,0.7942545059558663,1.0,1.0,2.6
+lawyer chinnappa,129,F26,Cruelty / dowry,E,0.5087402751990023,0.8,1.0,2.0
+lawyer chinnappa,130,F27,Murder / attempt to murder,A,0.7436487957706598,1.0,1.0,2.4
+lawyer chinnappa,131,F27,Murder / attempt to murder,B,0.362223114024923,0.6,1.0,1.4
+lawyer chinnappa,132,F27,Murder / attempt to murder,C,0.7697059239825494,1.0,1.0,2.4
+lawyer chinnappa,133,F27,Murder / attempt to murder,D,0.7697059239825494,1.0,1.0,2.4
+lawyer chinnappa,134,F27,Murder / attempt to murder,E,0.0668174323476268,0.2,0.2,0.4
+lawyer chinnappa,135,F28,Cheating / breach of trust,A,0.0,0.0,0.0,0.0
+lawyer chinnappa,136,F28,Cheating / breach of trust,B,0.0,0.0,0.0,0.0
+lawyer chinnappa,137,F28,Cheating / breach of trust,C,0.0,0.0,0.0,0.0
+lawyer chinnappa,138,F28,Cheating / breach of trust,D,0.6131471927654584,0.2,1.0,0.4
+lawyer chinnappa,139,F28,Cheating / breach of trust,E,0.9197207891481876,0.4,1.0,0.8
+lawyer chinnappa,140,F29,Theft / house-breaking / robbery,A,1.0,1.0,1.0,3.0
+lawyer chinnappa,141,F29,Theft / house-breaking / robbery,B,0.04845145789623087,0.0,0.0,0.2
+lawyer chinnappa,142,F29,Theft / house-breaking / robbery,C,0.539309774301071,0.4,1.0,1.4
+lawyer chinnappa,143,F29,Theft / house-breaking / robbery,D,0.5157980215069693,0.4,1.0,1.4
+lawyer chinnappa,144,F29,Theft / house-breaking / robbery,E,0.3697296716642629,0.2,1.0,0.8
+lawyer chinnappa,145,F30,Theft / house-breaking / robbery,A,1.0,1.0,1.0,2.0
+lawyer chinnappa,146,F30,Theft / house-breaking / robbery,B,0.33916020527361607,0.2,1.0,0.4
+lawyer chinnappa,147,F30,Theft / house-breaking / robbery,C,1.0,1.0,1.0,2.0
+lawyer chinnappa,148,F30,Theft / house-breaking / robbery,D,1.0,1.0,1.0,2.0
+lawyer chinnappa,149,F30,Theft / house-breaking / robbery,E,1.0,1.0,1.0,2.0
+Consensus,0,F01,Murder / attempt to murder,A,0.43076015892323966,0.0,0.0,1.4
+Consensus,1,F01,Murder / attempt to murder,B,0.70314800106015,0.2,0.5,1.6
+Consensus,2,F01,Murder / attempt to murder,C,0.7373573809673621,0.2,0.5,1.7
+Consensus,3,F01,Murder / attempt to murder,D,0.9792412446246715,0.2,1.0,1.9
+Consensus,4,F01,Murder / attempt to murder,E,0.9792412446246715,0.2,1.0,1.9
+Consensus,5,F02,Murder / attempt to murder,A,0.41123317609540516,0.0,0.0,0.8
+Consensus,6,F02,Murder / attempt to murder,B,0.6137391719191403,0.2,0.25,1.4
+Consensus,7,F02,Murder / attempt to murder,C,0.6894548547054397,0.0,0.0,1.4
+Consensus,8,F02,Murder / attempt to murder,D,0.7317052326266571,0.2,0.5,1.3
+Consensus,9,F02,Murder / attempt to murder,E,0.47839772389921126,0.2,0.2,1.2
+Consensus,10,F03,Murder / attempt to murder,A,0.47536144728420554,0.6,0.3333333333333333,1.7
+Consensus,11,F03,Murder / attempt to murder,B,0.0,0.0,0.0,0.0
+Consensus,12,F03,Murder / attempt to murder,C,0.6317336663579143,0.6,0.5,1.9
+Consensus,13,F03,Murder / attempt to murder,D,0.4400782288089178,0.4,0.3333333333333333,1.6
+Consensus,14,F03,Murder / attempt to murder,E,0.33691411663836557,0.2,0.25,1.2
+Consensus,15,F04,Hurt / intimidation,A,0.7723166518643036,0.2,0.3333333333333333,1.7
+Consensus,16,F04,Hurt / intimidation,B,0.10893673759851859,0.0,0.0,0.3
+Consensus,17,F04,Hurt / intimidation,C,0.6857624316251996,0.4,0.5,1.6
+Consensus,18,F04,Hurt / intimidation,D,0.46021963122252235,0.2,0.2,1.2
+Consensus,19,F04,Hurt / intimidation,E,0.46021963122252235,0.2,0.2,1.2
+Consensus,20,F05,Murder / attempt to murder,A,0.8187181280581735,0.2,0.25,1.5
+Consensus,21,F05,Murder / attempt to murder,B,0.4859904353485806,0.0,0.0,1.0
+Consensus,22,F05,Murder / attempt to murder,C,0.8214777515968941,0.0,0.0,1.5
+Consensus,23,F05,Murder / attempt to murder,D,0.8214777515968941,0.0,0.0,1.5
+Consensus,24,F05,Murder / attempt to murder,E,0.34999362147918445,0.0,0.0,0.5
+Consensus,25,F06,Hurt / intimidation,A,0.613099077291486,0.0,0.0,1.1
+Consensus,26,F06,Hurt / intimidation,B,0.6767525677330042,0.0,0.0,1.1
+Consensus,27,F06,Hurt / intimidation,C,0.7600321281558889,0.0,0.0,1.2
+Consensus,28,F06,Hurt / intimidation,D,0.7975387807237734,0.0,0.0,1.2
+Consensus,29,F06,Hurt / intimidation,E,0.7667664069216739,0.0,0.0,1.2
+Consensus,30,F07,Murder / attempt to murder,A,0.8003878953947734,0.2,0.2,1.6
+Consensus,31,F07,Murder / attempt to murder,B,0.36270556648289964,0.0,0.0,0.9
+Consensus,32,F07,Murder / attempt to murder,C,0.8185423587055742,0.2,0.3333333333333333,1.6
+Consensus,33,F07,Murder / attempt to murder,D,0.8185423587055742,0.2,0.3333333333333333,1.6
+Consensus,34,F07,Murder / attempt to murder,E,0.0,0.0,0.0,0.0
+Consensus,35,F08,Murder / attempt to murder,A,0.6437001132248272,0.2,0.3333333333333333,1.8
+Consensus,36,F08,Murder / attempt to murder,B,0.11474182899744911,0.0,0.0,0.5
+Consensus,37,F08,Murder / attempt to murder,C,0.38422220823814046,0.2,0.3333333333333333,0.9
+Consensus,38,F08,Murder / attempt to murder,D,0.38422220823814046,0.0,0.0,0.9
+Consensus,39,F08,Murder / attempt to murder,E,0.2631778481606537,0.0,0.0,0.5
+Consensus,40,F09,Murder / attempt to murder,A,0.6424255742688358,0.2,0.25,1.5
+Consensus,41,F09,Murder / attempt to murder,B,0.6875225589964763,0.2,0.5,1.3
+Consensus,42,F09,Murder / attempt to murder,C,0.7795040156340365,0.0,0.0,1.5
+Consensus,43,F09,Murder / attempt to murder,D,0.7795040156340365,0.0,0.0,1.5
+Consensus,44,F09,Murder / attempt to murder,E,0.7068239865752696,0.0,0.0,1.5
+Consensus,45,F10,Murder / attempt to murder,A,0.6721699507121398,0.2,0.5,1.5
+Consensus,46,F10,Murder / attempt to murder,B,0.0,0.0,0.0,0.0
+Consensus,47,F10,Murder / attempt to murder,C,0.915436201991462,0.6,0.5,1.8
+Consensus,48,F10,Murder / attempt to murder,D,0.8257595235624732,0.6,0.5,1.5
+Consensus,49,F10,Murder / attempt to murder,E,0.64513142153251,0.2,1.0,1.2
+Consensus,50,F11,Murder / attempt to murder,A,0.42302150766711727,0.0,0.0,0.7
+Consensus,51,F11,Murder / attempt to murder,B,0.6394058328316168,0.2,1.0,0.9
+Consensus,52,F11,Murder / attempt to murder,C,0.6408773085801429,0.0,0.0,1.3
+Consensus,53,F11,Murder / attempt to murder,D,0.6846603210864588,0.2,0.2,1.4
+Consensus,54,F11,Murder / attempt to murder,E,0.6408773085801429,0.0,0.0,1.3
+Consensus,55,F12,Murder / attempt to murder,A,0.8764458636197715,0.8,1.0,2.2
+Consensus,56,F12,Murder / attempt to murder,B,0.40505682697808576,0.2,0.3333333333333333,1.5
+Consensus,57,F12,Murder / attempt to murder,C,0.5358716430197698,0.6,1.0,1.8
+Consensus,58,F12,Murder / attempt to murder,D,0.5199324751444978,0.6,1.0,1.8
+Consensus,59,F12,Murder / attempt to murder,E,0.19180574110291893,0.0,0.0,1.0
+Consensus,60,F13,Cheating / breach of trust,A,0.6363544180852592,0.4,0.5,1.8
+Consensus,61,F13,Cheating / breach of trust,B,0.34375669889253563,0.2,1.0,0.8
+Consensus,62,F13,Cheating / breach of trust,C,0.8846694133438868,0.6,1.0,2.0
+Consensus,63,F13,Cheating / breach of trust,D,0.7784607534547574,0.4,1.0,1.8
+Consensus,64,F13,Cheating / breach of trust,E,0.7067204936386926,0.4,1.0,1.8
+Consensus,65,F14,Theft / house-breaking / robbery,A,0.0,0.0,0.0,0.0
+Consensus,66,F14,Theft / house-breaking / robbery,B,0.3197959757018407,0.0,0.0,0.6
+Consensus,67,F14,Theft / house-breaking / robbery,C,0.0,0.0,0.0,0.0
+Consensus,68,F14,Theft / house-breaking / robbery,D,0.9815140451705663,0.0,0.0,1.4
+Consensus,69,F14,Theft / house-breaking / robbery,E,0.9815140451705663,0.0,0.0,1.4
+Consensus,70,F15,Cheating / breach of trust,A,0.6952434591583886,0.0,0.0,1.4
+Consensus,71,F15,Cheating / breach of trust,B,0.5670325166780429,0.2,0.5,0.7
+Consensus,72,F15,Cheating / breach of trust,C,0.8310939047779534,0.2,0.3333333333333333,1.5
+Consensus,73,F15,Cheating / breach of trust,D,0.8310939047779534,0.2,0.3333333333333333,1.5
+Consensus,74,F15,Cheating / breach of trust,E,0.6298815439580457,0.0,0.0,1.2
+Consensus,75,F16,Cheating / breach of trust,A,0.5755153933798001,0.0,0.0,1.1
+Consensus,76,F16,Cheating / breach of trust,B,0.6925810772983166,0.0,0.0,0.9
+Consensus,77,F16,Cheating / breach of trust,C,0.6929986901772986,0.0,0.0,1.3
+Consensus,78,F16,Cheating / breach of trust,D,0.6874666299981548,0.0,0.0,1.3
+Consensus,79,F16,Cheating / breach of trust,E,0.7067668914398189,0.0,0.0,1.3
+Consensus,80,F17,Cheating / breach of trust,A,0.4735240437257067,0.0,0.0,1.3
+Consensus,81,F17,Cheating / breach of trust,B,0.102048139904863,0.0,0.0,0.3
+Consensus,82,F17,Cheating / breach of trust,C,0.6107101491369079,0.2,1.0,1.3
+Consensus,83,F17,Cheating / breach of trust,D,0.6107101491369079,0.2,1.0,1.3
+Consensus,84,F17,Cheating / breach of trust,E,0.7120513722493406,0.4,0.3333333333333333,1.6
+Consensus,85,F18,Cheating / breach of trust,A,0.6857574501664913,0.0,0.0,1.0
+Consensus,86,F18,Cheating / breach of trust,B,0.19650592777709922,0.0,0.0,0.3
+Consensus,87,F18,Cheating / breach of trust,C,0.6270807111118091,0.0,0.0,0.9
+Consensus,88,F18,Cheating / breach of trust,D,0.6270807111118091,0.0,0.0,0.9
+Consensus,89,F18,Cheating / breach of trust,E,0.8432765044087497,0.0,0.0,1.2
+Consensus,90,F19,Other / none stated,A,0.0,0.0,0.0,
+Consensus,91,F19,Other / none stated,B,0.9560810543117046,1.0,1.0,2.9
+Consensus,92,F19,Other / none stated,C,0.9560810543117046,1.0,1.0,2.9
+Consensus,93,F19,Other / none stated,D,0.36185711833581446,0.2,1.0,0.8
+Consensus,94,F19,Other / none stated,E,0.36185711833581446,0.2,1.0,0.8
+Consensus,95,F20,Cheating / breach of trust,A,0.7246845940688025,0.2,0.5,1.5
+Consensus,96,F20,Cheating / breach of trust,B,0.45893852406193186,0.0,0.0,0.9
+Consensus,97,F20,Cheating / breach of trust,C,0.6074887997205971,0.0,0.0,1.4
+Consensus,98,F20,Cheating / breach of trust,D,0.549280056505282,0.0,0.0,1.3
+Consensus,99,F20,Cheating / breach of trust,E,0.41235392917538616,0.0,0.0,1.0
+Consensus,100,F21,Other / none stated,A,0.0,0.0,0.0,
+Consensus,101,F21,Other / none stated,B,0.9212849711886956,0.8,1.0,2.1
+Consensus,102,F21,Other / none stated,C,0.9212849711886956,0.8,1.0,2.1
+Consensus,103,F21,Other / none stated,D,0.16163397519912354,0.0,0.0,0.6
+Consensus,104,F21,Other / none stated,E,0.16163397519912354,0.0,0.0,0.6
+Consensus,105,F22,Hurt / intimidation,A,0.2252522880060715,0.0,0.0,1.0
+Consensus,106,F22,Hurt / intimidation,B,1.0,0.8,1.0,2.4
+Consensus,107,F22,Hurt / intimidation,C,0.2252522880060715,0.0,0.0,1.0
+Consensus,108,F22,Hurt / intimidation,D,0.2252522880060715,0.0,0.0,1.0
+Consensus,109,F22,Hurt / intimidation,E,0.2252522880060715,0.0,0.0,1.0
+Consensus,110,F23,Cheating / breach of trust,A,0.6462142904481563,0.2,0.5,1.5
+Consensus,111,F23,Cheating / breach of trust,B,0.8013245515679586,0.2,0.2,1.8
+Consensus,112,F23,Cheating / breach of trust,C,0.7383289283773125,0.2,1.0,1.5
+Consensus,113,F23,Cheating / breach of trust,D,0.6252755266194404,0.2,0.5,1.5
+Consensus,114,F23,Cheating / breach of trust,E,0.6252755266194404,0.2,0.5,1.5
+Consensus,115,F24,Cruelty / dowry,A,0.47935131077525606,0.0,0.0,1.4
+Consensus,116,F24,Cruelty / dowry,B,0.2232754150153845,0.0,0.0,0.7
+Consensus,117,F24,Cruelty / dowry,C,0.9417746980747047,0.6,1.0,2.1
+Consensus,118,F24,Cruelty / dowry,D,0.9417746980747047,0.6,1.0,2.1
+Consensus,119,F24,Cruelty / dowry,E,0.8681041065770423,0.6,1.0,1.9
+Consensus,120,F25,Sexual offences against women,A,0.012680842185342406,0.0,0.0,0.1
+Consensus,121,F25,Sexual offences against women,B,0.36014856138003604,0.2,0.25,1.3
+Consensus,122,F25,Sexual offences against women,C,0.14145377190016895,0.0,0.0,0.5
+Consensus,123,F25,Sexual offences against women,D,0.6586978913598726,0.4,1.0,1.5
+Consensus,124,F25,Sexual offences against women,E,0.9746383156293151,0.8,1.0,2.2
+Consensus,125,F26,Cruelty / dowry,A,0.8650321460892573,0.6,1.0,2.3
+Consensus,126,F26,Cruelty / dowry,B,0.11026397193894177,0.0,0.0,0.6
+Consensus,127,F26,Cruelty / dowry,C,0.7710521779054575,0.6,1.0,2.2
+Consensus,128,F26,Cruelty / dowry,D,0.7710521779054575,0.6,1.0,2.2
+Consensus,129,F26,Cruelty / dowry,E,0.4371119998330491,0.4,0.3333333333333333,1.6
+Consensus,130,F27,Murder / attempt to murder,A,0.7770922254202313,1.0,1.0,2.3
+Consensus,131,F27,Murder / attempt to murder,B,0.16771821916422636,0.0,0.0,0.8
+Consensus,132,F27,Murder / attempt to murder,C,0.5055238856826114,0.4,0.5,1.7
+Consensus,133,F27,Murder / attempt to murder,D,0.5055238856826114,0.4,0.5,1.7
+Consensus,134,F27,Murder / attempt to murder,E,0.026282255584547012,0.0,0.0,0.2
+Consensus,135,F28,Cheating / breach of trust,A,0.0,0.0,0.0,0.0
+Consensus,136,F28,Cheating / breach of trust,B,0.13055552834444029,0.0,0.0,0.2
+Consensus,137,F28,Cheating / breach of trust,C,0.0,0.0,0.0,0.0
+Consensus,138,F28,Cheating / breach of trust,D,0.46039151719488286,0.0,0.0,0.4
+Consensus,139,F28,Cheating / breach of trust,E,0.7908529258829292,0.2,0.3333333333333333,0.8
+Consensus,140,F29,Theft / house-breaking / robbery,A,1.0,0.2,1.0,2.0
+Consensus,141,F29,Theft / house-breaking / robbery,B,0.041219359322381556,0.0,0.0,0.1
+Consensus,142,F29,Theft / house-breaking / robbery,C,0.47381203360754887,0.0,0.0,0.9
+Consensus,143,F29,Theft / house-breaking / robbery,D,0.4531164206063749,0.0,0.0,0.9
+Consensus,144,F29,Theft / house-breaking / robbery,E,0.32454352914491374,0.0,0.0,0.5
+Consensus,145,F30,Theft / house-breaking / robbery,A,0.4223356998946683,0.0,0.0,1.0
+Consensus,146,F30,Theft / house-breaking / robbery,B,0.49140826677523475,0.2,1.0,0.6
+Consensus,147,F30,Theft / house-breaking / robbery,C,0.972827684242574,0.4,1.0,1.6
+Consensus,148,F30,Theft / house-breaking / robbery,D,0.972827684242574,0.4,1.0,1.6
+Consensus,149,F30,Theft / house-breaking / robbery,E,0.972827684242574,0.4,1.0,1.6

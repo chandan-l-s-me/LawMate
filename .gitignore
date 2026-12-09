@@ -1,0 +1,13 @@
+# Large binaries and environments: keep these out of git
+Model/*.gguf
+.venv*/
+node_modules/
+integrated/frontend/dist/
+
+# Generated
+__pycache__/
+*.pyc
+.DS_Store
+integrated/demo/logs/
+research_runs/models/*/
+research_runs/matplotlib_cache/

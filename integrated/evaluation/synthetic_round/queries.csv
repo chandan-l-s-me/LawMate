@@ -1,0 +1,31 @@
+fir_code,fir_id,stated_sections,offence_type_by_stated_sections,suggested_sections
+F01,BelagaviDist_GokakRuralPS9001/2023,302,Murder / attempt to murder,323 34 504 506
+F02,Vijayapura_IndiRuralPS9002/2022,302 34 504 506,Murder / attempt to murder,323 324 341 354
+F03,Kalaburagi_AlandPS9003/2023,143 147 148 149 302 307 324 504 506,Murder / attempt to murder,323 34
+F04,Dharwad_NavalgundPS9004/2023,324 341 504,Hurt / intimidation,34 323 506
+F05,MysuruDist_HunsurRuralPS9005/2022,302,Murder / attempt to murder,324 504 323 506
+F06,Tumakuru_TipturTownPS9006/2023,323 504 506,Hurt / intimidation,324 326 34
+F07,Mandya_MaddurPS9007/2024,201 302 34,Murder / attempt to murder,323 504 506 354
+F08,Vijayapura_ChadchanPS9008/2023,307 34,Murder / attempt to murder,504 506 323 324
+F09,Hassan_ArsikereRuralPS9009/2022,120B 201 302 34,Murder / attempt to murder,323 504 506
+F10,Shivamogga_BhadravathiOldTownPS9010/2023,143 147 148 149 307 326 504 506,Murder / attempt to murder,323 324 34 341
+F11,Davanagere_HariharRuralPS9011/2023,302 34 504 506,Murder / attempt to murder,324 143 149 323 341
+F12,Raichur_SindhanurRuralPS9012/2022,302 498A 504,Murder / attempt to murder,506 323 341
+F13,BengaluruCity_KengeriPS9013/2022,120B 34 406 420 467 468 471,Cheating / breach of trust,419 506
+F14,Haveri_RanebennurTownPS9014/2023,379,Theft / house-breaking / robbery,420
+F15,Gadag_RonPS9015/2023,409 420 467 468 471 477A,Cheating / breach of trust,34 419
+F16,Udupi_KundapuraPS9016/2024,120B 34 420,Cheating / breach of trust,
+F17,DakshinaKannada_PutturTownPS9017/2023,406 420 468 471,Cheating / breach of trust,
+F18,Chitradurga_HiriyurTownPS9018/2023,120B 34 406 420,Cheating / breach of trust,
+F19,Koppal_GangavathiTownPS9019/2023,,Other / none stated,420 34 504 506
+F20,Bidar_BasavakalyanTownPS9020/2022,420,Cheating / breach of trust,34 504 506
+F21,BengaluruCity_PeenyaPS9021/2023,,Other / none stated,420
+F22,Chikkamagaluru_KadurPS9022/2023,447 504 506,Hurt / intimidation,
+F23,KGF_BangarpetPS9023/2024,420,Cheating / breach of trust,
+F24,Yadgir_ShahapurPS9024/2022,323 34 498A 504 506,Cruelty / dowry,
+F25,Ballari_KampliPS9025/2023,354 509,Sexual offences against women,34 498A 504 506
+F26,Chamarajanagar_KollegalTownPS9026/2024,306 34 498A,Cruelty / dowry,323 504
+F27,Bagalkot_MudholPS9027/2024,201 302 304B 34 498A,Murder / attempt to murder,323 354 504 506
+F28,BelagaviCity_MalmarutiPS9028/2023,420,Cheating / breach of trust,380 454 457
+F29,MysuruCity_VijayanagarPS9029/2024,34 392,Theft / house-breaking / robbery,
+F30,BengaluruCity_RajajinagarPS9030/2022,379,Theft / house-breaking / robbery,

@@ -1,0 +1,24 @@
+test_duplicate (test_evaluation_integrity.IntegrityTests.test_duplicate) ... ok
+test_missing_grade (test_evaluation_integrity.IntegrityTests.test_missing_grade) ... ok
+test_original_grades_unchanged (test_evaluation_integrity.IntegrityTests.test_original_grades_unchanged) ... ok
+test_perfect (test_evaluation_integrity.IntegrityTests.test_perfect) ... ok
+test_unjudged (test_evaluation_integrity.IntegrityTests.test_unjudged) ... ok
+test_bns_text (test_hybrid_retrieval.RetrievalTests.test_bns_text) ... ok
+test_invalid_alignment (test_hybrid_retrieval.RetrievalTests.test_invalid_alignment) ... ok
+test_letter_subsection (test_hybrid_retrieval.RetrievalTests.test_letter_subsection) ... ok
+test_masked_empty_field_no_fallback (test_hybrid_retrieval.RetrievalTests.test_masked_empty_field_no_fallback) ... ok
+test_namespace (test_hybrid_retrieval.RetrievalTests.test_namespace) ... ok
+test_no_cartesian_pairs (test_hybrid_retrieval.RetrievalTests.test_no_cartesian_pairs) ... ok
+test_no_zero_statute_candidates (test_hybrid_retrieval.RetrievalTests.test_no_zero_statute_candidates) ... ok
+test_numeric_subsection (test_hybrid_retrieval.RetrievalTests.test_numeric_subsection) ... ok
+test_special_act_declared (test_hybrid_retrieval.RetrievalTests.test_special_act_declared) ... ok
+test_statutory_candidate_outside_semantic_pool (test_hybrid_retrieval.RetrievalTests.test_statutory_candidate_outside_semantic_pool) ... ok
+test_ties_use_semantic (test_hybrid_retrieval.RetrievalTests.test_ties_use_semantic) ... ok
+test_invalid_overlap (test_paragraph_reranker.ParagraphTests.test_invalid_overlap) ... ok
+test_late_reasoning_reachable (test_paragraph_reranker.ParagraphTests.test_late_reasoning_reachable) ... ok
+test_only_supplied_candidates (test_paragraph_reranker.ParagraphTests.test_only_supplied_candidates) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.013s
+
+OK

@@ -1,0 +1,305 @@
+{
+  "checks": [
+    {
+      "fir_code": "F01",
+      "condition": "full",
+      "candidates": 11
+    },
+    {
+      "fir_code": "F01",
+      "condition": "masked",
+      "candidates": 7
+    },
+    {
+      "fir_code": "F02",
+      "condition": "full",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F02",
+      "condition": "masked",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F03",
+      "condition": "full",
+      "candidates": 10
+    },
+    {
+      "fir_code": "F03",
+      "condition": "masked",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F04",
+      "condition": "full",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F04",
+      "condition": "masked",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F05",
+      "condition": "full",
+      "candidates": 11
+    },
+    {
+      "fir_code": "F05",
+      "condition": "masked",
+      "candidates": 7
+    },
+    {
+      "fir_code": "F06",
+      "condition": "full",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F06",
+      "condition": "masked",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F07",
+      "condition": "full",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F07",
+      "condition": "masked",
+      "candidates": 11
+    },
+    {
+      "fir_code": "F08",
+      "condition": "full",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F08",
+      "condition": "masked",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F09",
+      "condition": "full",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F09",
+      "condition": "masked",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F10",
+      "condition": "full",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F10",
+      "condition": "masked",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F11",
+      "condition": "full",
+      "candidates": 14
+    },
+    {
+      "fir_code": "F11",
+      "condition": "masked",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F12",
+      "condition": "full",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F12",
+      "condition": "masked",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F13",
+      "condition": "full",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F13",
+      "condition": "masked",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F14",
+      "condition": "full",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F14",
+      "condition": "masked",
+      "candidates": 9
+    },
+    {
+      "fir_code": "F15",
+      "condition": "full",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F15",
+      "condition": "masked",
+      "candidates": 11
+    },
+    {
+      "fir_code": "F16",
+      "condition": "full",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F16",
+      "condition": "masked",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F17",
+      "condition": "full",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F17",
+      "condition": "masked",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F18",
+      "condition": "full",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F18",
+      "condition": "masked",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F19",
+      "condition": "full",
+      "candidates": 8
+    },
+    {
+      "fir_code": "F19",
+      "condition": "masked",
+      "candidates": 8
+    },
+    {
+      "fir_code": "F20",
+      "condition": "full",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F20",
+      "condition": "masked",
+      "candidates": 7
+    },
+    {
+      "fir_code": "F21",
+      "condition": "full",
+      "candidates": 9
+    },
+    {
+      "fir_code": "F21",
+      "condition": "masked",
+      "candidates": 9
+    },
+    {
+      "fir_code": "F22",
+      "condition": "full",
+      "candidates": 11
+    },
+    {
+      "fir_code": "F22",
+      "condition": "masked",
+      "candidates": 11
+    },
+    {
+      "fir_code": "F23",
+      "condition": "full",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F23",
+      "condition": "masked",
+      "candidates": 7
+    },
+    {
+      "fir_code": "F24",
+      "condition": "full",
+      "candidates": 11
+    },
+    {
+      "fir_code": "F24",
+      "condition": "masked",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F25",
+      "condition": "full",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F25",
+      "condition": "masked",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F26",
+      "condition": "full",
+      "candidates": 11
+    },
+    {
+      "fir_code": "F26",
+      "condition": "masked",
+      "candidates": 10
+    },
+    {
+      "fir_code": "F27",
+      "condition": "full",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F27",
+      "condition": "masked",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F28",
+      "condition": "full",
+      "candidates": 12
+    },
+    {
+      "fir_code": "F28",
+      "condition": "masked",
+      "candidates": 7
+    },
+    {
+      "fir_code": "F29",
+      "condition": "full",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F29",
+      "condition": "masked",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F30",
+      "condition": "full",
+      "candidates": 13
+    },
+    {
+      "fir_code": "F30",
+      "condition": "masked",
+      "candidates": 8
+    }
+  ],
+  "status": "all candidates, ranks and features reproduced without evaluation key at inference"
+}

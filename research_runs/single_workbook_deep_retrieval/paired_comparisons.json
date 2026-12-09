@@ -1,0 +1,122 @@
+[
+  {
+    "condition": "full",
+    "control": "D",
+    "metric": "precision",
+    "delta": 0.14,
+    "ci95": [
+      0.04666666666666666,
+      0.24000000000000002
+    ]
+  },
+  {
+    "condition": "full",
+    "control": "D",
+    "metric": "ndcg",
+    "delta": 0.13287211165983942,
+    "ci95": [
+      0.05279381017395053,
+      0.2144976106145878
+    ]
+  },
+  {
+    "condition": "full",
+    "control": "D",
+    "metric": "recall",
+    "delta": 0.05495421245421244,
+    "ci95": [
+      -0.05768093711843713,
+      0.15692913105413103
+    ]
+  },
+  {
+    "condition": "full",
+    "control": "pairwise_ndcg_at5",
+    "metric": "precision",
+    "delta": 0.03333333333333333,
+    "ci95": [
+      -0.026666666666666648,
+      0.10000000000000003
+    ]
+  },
+  {
+    "condition": "full",
+    "control": "pairwise_ndcg_at5",
+    "metric": "ndcg",
+    "delta": 0.01073291589963754,
+    "ci95": [
+      -0.052737547548754427,
+      0.08927412193880957
+    ]
+  },
+  {
+    "condition": "full",
+    "control": "pairwise_ndcg_at5",
+    "metric": "recall",
+    "delta": 0.004152236652236657,
+    "ci95": [
+      -0.08721302308802309,
+      0.0863901515151515
+    ]
+  },
+  {
+    "condition": "masked",
+    "control": "DH",
+    "metric": "precision",
+    "delta": 0.06666666666666667,
+    "ci95": [
+      -0.026666666666666665,
+      0.15333333333333335
+    ]
+  },
+  {
+    "condition": "masked",
+    "control": "DH",
+    "metric": "ndcg",
+    "delta": 0.11088558465354659,
+    "ci95": [
+      0.033704819674054205,
+      0.18611773027912387
+    ]
+  },
+  {
+    "condition": "masked",
+    "control": "DH",
+    "metric": "recall",
+    "delta": 0.04189070189070189,
+    "ci95": [
+      -0.04083922558922559,
+      0.12152201502201501
+    ]
+  },
+  {
+    "condition": "masked",
+    "control": "pairwise_ndcg_at5",
+    "metric": "precision",
+    "delta": 0.026666666666666675,
+    "ci95": [
+      -0.019999999999999997,
+      0.07333333333333338
+    ]
+  },
+  {
+    "condition": "masked",
+    "control": "pairwise_ndcg_at5",
+    "metric": "ndcg",
+    "delta": 0.0319750755732288,
+    "ci95": [
+      -0.007345165456450711,
+      0.07437785675375808
+    ]
+  },
+  {
+    "condition": "masked",
+    "control": "pairwise_ndcg_at5",
+    "metric": "recall",
+    "delta": 0.03277777777777778,
+    "ci95": [
+      -0.008333333333333333,
+      0.08055555555555555
+    ]
+  }
+]

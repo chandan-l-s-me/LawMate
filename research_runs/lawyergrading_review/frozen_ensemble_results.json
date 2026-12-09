@@ -1,0 +1,47 @@
+{
+  "status": "Secondary assessment of frozen out-of-fold predictions on same ten historical FIRs; not independent FIR test",
+  "results": [
+    {
+      "condition": "full",
+      "n": 10,
+      "ndcg5": 0.5389458176576588,
+      "ci95": [
+        0.4429135774260283,
+        0.6353572990940628
+      ],
+      "recall5": 0.42273809523809525,
+      "paired_delta_vs_legacy": -0.006458652021794414,
+      "paired_ci95": [
+        -0.06380515021616617,
+        0.050059436393667486
+      ]
+    },
+    {
+      "condition": "masked",
+      "n": 10,
+      "ndcg5": 0.5467571591596606,
+      "ci95": [
+        0.41827250694735096,
+        0.6692420236901296
+      ],
+      "recall5": 0.37761904761904763,
+      "paired_delta_vs_legacy": 0.02077951146683061,
+      "paired_ci95": [
+        -0.08365977463668281,
+        0.14044997078016358
+      ]
+    }
+  ],
+  "prediction_hashes": {
+    "research_runs/nested_ensembles/full_fold1_predictions_private.json": "a2d8fa5d168cdfa0c83805ea0d3746dc7038da1bd82b5dc7a3df59d9c98c5ea7",
+    "research_runs/nested_ensembles/full_fold2_predictions_private.json": "504c2da962afe9df6e63659684cea6328b1607008fa35aad165baa257790f32e",
+    "research_runs/nested_ensembles/full_fold3_predictions_private.json": "7eb852acd65c57be835f3c5a7a0aece56875eb1a804e6cf2310ad6a4bef96b7b",
+    "research_runs/nested_ensembles/full_fold4_predictions_private.json": "860a20311e393dd0600310f37f8ae1f4722213f479d8b85c4c544ac3f7768f0a",
+    "research_runs/nested_ensembles/full_fold5_predictions_private.json": "38db1dd4acd8f9b6f6369edb9f81246b0ca9843471a4e53f731748558b6ef3af",
+    "research_runs/nested_ensembles/masked_fold1_predictions_private.json": "d35a6213309a6b867ad10c6451072fdf8b487ece728423c872a80621b228c114",
+    "research_runs/nested_ensembles/masked_fold2_predictions_private.json": "ea96d01c8aa00e37c8e327535aa92f1fc78a8ed4d87c16d67ed751c67360e103",
+    "research_runs/nested_ensembles/masked_fold3_predictions_private.json": "a4276d6a4d1c773b713c61fe0a9c2662dc12711d2122574a19916aa57d70ff9d",
+    "research_runs/nested_ensembles/masked_fold4_predictions_private.json": "fc98e198d5a49e9e09260d251e39edaff5048079b8ce70b580718d49089a0c96",
+    "research_runs/nested_ensembles/masked_fold5_predictions_private.json": "a65b8989cbf5b4c0fb81ac46bfb159fb9ecdee01a9f1bf76d790e72fdc1e39fa"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "Retrospective development only; not independent test",
+  "primary_selection": "Precision@5; nDCG@5 tie-breaker",
+  "relevance": "Either original lawyer >=2, unchanged corpus4210 rule",
+  "precision_denominator": 5,
+  "ndcg": "Exponential gain of original mean; original all-method pooled ideal",
+  "configs": [
+    "logistic_0.1",
+    "logistic_1",
+    "extra_trees",
+    "random_forest",
+    "gradient_boosting"
+  ],
+  "features": [
+    "original20",
+    "original20+cross_logit+cross_rank"
+  ],
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "grade_sha256": {
+    "integrated/evaluation/corpus4210/graded/part1/Lawyer2.xlsx": "df07a774eeb1487e67482fca8af297a3e7645f17184545889678cac1f3f4cb63",
+    "integrated/evaluation/corpus4210/graded/part1/Lawyer1.xlsx": "b04c464dcf34bd6607af9acf3ec24ead894db77f377291268c3c6e24a95f24f1"
+  },
+  "feature_sha256": "ebae9e5c70029f5baab5c94610843cd4f2605fe5ea426deec67bda2c66a77b4f",
+  "partial_new_ratings": "Not read for training, selection or scoring in this experiment",
+  "promotion": "No automatic default switch from retrospective CV"
+}

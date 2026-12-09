@@ -1,0 +1,20 @@
+{
+  "health": {
+    "status": "ready",
+    "device": "cpu",
+    "fir_corpus": 1725,
+    "case_corpus": 4210
+  },
+  "modes": {
+    "legacy": {
+      "status_code": 200,
+      "cases": 5,
+      "unique": 5
+    },
+    "hybrid_v2": {
+      "status_code": 200,
+      "cases": 5,
+      "unique": 5
+    }
+  }
+}

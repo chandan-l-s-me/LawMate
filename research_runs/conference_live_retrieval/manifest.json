@@ -1,0 +1,31 @@
+{
+  "status": "retrospective development; NOT independent test",
+  "alpha": 0.6,
+  "fir_count": 1725,
+  "judgment_count": 4210,
+  "citation_coverage": 4204,
+  "hashes": {
+    "integrated/evaluation/corpus4210/queries_input.csv": "abb75ac475d1216afe580bc93048845da0e97ace103cddb268a9f35b75df8824",
+    "integrated/backend/report_pdf.py": "336f530ee986d822c1d1131eff60cc358d202b40cbfb45fedd457b4fb0177a18",
+    "integrated/backend/hybrid_retrieval.py": "efe311eccc4abc031a97994e41023118a511e5bfde22e4c70e91823d699b6003",
+    "integrated/backend/single_source_ranker.py": "67b3a0d16e28795e26498eb25ae4000d2b583598456040bc95c95ed14e70ed13",
+    "integrated/backend/pairwise_ranker.py": "aa10780e769db3a83966aaf66c8aa54351f65a60623e504e330ca31464e90d65",
+    "integrated/backend/draft_api.py": "9ea9b789cbe7163a35771680d05ebc5a8e8840ed0698f77cd01b5704d3464898",
+    "integrated/backend/reasoning_reranker.py": "7eb9c2e3ec3e32525da496cf8896d7cd97884a6373b113276a2033c8cad034ef",
+    "integrated/backend/learned_reranker.py": "57be83d7f56c78ba522e30c4c63065f8c80e0949e56436a628318d5880f48c2c",
+    "integrated/backend/fir_pdf.py": "a57e6e99166d3bb22e8a5654b38c58793cc34f5f2fc305c1c8aae81bd002599b",
+    "integrated/backend/multisource_retrieval.py": "309214e4a034901b951f7f7c63ea50a9638363bbd4532ec938a07b3c392ee908",
+    "integrated/backend/pipeline.py": "c8fd48d6e44e40416a64f318ad1f161bad3ed0c3b4f924e1b8ca2a11364dad17",
+    "integrated/backend/ensemble_ranker.py": "b6d96d11d86423876fd032974d1c1b72d740ea8fe9db1ad7c7bf6888055b4db2",
+    "integrated/backend/paragraph_reranker.py": "61ce24d02b03aa768fbc7201d605f8ff1861e191c19d0b0f17dbbfc0386ef4cf",
+    "integrated/backend/test_drafting.py": "46ef67b73604bf05de84127bb39924bb515cce4ae2781d0009609ca3007ce07c",
+    "integrated/backend/docx_export.py": "990d1ff5caf94da77caa3e4ec22e39af817ef637eac47634c9cad17a33199f92",
+    "integrated/backend/app.py": "e2801e90c18544c74b7da6590e1a9a9c7d9b9c5c42e3bb5682631c816af5bbd8",
+    "integrated/backend/judgment_text.py": "b3a0b51ab24040d3de9572ec3c79af39edfaf45a8fd983d1fc21f29f2f93c887",
+    "integrated/backend/training_resampling.py": "42e8b7985e0a8aeaa806a94474d83a85f65652a318106562a125e43d795fb434",
+    "integrated/backend/precision_reranker.py": "a2455952cdf55e65893377d4e2ff271a8242f5c7fe4c174f3b8f94e12b3a07d4",
+    "integrated/backend/drafting_model.py": "e517825531731cbe87bb6c009b376d1070adf8478265e0e68dbb7d463d6ea359",
+    "integrated/backend/source_union_retriever.py": "02adeade298bb5f92a48d0ee708200ead68860bcea32bafdbc3dd1c3513c5cff",
+    "integrated/backend/drafting.py": "d4941a208d36c503d633d0eefe68ff8a7f425fca1f7588d45a4a7407e43efefe"
+  }
+}

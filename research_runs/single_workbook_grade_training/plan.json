@@ -1,0 +1,59 @@
+{
+  "source": "/Users/chandanls/Documents/Lawyergrading.xlsx",
+  "grade_column": "GRADE",
+  "source_sha256": "f8faffb7e0ea3183a513a731f9db897f5f7f15c3fa44a8625e0bd7441d562733",
+  "excluded_labels": [
+    "Rating",
+    "all other grading workbooks"
+  ],
+  "policies": [
+    [
+      "precision_at3",
+      "precision",
+      3
+    ],
+    [
+      "ndcg_at3",
+      "ndcg",
+      3
+    ],
+    [
+      "precision_at5",
+      "precision",
+      5
+    ],
+    [
+      "ndcg_at5",
+      "ndcg",
+      5
+    ]
+  ],
+  "models": [
+    "logistic_0.1",
+    "logistic_1",
+    "extra_trees",
+    "random_forest",
+    "gradient_boosting",
+    "grade_extra_trees",
+    "grade_gradient_boosting",
+    "grade_ridge"
+  ],
+  "feature_options": [
+    "20 label-free retrieval/statute features",
+    "same plus frozen pretrained cross-encoder scores"
+  ],
+  "replicas": [
+    1,
+    2
+  ],
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "selection": "Each policy selects model/features/replicas on inner folds, before outer labels are scored",
+  "metrics": "P=GRADE>=2; exponential DCG, log2 discounts, nDCG original 455-pair ideal; always report @3 and @5",
+  "candidates": "Original condition-specific retrieved union only, 359 full/326 masked",
+  "historical_primary": 5,
+  "supplementary": 3,
+  "status": "Retrospective single-assessor development; not independent confirmation",
+  "feature_provenance": "Reused label-free retrieval features and frozen pretrained scores; no previously trained reranker reused",
+  "design_caveat": "The dataset and feature design have historical exposure; fresh fitting does not undo this"
+}

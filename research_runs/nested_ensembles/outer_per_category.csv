@@ -1,0 +1,21 @@
+condition,method,offence_type,ndcg5,recall5
+full,legacy,Cheating / breach of trust,0.6802590668604876,0.38572908572908576
+full,legacy,Cheque dishonour (NI Act s.138),0.5767303083045817,0.46904761904761905
+full,legacy,Cruelty / dowry,0.6649038953028681,0.4067024886877828
+full,legacy,Murder / attempt to murder,0.6343283793194975,0.38206469456469455
+full,legacy,Theft / house-breaking / robbery,0.7382435950823024,0.625
+full,nested_selected,Cheating / breach of trust,0.6729534957103832,0.4298886298886299
+full,nested_selected,Cheque dishonour (NI Act s.138),0.7318462481514472,0.530952380952381
+full,nested_selected,Cruelty / dowry,0.7096138539664063,0.38843325791855204
+full,nested_selected,Murder / attempt to murder,0.644722854271067,0.3673821548821549
+full,nested_selected,Theft / house-breaking / robbery,0.5824762087399417,0.4166666666666667
+masked,legacy,Cheating / breach of trust,0.6838754999968121,0.40391090391090395
+masked,legacy,Cheque dishonour (NI Act s.138),0.4934984265316249,0.4404761904761905
+masked,legacy,Cruelty / dowry,0.6191510604823534,0.4067024886877828
+masked,legacy,Murder / attempt to murder,0.5653966614658222,0.3323292448292448
+masked,legacy,Theft / house-breaking / robbery,0.7146484728732675,0.5833333333333334
+masked,nested_selected,Cheating / breach of trust,0.7011827642410684,0.4375809375809376
+masked,nested_selected,Cheque dishonour (NI Act s.138),0.6230043894563705,0.4671428571428572
+masked,nested_selected,Cruelty / dowry,0.6708456792356797,0.4004524886877828
+masked,nested_selected,Murder / attempt to murder,0.6076737663553827,0.33715127465127465
+masked,nested_selected,Theft / house-breaking / robbery,0.7764868983355648,0.6388888888888888

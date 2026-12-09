@@ -1,0 +1,61 @@
+fir_code,condition,method,ndcg5,recall5,returned,offence_type_by_stated_sections
+F01,historical_withheld,B,0.6815631003545692,0.625,5,Murder / attempt to murder
+F01,historical_withheld,E,0.7690348462221551,0.625,5,Murder / attempt to murder
+F02,historical_withheld,B,0.43431940139477687,0.7142857142857143,5,Murder / attempt to murder
+F02,historical_withheld,E,0.8422442153197833,0.7142857142857143,5,Murder / attempt to murder
+F03,historical_withheld,B,0.5371326578760017,0.7142857142857143,5,Murder / attempt to murder
+F03,historical_withheld,E,0.7627905682498547,0.7142857142857143,5,Murder / attempt to murder
+F04,historical_withheld,B,0.24152065651791532,0.6,5,Cruelty / dowry
+F04,historical_withheld,E,0.5659492895855653,0.4,5,Cruelty / dowry
+F05,historical_withheld,B,0.1747448510595564,0.2857142857142857,5,Cruelty / dowry
+F05,historical_withheld,E,0.8885263479697648,0.7142857142857143,5,Cruelty / dowry
+F06,historical_withheld,B,0.08720405788621503,0.16666666666666666,5,Cruelty / dowry
+F06,historical_withheld,E,0.939724873027124,0.8333333333333334,5,Cruelty / dowry
+F07,historical_withheld,B,0.38594357898452974,0.6,5,Sexual offences against women
+F07,historical_withheld,E,0.7912236819674865,0.8,5,Sexual offences against women
+F08,historical_withheld,B,0.2928388200776045,0.4,5,Sexual offences against women
+F08,historical_withheld,E,0.9325875104350341,0.8,5,Sexual offences against women
+F09,historical_withheld,B,0.32439044195437583,0.5,5,Sexual offences against women
+F09,historical_withheld,E,0.9257789887790897,0.8333333333333334,5,Sexual offences against women
+F10,historical_withheld,B,0.28234099788734895,0.3333333333333333,5,Cheating / breach of trust
+F10,historical_withheld,E,1.0,0.8333333333333334,5,Cheating / breach of trust
+F11,historical_withheld,B,0.1871673568367877,0.375,5,Cheating / breach of trust
+F11,historical_withheld,E,1.0,0.625,5,Cheating / breach of trust
+F12,historical_withheld,B,0.6656766478469464,1.0,5,Cheating / breach of trust
+F12,historical_withheld,E,0.7806587036757162,0.5,5,Cheating / breach of trust
+F13,historical_withheld,B,0.11033960137222025,0.0,5,Cheating / breach of trust
+F13,historical_withheld,E,0.6658122198191231,1.0,5,Cheating / breach of trust
+F14,historical_withheld,B,0.2653168215215913,0.16666666666666666,5,Theft / house-breaking / robbery
+F14,historical_withheld,E,0.892597097940335,0.8333333333333334,5,Theft / house-breaking / robbery
+F15,historical_withheld,B,0.26340909645459826,0.3333333333333333,5,Theft / house-breaking / robbery
+F15,historical_withheld,E,0.8870971931270846,0.6666666666666666,5,Theft / house-breaking / robbery
+F16,historical_withheld,B,0.39195858237906295,0.0,5,Theft / house-breaking / robbery
+F16,historical_withheld,E,0.5180720480742166,1.0,5,Theft / house-breaking / robbery
+F17,historical_withheld,B,0.4943923292801361,0.42857142857142855,5,Theft / house-breaking / robbery
+F17,historical_withheld,E,0.918313176713618,0.7142857142857143,5,Theft / house-breaking / robbery
+F18,historical_withheld,B,0.2006057886380135,0.3333333333333333,5,Theft / house-breaking / robbery
+F18,historical_withheld,E,0.9261372832339173,1.0,5,Theft / house-breaking / robbery
+F19,historical_withheld,B,0.3087365809531738,0.5,5,Rioting / unlawful assembly
+F19,historical_withheld,E,0.8940420459741287,0.8333333333333334,5,Rioting / unlawful assembly
+F20,historical_withheld,B,0.22624835450186226,0.3333333333333333,5,Rioting / unlawful assembly
+F20,historical_withheld,E,0.658555673643637,0.6666666666666666,5,Rioting / unlawful assembly
+F21,historical_withheld,B,0.40805991169420763,0.5,5,Rioting / unlawful assembly
+F21,historical_withheld,E,0.853937329159244,0.8333333333333334,5,Rioting / unlawful assembly
+F22,historical_withheld,B,0.4318076058819028,0.5,5,Road accident
+F22,historical_withheld,E,0.880612878742053,0.8333333333333334,5,Road accident
+F23,historical_withheld,B,0.660839794726384,0.8,5,Road accident
+F23,historical_withheld,E,1.0,1.0,5,Road accident
+F24,historical_withheld,B,0.23997078320242035,0.2,5,Road accident
+F24,historical_withheld,E,0.908926891920947,1.0,5,Road accident
+F25,historical_withheld,B,0.204096279809726,0.2,5,Road accident
+F25,historical_withheld,E,0.788333754691583,1.0,5,Road accident
+F26,historical_withheld,B,0.0,0.0,5,Road accident
+F26,historical_withheld,E,0.9107388757984471,1.0,5,Road accident
+F27,historical_withheld,B,0.4120341113541341,0.6666666666666666,5,Hurt / intimidation
+F27,historical_withheld,E,0.8609337527733558,1.0,5,Hurt / intimidation
+F28,historical_withheld,B,0.8803613779666415,1.0,5,Hurt / intimidation
+F28,historical_withheld,E,0.11460864395090357,0.0,5,Hurt / intimidation
+F29,historical_withheld,B,0.3730676723658044,0.4,5,Hurt / intimidation
+F29,historical_withheld,E,0.8737062726320213,1.0,5,Hurt / intimidation
+F30,historical_withheld,B,0.36538723756552033,0.3333333333333333,5,Hurt / intimidation
+F30,historical_withheld,E,0.7525313933826003,0.6666666666666666,5,Hurt / intimidation

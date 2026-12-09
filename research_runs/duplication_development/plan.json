@@ -1,0 +1,23 @@
+{
+  "status": "Retrospective training-augmentation experiment, not independent test",
+  "base_models": "Fixed to the previous training-only selected model and features in each outer fold",
+  "modes": [
+    "none",
+    "duplicate_2x",
+    "duplicate_5x",
+    "duplicate_10x",
+    "negative_2x",
+    "fir_bagging_8"
+  ],
+  "unique_firs": 30,
+  "outer_fold_training_unique_firs": 24,
+  "outer_fold_evaluation_unique_firs": 6,
+  "selection": "Four-fold grouped CV inside outer training partition; maximize P@5 then nDCG@5",
+  "metric_definitions": "Unchanged; either original lawyer>=2; original mean exponential gain and original pooled ideal",
+  "duplicates": "Exact copies with unchanged grades; copies retain original identity; no copies in evaluation",
+  "partial_new_ratings": "Not accessed",
+  "original_grade_sha256": {
+    "integrated/evaluation/corpus4210/graded/part1/Lawyer2.xlsx": "df07a774eeb1487e67482fca8af297a3e7645f17184545889678cac1f3f4cb63",
+    "integrated/evaluation/corpus4210/graded/part1/Lawyer1.xlsx": "b04c464dcf34bd6607af9acf3ec24ead894db77f377291268c3c6e24a95f24f1"
+  }
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "condition": "full",
+    "metric": "precision5",
+    "method": "duplicate_2x",
+    "delta": 0.01333333333333333,
+    "ci95": [
+      0.0,
+      0.033333333333333326
+    ]
+  },
+  {
+    "condition": "full",
+    "metric": "precision5",
+    "method": "duplicate_5x",
+    "delta": 0.013333333333333329,
+    "ci95": [
+      -0.013333333333333338,
+      0.039999999999999994
+    ]
+  },
+  {
+    "condition": "full",
+    "metric": "precision5",
+    "method": "duplicate_10x",
+    "delta": 0.013333333333333329,
+    "ci95": [
+      -0.013333333333333338,
+      0.039999999999999994
+    ]
+  },
+  {
+    "condition": "full",
+    "metric": "precision5",
+    "method": "negative_2x",
+    "delta": 0.0,
+    "ci95": [
+      -0.019999999999999997,
+      0.019999999999999997
+    ]
+  },
+  {
+    "condition": "full",
+    "metric": "precision5",
+    "method": "fir_bagging_8",
+    "delta": -0.013333333333333332,
+    "ci95": [
+      -0.039999999999999994,
+      0.01333333333333333
+    ]
+  },
+  {
+    "condition": "full",
+    "metric": "ndcg5",
+    "method": "duplicate_2x",
+    "delta": 0.011850984208843713,
+    "ci95": [
+      -0.0021340637324403743,
+      0.02552046165854494
+    ]
+  },
+  {
+    "condition": "full",
+    "metric": "ndcg5",
+    "method": "duplicate_5x",
+    "delta": -0.006828617375866843,
+    "ci95": [
+      -0.02941722739046321,
+      0.015198377832314357
+    ]
+  },
+  {
+    "condition": "full",
+    "metric": "ndcg5",
+    "method": "duplicate_10x",
+    "delta": -0.002135800257733515,
+    "ci95": [
+      -0.026745724533088145,
+      0.020727294280741455
+    ]
+  },
+  {
+    "condition": "full",
+    "metric": "ndcg5",
+    "method": "negative_2x",
+    "delta": -0.003924165061596805,
+    "ci95": [
+      -0.01940814769096676,
+      0.011209248297993843
+    ]
+  },
+  {
+    "condition": "full",
+    "metric": "ndcg5",
+    "method": "fir_bagging_8",
+    "delta": -0.004889580532419388,
+    "ci95": [
+      -0.025206664798625003,
+      0.015419167117466104
+    ]
+  },
+  {
+    "condition": "masked",
+    "metric": "precision5",
+    "method": "duplicate_2x",
+    "delta": -0.006666666666666669,
+    "ci95": [
+      -0.020000000000000007,
+      0.0
+    ]
+  },
+  {
+    "condition": "masked",
+    "metric": "precision5",
+    "method": "duplicate_5x",
+    "delta": 0.006666666666666669,
+    "ci95": [
+      -0.013333333333333338,
+      0.02666666666666668
+    ]
+  },
+  {
+    "condition": "masked",
+    "metric": "precision5",
+    "method": "duplicate_10x",
+    "delta": 0.013333333333333334,
+    "ci95": [
+      -0.013333333333333338,
+      0.04000000000000001
+    ]
+  },
+  {
+    "condition": "masked",
+    "metric": "precision5",
+    "method": "negative_2x",
+    "delta": 0.0,
+    "ci95": [
+      -0.020000000000000007,
+      0.020000000000000007
+    ]
+  },
+  {
+    "condition": "masked",
+    "metric": "precision5",
+    "method": "fir_bagging_8",
+    "delta": 0.006666666666666665,
+    "ci95": [
+      0.0,
+      0.019999999999999997
+    ]
+  },
+  {
+    "condition": "masked",
+    "metric": "ndcg5",
+    "method": "duplicate_2x",
+    "delta": -0.002303353244218228,
+    "ci95": [
+      -0.020964659125764912,
+      0.01636922028582893
+    ]
+  },
+  {
+    "condition": "masked",
+    "metric": "ndcg5",
+    "method": "duplicate_5x",
+    "delta": 3.3869072463906434e-05,
+    "ci95": [
+      -0.024116618000934575,
+      0.022472602390313966
+    ]
+  },
+  {
+    "condition": "masked",
+    "metric": "ndcg5",
+    "method": "duplicate_10x",
+    "delta": 0.0025594621248420085,
+    "ci95": [
+      -0.015762004487281177,
+      0.021010715376805152
+    ]
+  },
+  {
+    "condition": "masked",
+    "metric": "ndcg5",
+    "method": "negative_2x",
+    "delta": 0.010824990449453821,
+    "ci95": [
+      -0.011528945444966372,
+      0.03305683573031499
+    ]
+  },
+  {
+    "condition": "masked",
+    "metric": "ndcg5",
+    "method": "fir_bagging_8",
+    "delta": -0.0055998722526998095,
+    "ci95": [
+      -0.019831335764615637,
+      0.009217589075438673
+    ]
+  }
+]

@@ -1,0 +1,41 @@
+fir_code,condition,method,split,ndcg5,recall5,candidate_recall,offence_type,section_status
+F02,full,rich_ridge,validation,0.7049195698590347,0.35714285714285715,0.7857142857142857,Murder / attempt to murder,CORRECT
+F06,full,rich_ridge,validation,0.6386325395990529,0.4,0.8,Murder / attempt to murder,WRONG
+F08,full,rich_ridge,validation,0.5637320519325565,0.18181818181818182,0.7272727272727273,Murder / attempt to murder,CORRECT
+F10,full,rich_ridge,validation,0.6883904907431384,0.35714285714285715,0.6428571428571429,Murder / attempt to murder,CORRECT
+F11,full,rich_ridge,validation,0.740887413995016,0.35714285714285715,0.8571428571428571,Murder / attempt to murder,CORRECT
+F17,full,rich_ridge,validation,0.7724145847706756,0.3076923076923077,0.6153846153846154,Cheating / breach of trust,CORRECT
+F20,full,rich_ridge,validation,0.9266882738296994,0.5714285714285714,1.0,Cheque dishonour (NI Act s.138),CORRECT
+F24,full,rich_ridge,validation,0.5495358557743814,0.3076923076923077,0.6923076923076923,Cruelty / dowry,CORRECT
+F28,full,rich_ridge,validation,0.0,0.0,1.0,Theft / house-breaking / robbery,WRONG
+F29,full,rich_ridge,validation,0.710323779937576,0.625,1.0,Theft / house-breaking / robbery,CORRECT
+F02,full,legacy,validation,0.7493131272643909,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F06,full,legacy,validation,0.5832922225400339,0.4,0.4,Murder / attempt to murder,WRONG
+F08,full,legacy,validation,0.6126991265415122,0.18181818181818182,0.18181818181818182,Murder / attempt to murder,CORRECT
+F10,full,legacy,validation,0.5446056369747586,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F11,full,legacy,validation,0.6303793937308004,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F17,full,legacy,validation,0.784489736418389,0.3076923076923077,0.3076923076923077,Cheating / breach of trust,CORRECT
+F20,full,legacy,validation,0.5941944105353352,0.42857142857142855,0.42857142857142855,Cheque dishonour (NI Act s.138),CORRECT
+F24,full,legacy,validation,0.5861877403099579,0.3076923076923077,0.3076923076923077,Cruelty / dowry,CORRECT
+F28,full,legacy,validation,0.9884422051496702,1.0,1.0,Theft / house-breaking / robbery,WRONG
+F29,full,legacy,validation,0.36656898481361166,0.375,0.375,Theft / house-breaking / robbery,CORRECT
+F02,masked,rich_ridge,validation,0.8075396835402301,0.35714285714285715,0.7142857142857143,Murder / attempt to murder,CORRECT
+F06,masked,rich_ridge,validation,0.6206294479260118,0.4,1.0,Murder / attempt to murder,WRONG
+F08,masked,rich_ridge,validation,0.4552259233808047,0.2727272727272727,0.45454545454545453,Murder / attempt to murder,CORRECT
+F10,masked,rich_ridge,validation,0.551149535612372,0.35714285714285715,0.7142857142857143,Murder / attempt to murder,CORRECT
+F11,masked,rich_ridge,validation,0.7045209182469346,0.35714285714285715,0.7142857142857143,Murder / attempt to murder,CORRECT
+F17,masked,rich_ridge,validation,0.6507574575258357,0.38461538461538464,0.6153846153846154,Cheating / breach of trust,CORRECT
+F20,masked,rich_ridge,validation,0.47404728713020206,0.14285714285714285,0.2857142857142857,Cheque dishonour (NI Act s.138),CORRECT
+F24,masked,rich_ridge,validation,0.6654056865308018,0.3076923076923077,0.6923076923076923,Cruelty / dowry,CORRECT
+F28,masked,rich_ridge,validation,0.8978528405105282,1.0,1.0,Theft / house-breaking / robbery,WRONG
+F29,masked,rich_ridge,validation,0.26713505441673246,0.25,0.25,Theft / house-breaking / robbery,CORRECT
+F02,masked,legacy,validation,0.8455829456224034,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F06,masked,legacy,validation,0.5777601623608901,0.4,0.4,Murder / attempt to murder,WRONG
+F08,masked,legacy,validation,0.41667856316884205,0.2727272727272727,0.2727272727272727,Murder / attempt to murder,CORRECT
+F10,masked,legacy,validation,0.5446056369747586,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F11,masked,legacy,validation,0.5727220501909089,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F17,masked,legacy,validation,0.7330162325193456,0.3076923076923077,0.3076923076923077,Cheating / breach of trust,CORRECT
+F20,masked,legacy,validation,0.4060538451116901,0.2857142857142857,0.2857142857142857,Cheque dishonour (NI Act s.138),CORRECT
+F24,masked,legacy,validation,0.5861877403099579,0.3076923076923077,0.3076923076923077,Cruelty / dowry,CORRECT
+F28,masked,legacy,validation,0.9825841380792397,1.0,1.0,Theft / house-breaking / robbery,WRONG
+F29,masked,legacy,validation,0.30164168525693713,0.25,0.25,Theft / house-breaking / robbery,CORRECT

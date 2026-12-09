@@ -1,0 +1,456 @@
+pair_id,fir_code,fir_id,category,fir_sections,judgment_code,doc_id,rank_A,rank_B,rank_C,rank_D,rank_E,found_by,cg,cr,jaccard,grade_lawyer akhilesh,grade_lawyer chinnappa
+F01-J-093,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-093,train_486,1.0,,,,,A,1.5,False,1.0,1.0,2.0
+F01-J-111,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-111,train_732,,1.0,1.0,2.0,3.0,B|C|D|E,1.5,False,0.2,1.0,2.0
+F01-J-146,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-146,train_22,,5.0,4.0,3.0,2.0,B|C|D|E,1.5,False,0.16666666666666666,1.0,2.0
+F01-J-153,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-153,train_881,5.0,,,,,A,1.5,False,1.0,1.0,2.0
+F01-J-060,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-060,train_582,,,5.0,,,C,1.0,False,0.2,0.0,2.0
+F01-J-210,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-210,train_730,4.0,,,,,A,1.5,False,1.0,1.0,2.0
+F01-J-125,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-125,train_1025,,,,,5.0,E,1.5,False,0.125,1.0,2.0
+F01-J-123,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-123,train_634,2.0,,,,,A,1.0,False,1.0,0.0,2.0
+F01-J-081,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-081,train_1201,,2.0,2.0,1.0,1.0,B|C|D|E,3.0,True,0.125,3.0,3.0
+F01-J-132,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-132,train_467,,,,4.0,4.0,D|E,2.0,False,0.1,1.0,3.0
+F01-J-214,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-214,train_731,,3.0,,,,B,0.5,False,0.0,1.0,0.0
+F01-J-215,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-215,train_647,3.0,4.0,3.0,5.0,,A|B|C|D,1.5,False,1.0,1.0,2.0
+F02-J-214,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-214,train_731,,1.0,,,,B,0.5,False,0.0,1.0,0.0
+F02-J-183,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-183,train_955,,3.0,,,,B,1.5,False,0.16666666666666666,1.0,2.0
+F02-J-134,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-134,train_1654,,,,,4.0,E,1.5,False,0.0,2.0,1.0
+F02-J-222,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-222,train_457,,,,,2.0,E,1.0,False,0.0,1.0,1.0
+F02-J-161,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-161,train_931,2.0,,,,,A,0.0,False,0.5,0.0,0.0
+F02-J-171,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-171,train_1982,4.0,,,,,A,1.5,False,0.42857142857142855,1.0,2.0
+F02-J-079,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-079,train_1158,,5.0,1.0,3.0,,B|C|D,1.5,False,0.25,1.0,2.0
+F02-J-053,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-053,train_61,,,4.0,,,C,1.0,False,0.2857142857142857,0.0,2.0
+F02-J-192,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-192,train_1555,,4.0,,,,B,2.0,True,0.2,2.0,2.0
+F02-J-209,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-209,train_411,,,,4.0,1.0,D|E,0.0,False,0.13333333333333333,0.0,0.0
+F02-J-056,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-056,train_1369,1.0,,,,,A,1.5,False,0.25,1.0,2.0
+F02-J-125,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-125,train_1025,,,,2.0,5.0,D|E,2.0,True,0.2,2.0,2.0
+F02-J-025,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-025,train_468,5.0,,,,,A,1.0,False,0.375,1.0,1.0
+F02-J-098,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-098,train_556,,2.0,5.0,1.0,3.0,B|C|D|E,1.5,False,0.1111111111111111,1.0,2.0
+F02-J-045,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-045,train_370,3.0,,,,,A,0.0,False,0.42857142857142855,0.0,0.0
+F02-J-146,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-146,train_22,,,2.0,5.0,,C|D,1.5,False,0.25,1.0,2.0
+F02-J-216,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-216,train_883,,,3.0,,,C,1.5,False,0.25,1.0,2.0
+F03-J-181,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-181,train_1626,,1.0,,,2.0,B|E,0.0,False,0.0,0.0,0.0
+F03-J-021,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-021,train_1131,1.0,,,,,A,1.0,False,0.3333333333333333,0.0,2.0
+F03-J-176,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-176,train_392,,2.0,,,,B,0.0,False,0.0,0.0,0.0
+F03-J-134,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-134,train_1654,,,,,4.0,E,2.0,True,0.21428571428571427,2.0,2.0
+F03-J-038,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-038,train_1800,,,2.0,3.0,,C|D,2.0,True,0.29411764705882354,2.0,2.0
+F03-J-118,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-118,train_2109,,,,2.0,5.0,D|E,1.5,False,0.26666666666666666,1.0,2.0
+F03-J-002,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-002,train_1361,4.0,,,,,A,2.0,True,0.4,2.0,2.0
+F03-J-170,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-170,train_1883,,,4.0,,,C,3.0,True,0.3333333333333333,3.0,3.0
+F03-J-007,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-007,train_1824,,4.0,,,,B,0.0,False,0.0,0.0,0.0
+F03-J-057,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-057,train_1621,5.0,,,4.0,,A|D,2.0,True,0.4,2.0,2.0
+F03-J-099,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-099,train_1331,,3.0,,,,B,0.0,False,0.0,0.0,0.0
+F03-J-224,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-224,train_1525,2.0,,5.0,5.0,1.0,A|C|D|E,1.5,False,0.5,1.0,2.0
+F03-J-202,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-202,train_1625,3.0,,,,,A,2.0,True,0.42857142857142855,2.0,2.0
+F03-J-201,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-201,train_1204,,,3.0,,,C,2.0,True,0.3333333333333333,2.0,2.0
+F03-J-028,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-028,train_880,,,1.0,1.0,3.0,C|D|E,1.0,False,0.3076923076923077,0.0,2.0
+F03-J-039,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-039,train_247,,5.0,,,,B,0.0,False,0.0,0.0,0.0
+F04-J-115,F04,Dharwad_NavalgundPS9004/2023,Hurt / intimidation,324 341 504,J-115,train_1422,,,2.0,,,C,2.0,True,0.16666666666666666,2.0,2.0
+F04-J-146,F04,Dharwad_NavalgundPS9004/2023,Hurt / intimidation,324 341 504,J-146,train_22,,,1.0,1.0,1.0,C|D|E,1.0,False,0.125,0.0,2.0
+F04-J-181,F04,Dharwad_NavalgundPS9004/2023,Hurt / intimidation,324 341 504,J-181,train_1626,,1.0,,2.0,2.0,B|D|E,0.0,False,0.0,0.0,0.0
+F04-J-087,F04,Dharwad_NavalgundPS9004/2023,Hurt / intimidation,324 341 504,J-087,train_1052,5.0,,,,,A,1.5,False,0.2857142857142857,1.0,2.0
+F04-J-010,F04,Dharwad_NavalgundPS9004/2023,Hurt / intimidation,324 341 504,J-010,train_1704,1.0,,,,,A,1.5,False,0.3333333333333333,1.0,2.0
+F04-J-198,F04,Dharwad_NavalgundPS9004/2023,Hurt / intimidation,324 341 504,J-198,train_573,4.0,,,,,A,2.0,False,0.2857142857142857,1.0,3.0
+F04-J-108,F04,Dharwad_NavalgundPS9004/2023,Hurt / intimidation,324 341 504,J-108,train_1819,,3.0,,,,B,1.5,False,0.0,2.0,1.0
+F04-J-008,F04,Dharwad_NavalgundPS9004/2023,Hurt / intimidation,324 341 504,J-008,train_446,3.0,,,,,A,2.0,True,0.2857142857142857,2.0,2.0
+F04-J-134,F04,Dharwad_NavalgundPS9004/2023,Hurt / intimidation,324 341 504,J-134,train_1654,,,4.0,3.0,4.0,C|D|E,1.5,False,0.1,1.0,2.0
+F04-J-188,F04,Dharwad_NavalgundPS9004/2023,Hurt / intimidation,324 341 504,J-188,train_98,,,5.0,5.0,5.0,C|D|E,2.0,True,0.2,2.0,2.0
+F04-J-145,F04,Dharwad_NavalgundPS9004/2023,Hurt / intimidation,324 341 504,J-145,train_95,2.0,,,,,A,1.5,False,0.2857142857142857,1.0,2.0
+F04-J-099,F04,Dharwad_NavalgundPS9004/2023,Hurt / intimidation,324 341 504,J-099,train_1331,,2.0,,,,B,0.0,False,0.0,0.0,0.0
+F04-J-150,F04,Dharwad_NavalgundPS9004/2023,Hurt / intimidation,324 341 504,J-150,train_806,,,3.0,4.0,,C|D,1.5,False,0.14285714285714285,1.0,2.0
+F04-J-061,F04,Dharwad_NavalgundPS9004/2023,Hurt / intimidation,324 341 504,J-061,train_1821,,4.0,,,,B,0.0,False,0.0,0.0,0.0
+F04-J-171,F04,Dharwad_NavalgundPS9004/2023,Hurt / intimidation,324 341 504,J-171,train_1982,,,,,3.0,E,1.5,False,0.125,1.0,2.0
+F04-J-176,F04,Dharwad_NavalgundPS9004/2023,Hurt / intimidation,324 341 504,J-176,train_392,,5.0,,,,B,0.0,False,0.0,0.0,0.0
+F05-J-180,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-180,train_737,,,4.0,5.0,,C|D,1.5,False,0.25,1.0,2.0
+F05-J-134,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-134,train_1654,,,,,2.0,E,0.5,False,0.0,1.0,0.0
+F05-J-006,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-006,train_798,,,5.0,,,C,1.5,False,0.3333333333333333,1.0,2.0
+F05-J-115,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-115,train_1422,,,,,3.0,E,0.5,False,0.0,0.0,1.0
+F05-J-222,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-222,train_457,,,,,4.0,E,0.0,False,0.0,0.0,0.0
+F05-J-093,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-093,train_486,1.0,,,,,A,1.5,False,1.0,1.0,2.0
+F05-J-193,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-193,train_1832,,4.0,,,,B,0.0,False,0.0,0.0,0.0
+F05-J-123,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-123,train_634,2.0,,,,,A,1.0,False,1.0,0.0,2.0
+F05-J-215,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-215,train_647,3.0,,,,,A,1.5,False,1.0,1.0,2.0
+F05-J-146,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-146,train_22,,,,1.0,1.0,D|E,1.5,False,0.16666666666666666,1.0,2.0
+F05-J-079,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-079,train_1158,,3.0,2.0,3.0,,B|C|D,1.5,False,0.16666666666666666,1.0,2.0
+F05-J-023,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-023,train_1448,,,,,5.0,E,0.0,False,0.0,0.0,0.0
+F05-J-153,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-153,train_881,5.0,,,,,A,1.5,False,1.0,1.0,2.0
+F05-J-210,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-210,train_730,4.0,,,,,A,2.0,True,1.0,2.0,2.0
+F05-J-053,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-053,train_61,,5.0,3.0,4.0,,B|C|D,1.5,False,0.2,1.0,2.0
+F05-J-214,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-214,train_731,,1.0,,,,B,0.5,False,0.0,1.0,0.0
+F05-J-004,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-004,train_637,,2.0,1.0,2.0,,B|C|D,1.5,False,0.5,1.0,2.0
+F06-J-115,F06,Tumakuru_TipturTownPS9006/2023,Hurt / intimidation,323 504 506,J-115,train_1422,,,4.0,,3.0,C|E,1.0,False,0.16666666666666666,0.0,2.0
+F06-J-092,F06,Tumakuru_TipturTownPS9006/2023,Hurt / intimidation,323 504 506,J-092,train_27,1.0,,,,,A,1.0,False,0.75,0.0,2.0
+F06-J-044,F06,Tumakuru_TipturTownPS9006/2023,Hurt / intimidation,323 504 506,J-044,train_1575,,,1.0,2.0,4.0,C|D|E,1.5,False,0.125,1.0,2.0
+F06-J-005,F06,Tumakuru_TipturTownPS9006/2023,Hurt / intimidation,323 504 506,J-005,train_1095,,4.0,,,,B,1.5,False,0.0,1.0,2.0
+F06-J-099,F06,Tumakuru_TipturTownPS9006/2023,Hurt / intimidation,323 504 506,J-099,train_1331,,3.0,,,,B,0.0,False,0.0,0.0,0.0
+F06-J-078,F06,Tumakuru_TipturTownPS9006/2023,Hurt / intimidation,323 504 506,J-078,train_1776,5.0,,,,,A,1.0,False,0.75,0.0,2.0
+F06-J-207,F06,Tumakuru_TipturTownPS9006/2023,Hurt / intimidation,323 504 506,J-207,train_1548,4.0,,,,,A,1.5,False,0.75,1.0,2.0
+F06-J-150,F06,Tumakuru_TipturTownPS9006/2023,Hurt / intimidation,323 504 506,J-150,train_806,,,,4.0,5.0,D|E,1.0,False,0.14285714285714285,0.0,2.0
+F06-J-050,F06,Tumakuru_TipturTownPS9006/2023,Hurt / intimidation,323 504 506,J-050,train_1534,,5.0,,,,B,1.5,False,0.0,1.0,2.0
+F06-J-043,F06,Tumakuru_TipturTownPS9006/2023,Hurt / intimidation,323 504 506,J-043,train_434,,,2.0,5.0,,C|D,1.0,False,0.25,0.0,2.0
+F06-J-089,F06,Tumakuru_TipturTownPS9006/2023,Hurt / intimidation,323 504 506,J-089,train_1495,3.0,,,,,A,1.0,False,0.75,0.0,2.0
+F06-J-146,F06,Tumakuru_TipturTownPS9006/2023,Hurt / intimidation,323 504 506,J-146,train_22,,2.0,5.0,1.0,1.0,B|C|D|E,1.5,False,0.0,1.0,2.0
+F06-J-018,F06,Tumakuru_TipturTownPS9006/2023,Hurt / intimidation,323 504 506,J-018,train_566,2.0,,,,,A,1.0,False,0.75,0.0,2.0
+F06-J-061,F06,Tumakuru_TipturTownPS9006/2023,Hurt / intimidation,323 504 506,J-061,train_1821,,1.0,3.0,3.0,2.0,B|C|D|E,1.0,False,0.0,0.0,2.0
+F07-J-181,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-181,train_1626,,3.0,,,5.0,B|E,0.0,False,0.3333333333333333,0.0,0.0
+F07-J-209,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-209,train_411,,,,,1.0,E,0.0,False,0.0,0.0,0.0
+F07-J-043,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-043,train_434,,,,,2.0,E,0.0,False,0.1111111111111111,0.0,0.0
+F07-J-039,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-039,train_247,,1.0,,,4.0,B|E,0.0,False,0.0,0.0,0.0
+F07-J-053,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-053,train_61,4.0,,1.0,1.0,,A|C|D,1.5,False,0.6,1.0,2.0
+F07-J-102,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-102,train_1716,,,,,3.0,E,0.0,False,0.0,0.0,0.0
+F07-J-132,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-132,train_467,,,4.0,5.0,,C|D,1.5,False,0.3,1.0,2.0
+F07-J-151,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-151,train_722,3.0,,,,,A,1.5,False,0.75,1.0,2.0
+F07-J-183,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-183,train_955,,2.0,,,,B,1.5,False,0.2,1.0,2.0
+F07-J-006,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-006,train_798,,5.0,,,,B,1.5,False,0.2,1.0,2.0
+F07-J-146,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-146,train_22,,,5.0,4.0,,C|D,1.5,False,0.2857142857142857,1.0,2.0
+F07-J-041,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-041,train_1426,5.0,,,,,A,2.0,True,0.6,2.0,2.0
+F07-J-047,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-047,train_608,2.0,,,,,A,1.5,False,0.75,1.0,2.0
+F07-J-050,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-050,train_1534,,,3.0,3.0,,C|D,2.0,True,0.4,2.0,2.0
+F07-J-157,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-157,train_1573,1.0,,,,,A,1.5,False,1.0,1.0,2.0
+F07-J-111,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-111,train_732,,4.0,2.0,2.0,,B|C|D,1.5,False,0.3333333333333333,1.0,2.0
+F08-J-034,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-034,train_557,3.0,,,,,A,3.0,True,0.5,3.0,3.0
+F08-J-062,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-062,train_1360,1.0,,,,,A,1.5,False,0.6666666666666666,1.0,2.0
+F08-J-146,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-146,train_22,,,1.0,1.0,1.0,C|D|E,2.0,False,0.3333333333333333,1.0,3.0
+F08-J-144,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-144,train_192,,4.0,5.0,5.0,4.0,B|C|D|E,0.0,False,0.3333333333333333,0.0,0.0
+F08-J-127,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-127,train_1870,2.0,,,,,A,1.5,False,0.6666666666666666,1.0,2.0
+F08-J-039,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-039,train_247,,1.0,,,,B,0.0,False,0.0,0.0,0.0
+F08-J-074,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-074,train_1646,,,,,5.0,E,0.0,False,0.058823529411764705,0.0,0.0
+F08-J-036,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-036,train_691,5.0,,,,,A,1.5,False,0.4,1.0,2.0
+F08-J-220,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-220,train_1874,4.0,,,,,A,1.5,False,0.5,1.0,2.0
+F08-J-052,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-052,train_1106,,,3.0,,,C,2.0,True,0.2857142857142857,2.0,2.0
+F08-J-100,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-100,train_1308,,2.0,2.0,2.0,2.0,B|C|D|E,0.5,False,0.25,0.0,1.0
+F08-J-063,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-063,train_745,,5.0,,3.0,,B|D,2.0,False,0.1,1.0,3.0
+F08-J-061,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-061,train_1821,,3.0,4.0,4.0,3.0,B|C|D|E,0.0,False,0.1,0.0,0.0
+F09-J-053,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-053,train_61,,,3.0,3.0,,C|D,1.0,False,0.5,0.0,2.0
+F09-J-157,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-157,train_1573,4.0,,,,,A,2.0,True,0.75,2.0,2.0
+F09-J-047,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-047,train_608,5.0,,,,,A,1.5,False,0.6,1.0,2.0
+F09-J-088,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-088,train_777,,,,,5.0,E,1.0,False,0.2,0.0,2.0
+F09-J-099,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-099,train_1331,,5.0,,,,B,0.0,False,0.0,0.0,0.0
+F09-J-184,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-184,train_1186,1.0,,,,,A,1.0,False,0.5714285714285714,0.0,2.0
+F09-J-006,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-006,train_798,,2.0,,,,B,2.0,True,0.16666666666666666,2.0,2.0
+F09-J-011,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-011,train_1152,3.0,,,,,A,1.5,False,0.75,1.0,2.0
+F09-J-146,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-146,train_22,,4.0,4.0,4.0,1.0,B|C|D|E,1.5,False,0.25,1.0,2.0
+F09-J-151,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-151,train_722,,,1.0,1.0,4.0,C|D|E,2.0,False,0.6,1.0,3.0
+F09-J-050,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-050,train_1534,,,,,2.0,E,1.5,False,0.3333333333333333,1.0,2.0
+F09-J-183,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-183,train_955,,1.0,,,,B,1.5,False,0.16666666666666666,1.0,2.0
+F09-J-091,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-091,train_395,,,,,3.0,E,1.5,False,0.125,1.0,2.0
+F09-J-098,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-098,train_556,,3.0,,,,B,1.5,False,0.1111111111111111,1.0,2.0
+F09-J-079,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-079,train_1158,,,5.0,5.0,,C|D,1.5,False,0.42857142857142855,1.0,2.0
+F09-J-178,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-178,train_1303,2.0,,,,,A,1.5,False,0.36363636363636365,1.0,2.0
+F09-J-132,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-132,train_467,,,2.0,2.0,,C|D,1.5,False,0.2727272727272727,1.0,2.0
+F10-J-176,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-176,train_392,,3.0,,,,B,0.0,False,0.0,0.0,0.0
+F10-J-028,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-028,train_880,4.0,,1.0,1.0,,A|C|D,1.5,False,0.45454545454545453,1.0,2.0
+F10-J-007,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-007,train_1824,,2.0,,,,B,0.0,False,0.0,0.0,0.0
+F10-J-181,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-181,train_1626,,1.0,,5.0,2.0,B|D|E,0.0,False,0.0,0.0,0.0
+F10-J-021,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-021,train_1131,1.0,,,,,A,1.0,False,0.2857142857142857,0.0,2.0
+F10-J-224,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-224,train_1525,5.0,,,,,A,1.5,False,0.4166666666666667,1.0,2.0
+F10-J-222,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-222,train_457,,,4.0,3.0,,C|D,2.0,True,0.3333333333333333,2.0,2.0
+F10-J-146,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-146,train_22,,,,,5.0,E,1.0,False,0.07692307692307693,0.0,2.0
+F10-J-061,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-061,train_1821,,4.0,,,,B,0.0,False,0.0,0.0,0.0
+F10-J-134,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-134,train_1654,,,,,4.0,E,1.5,False,0.14285714285714285,1.0,2.0
+F10-J-118,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-118,train_2109,,,2.0,2.0,1.0,C|D|E,2.0,True,0.2857142857142857,2.0,2.0
+F10-J-015,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-015,train_1814,2.0,,3.0,4.0,,A|C|D,2.0,True,0.625,2.0,2.0
+F10-J-036,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-036,train_691,,,,,3.0,E,1.5,False,0.08333333333333333,1.0,2.0
+F10-J-201,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-201,train_1204,,,5.0,,,C,1.5,False,0.26666666666666666,1.0,2.0
+F10-J-014,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-014,train_351,,5.0,,,,B,0.0,False,0.0,0.0,0.0
+F10-J-094,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-094,train_659,3.0,,,,,A,1.5,False,0.45454545454545453,1.0,2.0
+F11-J-222,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-222,train_457,,2.0,,1.0,1.0,B|D|E,1.0,False,0.0,1.0,1.0
+F11-J-057,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-057,train_1621,,,,,5.0,E,1.5,False,0.14285714285714285,1.0,2.0
+F11-J-045,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-045,train_370,3.0,,,,,A,0.0,False,0.42857142857142855,0.0,0.0
+F11-J-146,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-146,train_22,,,3.0,3.0,3.0,C|D|E,1.5,False,0.25,1.0,2.0
+F11-J-211,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-211,train_665,,3.0,,,,B,0.0,False,0.0,0.0,0.0
+F11-J-192,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-192,train_1555,,1.0,,5.0,,B|D,2.0,True,0.2,2.0,2.0
+F11-J-161,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-161,train_931,2.0,,,,,A,0.0,False,0.5,0.0,0.0
+F11-J-079,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-079,train_1158,,,2.0,4.0,,C|D,1.5,False,0.25,1.0,2.0
+F11-J-061,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-061,train_1821,,,4.0,,,C,1.0,False,0.18181818181818182,0.0,2.0
+F11-J-171,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-171,train_1982,4.0,,,,,A,1.5,False,0.42857142857142855,1.0,2.0
+F11-J-214,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-214,train_731,,4.0,,,,B,0.5,False,0.0,1.0,0.0
+F11-J-056,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-056,train_1369,1.0,,,,,A,1.5,False,0.25,1.0,2.0
+F11-J-053,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-053,train_61,,5.0,1.0,2.0,4.0,B|C|D|E,1.0,False,0.2857142857142857,0.0,2.0
+F11-J-090,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-090,train_541,,,5.0,,,C,1.5,False,0.5,1.0,2.0
+F11-J-134,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-134,train_1654,,,,,2.0,E,1.5,False,0.0,2.0,1.0
+F11-J-025,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-025,train_468,5.0,,,,,A,0.5,False,0.375,1.0,0.0
+F12-J-037,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-037,train_632,,4.0,,,,B,1.5,False,0.14285714285714285,1.0,2.0
+F12-J-065,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-065,train_42,2.0,,,,,A,2.0,True,0.5,2.0,2.0
+F12-J-026,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-026,train_504,3.0,,,,,A,1.5,False,0.5,1.0,2.0
+F12-J-088,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-088,train_777,,,3.0,4.0,,C|D,2.0,True,0.2222222222222222,2.0,2.0
+F12-J-213,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-213,train_727,,,,,4.0,E,1.5,False,0.1111111111111111,1.0,2.0
+F12-J-005,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-005,train_1095,,3.0,,,,B,2.5,True,0.3333333333333333,2.0,3.0
+F12-J-067,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-067,train_455,,2.0,,,,B,1.0,False,0.0,1.0,1.0
+F12-J-141,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-141,train_2008,,,5.0,2.0,3.0,C|D|E,1.5,False,0.25,1.0,2.0
+F12-J-111,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-111,train_732,,1.0,4.0,5.0,,B|C|D,1.5,False,0.14285714285714285,1.0,2.0
+F12-J-096,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-096,train_1521,5.0,,,,,A,2.5,True,0.5,3.0,2.0
+F12-J-043,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-043,train_434,,,,,1.0,E,0.5,False,0.0,0.0,1.0
+F12-J-033,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-033,train_992,4.0,,,,,A,2.0,True,0.5,2.0,2.0
+F12-J-223,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-223,train_431,,,,,2.0,E,0.0,False,0.0,0.0,0.0
+F12-J-069,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-069,train_1113,1.0,,,,,A,3.0,True,0.6666666666666666,3.0,3.0
+F12-J-076,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-076,train_108,,,2.0,3.0,,C|D,2.0,True,0.4,2.0,2.0
+F12-J-177,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-177,train_972,,5.0,,,,B,1.0,False,0.25,0.0,2.0
+F12-J-081,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-081,train_1201,,,1.0,1.0,,C|D,2.0,True,0.2222222222222222,2.0,2.0
+F12-J-154,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-154,train_20,,,,,5.0,E,1.5,False,0.1111111111111111,1.0,2.0
+F13-J-107,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-107,train_1865,,5.0,,,,B,0.5,False,0.0,0.0,1.0
+F13-J-116,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-116,train_1550,1.0,,,,,A,1.5,False,1.0,1.0,2.0
+F13-J-009,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-009,train_1209,5.0,,,,,A,1.5,False,0.4117647058823529,1.0,2.0
+F13-J-039,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-039,train_247,,2.0,,,,B,1.0,False,0.07692307692307693,0.0,2.0
+F13-J-017,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-017,train_419,,1.0,2.0,3.0,1.0,B|C|D|E,2.0,True,0.125,2.0,2.0
+F13-J-124,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-124,train_104,,,4.0,,,C,2.5,True,0.5555555555555556,2.0,3.0
+F13-J-115,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-115,train_1422,,4.0,,,,B,0.5,False,0.0,0.0,1.0
+F13-J-027,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-027,train_1983,,,3.0,5.0,5.0,C|D|E,1.0,False,0.38461538461538464,0.0,2.0
+F13-J-148,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-148,train_1273,,3.0,,,,B,0.0,False,0.0,0.0,0.0
+F13-J-051,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-051,train_993,2.0,,,,,A,2.0,True,0.5833333333333334,2.0,2.0
+F13-J-209,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-209,train_411,,,,2.0,2.0,D|E,1.5,False,0.3333333333333333,1.0,2.0
+F13-J-074,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-074,train_1646,4.0,,1.0,1.0,3.0,A|C|D|E,2.5,True,0.4375,2.0,3.0
+F13-J-187,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-187,train_50,3.0,,,,,A,1.5,False,0.4666666666666667,1.0,2.0
+F13-J-032,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-032,train_1302,,,5.0,4.0,4.0,C|D|E,2.0,False,0.5,1.0,3.0
+F14-J-229,F14,Haveri_RanebennurTownPS9014/2023,Theft / house-breaking / robbery,379,J-229,train_2077,,,1.0,,,C,0.0,False,0.1111111111111111,0.0,0.0
+F14-J-115,F14,Haveri_RanebennurTownPS9014/2023,Theft / house-breaking / robbery,379,J-115,train_1422,,4.0,,,,B,0.0,False,0.0,0.0,0.0
+F14-J-120,F14,Haveri_RanebennurTownPS9014/2023,Theft / house-breaking / robbery,379,J-120,train_1634,,,,5.0,5.0,D|E,1.5,False,0.0,0.0,3.0
+F14-J-196,F14,Haveri_RanebennurTownPS9014/2023,Theft / house-breaking / robbery,379,J-196,train_563,1.0,,,,,A,0.0,False,1.0,0.0,0.0
+F14-J-119,F14,Haveri_RanebennurTownPS9014/2023,Theft / house-breaking / robbery,379,J-119,train_32,,1.0,4.0,,,B|C,0.0,False,0.0,0.0,0.0
+F14-J-158,F14,Haveri_RanebennurTownPS9014/2023,Theft / house-breaking / robbery,379,J-158,train_241,,,,3.0,3.0,D|E,1.0,False,0.0,0.0,2.0
+F14-J-139,F14,Haveri_RanebennurTownPS9014/2023,Theft / house-breaking / robbery,379,J-139,train_1227,2.0,,,,,A,0.0,False,1.0,0.0,0.0
+F14-J-185,F14,Haveri_RanebennurTownPS9014/2023,Theft / house-breaking / robbery,379,J-185,train_1737,,5.0,,2.0,2.0,B|D|E,1.5,False,0.0,1.0,2.0
+F14-J-166,F14,Haveri_RanebennurTownPS9014/2023,Theft / house-breaking / robbery,379,J-166,train_348,,,3.0,,,C,0.0,False,0.3333333333333333,0.0,0.0
+F14-J-191,F14,Haveri_RanebennurTownPS9014/2023,Theft / house-breaking / robbery,379,J-191,train_1765,3.0,,,,,A,0.0,False,1.0,0.0,0.0
+F14-J-149,F14,Haveri_RanebennurTownPS9014/2023,Theft / house-breaking / robbery,379,J-149,train_941,,,,4.0,4.0,D|E,1.5,False,0.0,1.0,2.0
+F14-J-084,F14,Haveri_RanebennurTownPS9014/2023,Theft / house-breaking / robbery,379,J-084,train_2046,,,2.0,,,C,0.0,False,0.08333333333333333,0.0,0.0
+F14-J-031,F14,Haveri_RanebennurTownPS9014/2023,Theft / house-breaking / robbery,379,J-031,train_1718,,3.0,,1.0,1.0,B|D|E,1.5,False,0.0,1.0,2.0
+F14-J-131,F14,Haveri_RanebennurTownPS9014/2023,Theft / house-breaking / robbery,379,J-131,train_750,4.0,,,,,A,0.0,False,0.5,0.0,0.0
+F14-J-169,F14,Haveri_RanebennurTownPS9014/2023,Theft / house-breaking / robbery,379,J-169,train_1197,5.0,,,,,A,0.0,False,0.5,0.0,0.0
+F14-J-212,F14,Haveri_RanebennurTownPS9014/2023,Theft / house-breaking / robbery,379,J-212,train_2041,,2.0,5.0,,,B|C,0.0,False,0.0,0.0,0.0
+F15-J-064,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-064,train_609,5.0,,,,,A,1.5,False,0.45454545454545453,1.0,2.0
+F15-J-074,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-074,train_1646,,,2.0,2.0,2.0,C|D|E,1.0,False,0.29411764705882354,0.0,2.0
+F15-J-212,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-212,train_2041,,2.0,3.0,3.0,,B|C|D,2.0,True,0.125,2.0,2.0
+F15-J-031,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-031,train_1718,,,4.0,4.0,4.0,C|D|E,1.5,False,0.3076923076923077,1.0,2.0
+F15-J-103,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-103,train_1615,,5.0,,,,B,0.0,False,0.0,0.0,0.0
+F15-J-162,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-162,train_210,2.0,,,,,A,1.5,False,0.625,1.0,2.0
+F15-J-209,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-209,train_411,,,,,5.0,E,1.0,False,0.26666666666666666,0.0,2.0
+F15-J-194,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-194,train_1471,1.0,,,,,A,1.0,False,0.35294117647058826,0.0,2.0
+F15-J-219,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-219,train_734,,,5.0,5.0,,C|D,1.5,False,0.36363636363636365,1.0,2.0
+F15-J-003,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-003,train_66,3.0,,,,,A,1.5,False,0.5,1.0,2.0
+F15-J-027,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-027,train_1983,,1.0,1.0,1.0,1.0,B|C|D|E,1.5,False,0.3076923076923077,1.0,2.0
+F15-J-193,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-193,train_1832,,3.0,,,,B,0.0,False,0.0,0.0,0.0
+F15-J-158,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-158,train_241,,,,,3.0,E,1.0,False,0.07142857142857142,0.0,2.0
+F15-J-136,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-136,train_660,,4.0,,,,B,0.0,False,0.0,0.0,0.0
+F15-J-227,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-227,train_521,4.0,,,,,A,1.5,False,0.45454545454545453,1.0,2.0
+F16-J-001,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-001,train_1179,,,,5.0,,D,1.5,False,0.2857142857142857,1.0,2.0
+F16-J-039,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-039,train_247,,2.0,2.0,2.0,,B|C|D,1.0,False,0.1111111111111111,0.0,2.0
+F16-J-167,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-167,train_397,4.0,,,,,A,1.0,False,0.2727272727272727,0.0,2.0
+F16-J-031,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-031,train_1718,,,,,2.0,E,1.0,False,0.07692307692307693,0.0,2.0
+F16-J-022,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-022,train_631,2.0,,,,,A,1.0,False,0.375,0.0,2.0
+F16-J-231,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-231,train_1225,,,3.0,3.0,,C|D,1.5,False,0.6666666666666666,1.0,2.0
+F16-J-115,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-115,train_1422,,4.0,,,,B,0.0,False,0.0,0.0,0.0
+F16-J-075,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-075,train_753,,,4.0,,,C,1.5,False,0.5,1.0,2.0
+F16-J-027,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-027,train_1983,,3.0,1.0,1.0,1.0,B|C|D|E,1.5,False,0.16666666666666666,1.0,2.0
+F16-J-083,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-083,train_1423,,,,,5.0,E,1.0,False,0.125,0.0,2.0
+F16-J-106,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-106,train_1554,3.0,,,,,A,1.0,False,0.3333333333333333,0.0,2.0
+F16-J-082,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-082,train_658,,1.0,,,4.0,B|E,2.0,False,0.0,3.0,1.0
+F16-J-073,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-073,train_1582,,,5.0,4.0,,C|D,1.0,False,0.18181818181818182,0.0,2.0
+F16-J-017,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-017,train_419,,,,,3.0,E,1.0,False,0.25,0.0,2.0
+F16-J-136,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-136,train_660,,5.0,,,,B,0.0,False,0.0,0.0,0.0
+F16-J-116,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-116,train_1550,1.0,,,,,A,1.5,False,0.42857142857142855,1.0,2.0
+F16-J-051,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-051,train_993,5.0,,,,,A,1.0,False,0.25,0.0,2.0
+F17-J-115,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-115,train_1422,,1.0,,,,B,0.0,False,0.0,0.0,0.0
+F17-J-149,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-149,train_941,,,,,3.0,E,2.5,True,0.2,2.0,3.0
+F17-J-158,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-158,train_241,,,,,4.0,E,1.0,False,0.18181818181818182,0.0,2.0
+F17-J-105,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-105,train_1838,2.0,,,,,A,1.5,False,0.6666666666666666,1.0,2.0
+F17-J-155,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-155,train_364,1.0,,,,,A,1.0,False,0.6666666666666666,0.0,2.0
+F17-J-230,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-230,train_1689,,3.0,,,1.0,B|E,1.5,False,0.2,1.0,2.0
+F17-J-228,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-228,train_2116,,4.0,,,,B,0.0,False,0.0,0.0,0.0
+F17-J-031,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-031,train_1718,,,2.0,2.0,,C|D,1.5,False,0.36363636363636365,1.0,2.0
+F17-J-030,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-030,train_1036,,,5.0,5.0,2.0,C|D|E,1.0,False,0.11764705882352941,0.0,2.0
+F17-J-193,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-193,train_1832,,5.0,,,,B,0.0,False,0.0,0.0,0.0
+F17-J-119,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-119,train_32,,2.0,,,,B,0.0,False,0.0,0.0,0.0
+F17-J-054,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-054,train_1730,,,1.0,1.0,5.0,C|D|E,2.0,True,0.375,2.0,2.0
+F17-J-027,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-027,train_1983,,,3.0,3.0,,C|D,1.0,False,0.25,0.0,2.0
+F17-J-116,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-116,train_1550,4.0,,,,,A,1.5,False,0.5714285714285714,1.0,2.0
+F17-J-074,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-074,train_1646,,,4.0,4.0,,C|D,1.0,False,0.25,0.0,2.0
+F17-J-071,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-071,train_1939,3.0,,,,,A,1.5,False,0.6666666666666666,1.0,2.0
+F17-J-121,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-121,train_789,5.0,,,,,A,1.0,False,0.5,0.0,2.0
+F18-J-017,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-017,train_419,,,,,5.0,E,1.5,False,0.2,1.0,2.0
+F18-J-195,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-195,train_1683,,1.0,4.0,4.0,,B|C|D,0.5,False,0.0,0.0,1.0
+F18-J-110,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-110,train_1530,,2.0,,,,B,0.0,False,0.0,0.0,0.0
+F18-J-167,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-167,train_397,2.0,,,,,A,1.0,False,0.36363636363636365,0.0,2.0
+F18-J-031,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-031,train_1718,,,5.0,5.0,3.0,C|D|E,1.0,False,0.15384615384615385,0.0,2.0
+F18-J-158,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-158,train_241,,,2.0,2.0,1.0,C|D|E,1.0,False,0.18181818181818182,0.0,2.0
+F18-J-206,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-206,train_10,,3.0,,,,B,0.0,False,0.0,0.0,0.0
+F18-J-051,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-051,train_993,3.0,,,,,A,1.0,False,0.3333333333333333,0.0,2.0
+F18-J-104,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-104,train_1511,,,,,4.0,E,1.5,False,0.1111111111111111,1.0,2.0
+F18-J-187,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-187,train_50,4.0,,,,,A,1.0,False,0.26666666666666666,0.0,2.0
+F18-J-027,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-027,train_1983,,4.0,1.0,1.0,2.0,B|C|D|E,1.0,False,0.15384615384615385,0.0,2.0
+F18-J-074,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-074,train_1646,5.0,,3.0,3.0,,A|C|D,1.0,False,0.25,0.0,2.0
+F18-J-116,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-116,train_1550,1.0,,,,,A,1.0,False,0.5714285714285714,0.0,2.0
+F18-J-115,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-115,train_1422,,5.0,,,,B,0.0,False,0.0,0.0,0.0
+F19-J-158,F19,Koppal_GangavathiTownPS9019/2023,Other / none stated,,J-158,train_241,,,,1.0,1.0,D|E,3.0,True,0.0,3.0,3.0
+F19-J-110,F19,Koppal_GangavathiTownPS9019/2023,Other / none stated,,J-110,train_1530,,3.0,3.0,,,B|C,3.0,True,0.0,3.0,3.0
+F19-J-027,F19,Koppal_GangavathiTownPS9019/2023,Other / none stated,,J-027,train_1983,,,,2.0,2.0,D|E,0.5,False,0.0,0.0,1.0
+F19-J-048,F19,Koppal_GangavathiTownPS9019/2023,Other / none stated,,J-048,train_1320,,2.0,2.0,,,B|C,3.0,True,0.0,3.0,3.0
+F19-J-024,F19,Koppal_GangavathiTownPS9019/2023,Other / none stated,,J-024,train_1592,,5.0,5.0,,,B|C,2.5,True,0.0,2.0,3.0
+F19-J-206,F19,Koppal_GangavathiTownPS9019/2023,Other / none stated,,J-206,train_10,,1.0,1.0,,,B|C,3.0,True,0.0,3.0,3.0
+F19-J-116,F19,Koppal_GangavathiTownPS9019/2023,Other / none stated,,J-116,train_1550,,,,3.0,3.0,D|E,0.5,False,0.0,0.0,1.0
+F19-J-083,F19,Koppal_GangavathiTownPS9019/2023,Other / none stated,,J-083,train_1423,,,,5.0,5.0,D|E,0.0,False,0.0,0.0,0.0
+F19-J-017,F19,Koppal_GangavathiTownPS9019/2023,Other / none stated,,J-017,train_419,,,,4.0,4.0,D|E,0.0,False,0.0,0.0,0.0
+F19-J-095,F19,Koppal_GangavathiTownPS9019/2023,Other / none stated,,J-095,train_1935,,4.0,4.0,,,B|C,3.0,True,0.0,3.0,3.0
+F20-J-226,F20,Bidar_BasavakalyanTownPS9020/2022,Cheating / breach of trust,420,J-226,train_920,2.0,,,,,A,2.0,True,1.0,2.0,2.0
+F20-J-059,F20,Bidar_BasavakalyanTownPS9020/2022,Cheating / breach of trust,420,J-059,train_1432,4.0,,,,,A,1.5,False,1.0,1.0,2.0
+F20-J-209,F20,Bidar_BasavakalyanTownPS9020/2022,Cheating / breach of trust,420,J-209,train_411,,,,3.0,2.0,D|E,1.0,False,0.07692307692307693,0.0,2.0
+F20-J-027,F20,Bidar_BasavakalyanTownPS9020/2022,Cheating / breach of trust,420,J-027,train_1983,,2.0,1.0,1.0,1.0,B|C|D|E,1.0,False,0.09090909090909091,0.0,2.0
+F20-J-086,F20,Bidar_BasavakalyanTownPS9020/2022,Cheating / breach of trust,420,J-086,train_1999,,1.0,,,5.0,B|E,1.5,False,0.0,1.0,2.0
+F20-J-077,F20,Bidar_BasavakalyanTownPS9020/2022,Cheating / breach of trust,420,J-077,train_2029,,,4.0,,,C,1.0,False,0.5,0.0,2.0
+F20-J-136,F20,Bidar_BasavakalyanTownPS9020/2022,Cheating / breach of trust,420,J-136,train_660,,5.0,,,,B,2.0,False,0.0,1.0,3.0
+F20-J-017,F20,Bidar_BasavakalyanTownPS9020/2022,Cheating / breach of trust,420,J-017,train_419,,,2.0,2.0,3.0,C|D|E,1.5,False,0.5,1.0,2.0
+F20-J-080,F20,Bidar_BasavakalyanTownPS9020/2022,Cheating / breach of trust,420,J-080,train_1469,5.0,,,,,A,1.5,False,1.0,1.0,2.0
+F20-J-230,F20,Bidar_BasavakalyanTownPS9020/2022,Cheating / breach of trust,420,J-230,train_1689,,,5.0,,,C,1.5,False,0.5,1.0,2.0
+F20-J-039,F20,Bidar_BasavakalyanTownPS9020/2022,Cheating / breach of trust,420,J-039,train_247,,4.0,,,,B,0.0,False,0.0,0.0,0.0
+F20-J-126,F20,Bidar_BasavakalyanTownPS9020/2022,Cheating / breach of trust,420,J-126,train_1290,3.0,,,,,A,1.0,False,1.0,0.0,2.0
+F20-J-113,F20,Bidar_BasavakalyanTownPS9020/2022,Cheating / breach of trust,420,J-113,train_523,,,,5.0,,D,1.0,False,0.14285714285714285,0.0,2.0
+F20-J-189,F20,Bidar_BasavakalyanTownPS9020/2022,Cheating / breach of trust,420,J-189,train_1815,,3.0,,,4.0,B|E,0.0,False,0.0,0.0,0.0
+F20-J-158,F20,Bidar_BasavakalyanTownPS9020/2022,Cheating / breach of trust,420,J-158,train_241,,,3.0,4.0,,C|D,2.0,False,0.1111111111111111,1.0,3.0
+F20-J-218,F20,Bidar_BasavakalyanTownPS9020/2022,Cheating / breach of trust,420,J-218,train_374,1.0,,,,,A,1.5,False,1.0,1.0,2.0
+F21-J-027,F21,BengaluruCity_PeenyaPS9021/2023,Other / none stated,,J-027,train_1983,,,,2.0,2.0,D|E,0.0,False,0.0,0.0,0.0
+F21-J-017,F21,BengaluruCity_PeenyaPS9021/2023,Other / none stated,,J-017,train_419,,,,1.0,1.0,D|E,0.5,False,0.0,0.0,1.0
+F21-J-138,F21,BengaluruCity_PeenyaPS9021/2023,Other / none stated,,J-138,train_1965,,1.0,1.0,,,B|C,2.5,True,0.0,3.0,2.0
+F21-J-164,F21,BengaluruCity_PeenyaPS9021/2023,Other / none stated,,J-164,train_1213,,5.0,5.0,,,B|C,2.5,True,0.0,2.0,3.0
+F21-J-190,F21,BengaluruCity_PeenyaPS9021/2023,Other / none stated,,J-190,train_1795,,,,5.0,5.0,D|E,0.5,False,0.0,0.0,1.0
+F21-J-019,F21,BengaluruCity_PeenyaPS9021/2023,Other / none stated,,J-019,train_1344,,2.0,2.0,,,B|C,2.0,True,0.0,2.0,2.0
+F21-J-133,F21,BengaluruCity_PeenyaPS9021/2023,Other / none stated,,J-133,train_99,,4.0,4.0,,,B|C,1.5,False,0.0,1.0,2.0
+F21-J-209,F21,BengaluruCity_PeenyaPS9021/2023,Other / none stated,,J-209,train_411,,,,3.0,3.0,D|E,0.0,False,0.0,0.0,0.0
+F21-J-030,F21,BengaluruCity_PeenyaPS9021/2023,Other / none stated,,J-030,train_1036,,,,4.0,4.0,D|E,2.0,False,0.0,1.0,3.0
+F21-J-066,F21,BengaluruCity_PeenyaPS9021/2023,Other / none stated,,J-066,train_138,,3.0,3.0,,,B|C,2.0,True,0.0,2.0,2.0
+F22-J-115,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-115,train_1422,,,2.0,5.0,,C|D,1.0,False,0.16666666666666666,0.0,2.0
+F22-J-017,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-017,train_419,,,1.0,2.0,5.0,C|D|E,1.0,False,0.25,0.0,2.0
+F22-J-137,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-137,train_623,,1.0,,,,B,2.5,True,0.0,2.0,3.0
+F22-J-197,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-197,train_836,,,,,4.0,E,1.0,False,0.125,0.0,2.0
+F22-J-092,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-092,train_27,3.0,,,,,A,1.0,False,0.4,0.0,2.0
+F22-J-143,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-143,train_1986,,,3.0,,,C,1.0,False,0.1111111111111111,0.0,2.0
+F22-J-012,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-012,train_744,2.0,,,,,A,1.0,False,0.5,0.0,2.0
+F22-J-136,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-136,train_660,,2.0,,,,B,2.5,True,0.0,2.0,3.0
+F22-J-156,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-156,train_900,,,,3.0,2.0,D|E,1.0,False,0.16666666666666666,0.0,2.0
+F22-J-213,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-213,train_727,,,4.0,,,C,1.0,False,0.1111111111111111,0.0,2.0
+F22-J-114,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-114,train_897,,3.0,,,,B,2.5,True,0.0,2.0,3.0
+F22-J-221,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-221,train_35,1.0,,,,,A,1.0,False,0.5,0.0,2.0
+F22-J-013,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-013,train_1045,,5.0,,,,B,2.0,False,0.0,1.0,3.0
+F22-J-068,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-068,train_1042,5.0,,,,,A,1.0,False,0.4,0.0,2.0
+F22-J-164,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-164,train_1213,,4.0,,,,B,2.5,True,0.0,2.0,3.0
+F22-J-083,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-083,train_1423,,,5.0,1.0,1.0,C|D|E,1.0,False,0.125,0.0,2.0
+F22-J-018,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-018,train_566,4.0,,,,,A,1.0,False,0.4,0.0,2.0
+F22-J-140,F22,Chikkamagaluru_KadurPS9022/2023,Hurt / intimidation,447 504 506,J-140,train_1527,,,,4.0,3.0,D|E,1.0,False,0.0625,0.0,2.0
+F23-J-027,F23,KGF_BangarpetPS9023/2024,Cheating / breach of trust,420,J-027,train_1983,,,4.0,4.0,4.0,C|D|E,1.0,False,0.09090909090909091,0.0,2.0
+F23-J-083,F23,KGF_BangarpetPS9023/2024,Cheating / breach of trust,420,J-083,train_1423,,,,5.0,5.0,D|E,1.5,False,0.16666666666666666,1.0,2.0
+F23-J-158,F23,KGF_BangarpetPS9023/2024,Cheating / breach of trust,420,J-158,train_241,,,2.0,3.0,3.0,C|D|E,2.0,False,0.1111111111111111,1.0,3.0
+F23-J-017,F23,KGF_BangarpetPS9023/2024,Cheating / breach of trust,420,J-017,train_419,,5.0,1.0,2.0,2.0,B|C|D|E,2.0,True,0.5,2.0,2.0
+F23-J-124,F23,KGF_BangarpetPS9023/2024,Cheating / breach of trust,420,J-124,train_104,,,5.0,,,C,1.5,False,0.14285714285714285,1.0,2.0
+F23-J-226,F23,KGF_BangarpetPS9023/2024,Cheating / breach of trust,420,J-226,train_920,2.0,,,,,A,2.0,True,1.0,2.0,2.0
+F23-J-209,F23,KGF_BangarpetPS9023/2024,Cheating / breach of trust,420,J-209,train_411,,,3.0,1.0,1.0,C|D|E,1.0,False,0.07692307692307693,0.0,2.0
+F23-J-059,F23,KGF_BangarpetPS9023/2024,Cheating / breach of trust,420,J-059,train_1432,4.0,,,,,A,1.5,False,1.0,1.0,2.0
+F23-J-095,F23,KGF_BangarpetPS9023/2024,Cheating / breach of trust,420,J-095,train_1935,,3.0,,,,B,1.5,False,0.0,1.0,2.0
+F23-J-218,F23,KGF_BangarpetPS9023/2024,Cheating / breach of trust,420,J-218,train_374,1.0,,,,,A,1.5,False,1.0,1.0,2.0
+F23-J-136,F23,KGF_BangarpetPS9023/2024,Cheating / breach of trust,420,J-136,train_660,,4.0,,,,B,2.0,False,0.0,1.0,3.0
+F23-J-055,F23,KGF_BangarpetPS9023/2024,Cheating / breach of trust,420,J-055,train_1944,,2.0,,,,B,2.0,False,0.0,1.0,3.0
+F23-J-080,F23,KGF_BangarpetPS9023/2024,Cheating / breach of trust,420,J-080,train_1469,5.0,,,,,A,1.5,False,1.0,1.0,2.0
+F23-J-164,F23,KGF_BangarpetPS9023/2024,Cheating / breach of trust,420,J-164,train_1213,,1.0,,,,B,1.5,False,0.0,1.0,2.0
+F23-J-126,F23,KGF_BangarpetPS9023/2024,Cheating / breach of trust,420,J-126,train_1290,3.0,,,,,A,1.0,False,1.0,0.0,2.0
+F24-J-173,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-173,train_1812,,,2.0,2.0,2.0,C|D|E,2.5,True,0.42857142857142855,2.0,3.0
+F24-J-112,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-112,train_1744,,,3.0,4.0,4.0,C|D|E,2.0,False,0.5,1.0,3.0
+F24-J-161,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-161,train_931,4.0,,,,,A,1.0,False,0.6666666666666666,0.0,2.0
+F24-J-214,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-214,train_731,,1.0,,,,B,0.5,False,0.0,0.0,1.0
+F24-J-111,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-111,train_732,,5.0,,,,B,0.0,False,0.0,0.0,0.0
+F24-J-182,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-182,train_292,,,4.0,3.0,3.0,C|D|E,2.0,True,0.2,2.0,2.0
+F24-J-072,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-072,train_1074,5.0,,,,,A,1.5,False,0.6666666666666666,1.0,2.0
+F24-J-163,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-163,train_554,2.0,,,,,A,1.5,False,0.38461538461538464,0.0,3.0
+F24-J-217,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-217,train_324,,2.0,,,,B,0.0,False,0.0,0.0,0.0
+F24-J-058,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-058,train_1842,1.0,,,,,A,1.5,False,0.7142857142857143,1.0,2.0
+F24-J-078,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-078,train_1776,3.0,,,,,A,1.5,False,0.8,1.0,2.0
+F24-J-160,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-160,train_847,,3.0,5.0,5.0,,B|C|D,2.0,False,0.14285714285714285,1.0,3.0
+F24-J-205,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-205,train_451,,,1.0,1.0,1.0,C|D|E,2.0,True,0.3,2.0,2.0
+F24-J-181,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-181,train_1626,,4.0,,,5.0,B|E,1.0,False,0.2,0.0,2.0
+F25-J-186,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-186,train_1159,,,,,3.0,E,2.5,True,0.0,2.0,3.0
+F25-J-154,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-154,train_20,,,,,4.0,E,2.5,True,0.0,2.0,3.0
+F25-J-029,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-029,train_1330,,,3.0,4.0,,C|D,0.0,False,0.08333333333333333,0.0,0.0
+F25-J-067,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-067,train_455,,2.0,,,,B,1.0,False,0.0,1.0,1.0
+F25-J-208,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-208,train_1937,3.0,,,,,A,0.0,False,0.15384615384615385,0.0,0.0
+F25-J-088,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-088,train_777,,,,3.0,2.0,D|E,2.5,True,0.0,2.0,3.0
+F25-J-225,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-225,train_1207,2.0,,,,,A,0.0,False,0.2857142857142857,0.0,0.0
+F25-J-042,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-042,train_603,5.0,,,,,A,0.5,False,0.5,0.0,1.0
+F25-J-152,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-152,train_2118,,,5.0,,,C,0.0,False,0.2,0.0,0.0
+F25-J-085,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-085,train_928,1.0,,,,,A,0.0,False,0.2857142857142857,0.0,0.0
+F25-J-006,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-006,train_798,,5.0,,,,B,1.5,False,0.0,1.0,2.0
+F25-J-053,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-053,train_61,,,,,5.0,E,1.0,False,0.0,0.0,2.0
+F25-J-159,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-159,train_81,4.0,,,,,A,0.0,False,0.5,0.0,0.0
+F25-J-111,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-111,train_732,,1.0,,,,B,1.0,False,0.0,0.0,2.0
+F25-J-223,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-223,train_431,,,2.0,,,C,0.0,False,0.14285714285714285,0.0,0.0
+F25-J-214,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-214,train_731,,3.0,,,,B,0.5,False,0.0,0.0,1.0
+F25-J-135,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-135,train_538,,,1.0,2.0,,C|D,1.0,False,0.25,0.0,2.0
+F25-J-165,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-165,train_2065,,4.0,,1.0,1.0,B|D|E,2.5,True,0.0,3.0,2.0
+F25-J-182,F25,Ballari_KampliPS9025/2023,Sexual offences against women,354 509,J-182,train_292,,,4.0,5.0,,C|D,1.5,False,0.125,1.0,2.0
+F26-J-076,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-076,train_108,,4.0,,,,B,1.5,False,0.16666666666666666,1.0,2.0
+F26-J-204,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-204,train_1170,5.0,,,,,A,2.0,False,0.42857142857142855,1.0,3.0
+F26-J-111,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-111,train_732,,1.0,,,2.0,B|E,0.0,False,0.0,0.0,0.0
+F26-J-016,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-016,train_561,,,5.0,5.0,5.0,C|D|E,2.5,True,0.2,2.0,3.0
+F26-J-129,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-129,train_1460,2.0,,3.0,3.0,,A|C|D,3.0,True,0.6,3.0,3.0
+F26-J-067,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-067,train_455,,3.0,,,4.0,B|E,1.5,False,0.3333333333333333,1.0,2.0
+F26-J-186,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-186,train_1159,4.0,,4.0,4.0,,A|C|D,1.5,False,0.42857142857142855,1.0,2.0
+F26-J-046,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-046,train_1260,1.0,,,,,A,2.5,True,0.6,2.0,3.0
+F26-J-214,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-214,train_731,,2.0,,,,B,0.0,False,0.0,0.0,0.0
+F26-J-142,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-142,train_601,,,2.0,2.0,1.0,C|D|E,1.5,False,0.2857142857142857,1.0,2.0
+F26-J-039,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-039,train_247,,5.0,,,,B,0.0,False,0.0,0.0,0.0
+F26-J-154,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-154,train_20,3.0,,1.0,1.0,3.0,A|C|D|E,2.5,True,0.42857142857142855,2.0,3.0
+F27-J-175,F27,Bagalkot_MudholPS9027/2024,Murder / attempt to murder,201 302 304B 34 498A,J-175,train_1657,1.0,,,,,A,2.0,True,0.5714285714285714,2.0,2.0
+F27-J-088,F27,Bagalkot_MudholPS9027/2024,Murder / attempt to murder,201 302 304B 34 498A,J-088,train_777,3.0,,,,,A,2.0,True,0.4444444444444444,2.0,2.0
+F27-J-183,F27,Bagalkot_MudholPS9027/2024,Murder / attempt to murder,201 302 304B 34 498A,J-183,train_955,,3.0,,,,B,1.0,False,0.14285714285714285,0.0,2.0
+F27-J-174,F27,Bagalkot_MudholPS9027/2024,Murder / attempt to murder,201 302 304B 34 498A,J-174,train_1044,,,,,2.0,E,0.0,False,0.1111111111111111,0.0,0.0
+F27-J-039,F27,Bagalkot_MudholPS9027/2024,Murder / attempt to murder,201 302 304B 34 498A,J-039,train_247,,4.0,,,,B,0.0,False,0.0,0.0,0.0
+F27-J-043,F27,Bagalkot_MudholPS9027/2024,Murder / attempt to murder,201 302 304B 34 498A,J-043,train_434,,,,,4.0,E,0.0,False,0.09090909090909091,0.0,0.0
+F27-J-156,F27,Bagalkot_MudholPS9027/2024,Murder / attempt to murder,201 302 304B 34 498A,J-156,train_900,,,,,3.0,E,0.0,False,0.125,0.0,0.0
+F27-J-053,F27,Bagalkot_MudholPS9027/2024,Murder / attempt to murder,201 302 304B 34 498A,J-053,train_61,,,5.0,5.0,,C|D,1.0,False,0.42857142857142855,0.0,2.0
+F27-J-081,F27,Bagalkot_MudholPS9027/2024,Murder / attempt to murder,201 302 304B 34 498A,J-081,train_1201,,5.0,4.0,4.0,,B|C|D,1.5,False,0.18181818181818182,1.0,2.0
+F27-J-111,F27,Bagalkot_MudholPS9027/2024,Murder / attempt to murder,201 302 304B 34 498A,J-111,train_732,,1.0,1.0,1.0,5.0,B|C|D|E,1.0,False,0.25,0.0,2.0
+F27-J-070,F27,Bagalkot_MudholPS9027/2024,Murder / attempt to murder,201 302 304B 34 498A,J-070,train_306,5.0,,,,,A,3.0,True,0.3333333333333333,3.0,3.0
+F27-J-102,F27,Bagalkot_MudholPS9027/2024,Murder / attempt to murder,201 302 304B 34 498A,J-102,train_1716,,,,,1.0,E,0.0,False,0.0,0.0,0.0
+F27-J-141,F27,Bagalkot_MudholPS9027/2024,Murder / attempt to murder,201 302 304B 34 498A,J-141,train_2008,,,2.0,2.0,,C|D,2.5,True,0.3333333333333333,2.0,3.0
+F27-J-186,F27,Bagalkot_MudholPS9027/2024,Murder / attempt to murder,201 302 304B 34 498A,J-186,train_1159,2.0,,3.0,3.0,,A|C|D,2.5,True,0.5,2.0,3.0
+F27-J-097,F27,Bagalkot_MudholPS9027/2024,Murder / attempt to murder,201 302 304B 34 498A,J-097,train_890,4.0,,,,,A,2.0,True,0.4444444444444444,2.0,2.0
+F27-J-214,F27,Bagalkot_MudholPS9027/2024,Murder / attempt to murder,201 302 304B 34 498A,J-214,train_731,,2.0,,,,B,0.5,False,0.0,0.0,1.0
+F28-J-218,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-218,train_374,1.0,,,,,A,0.0,False,1.0,0.0,0.0
+F28-J-059,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-059,train_1432,4.0,,,,,A,0.0,False,1.0,0.0,0.0
+F28-J-007,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-007,train_1824,,1.0,,2.0,2.0,B|D|E,0.5,False,0.0,1.0,0.0
+F28-J-230,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-230,train_1689,,,2.0,4.0,,C|D,0.0,False,0.5,0.0,0.0
+F28-J-106,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-106,train_1554,,,,1.0,1.0,D|E,1.5,False,0.1111111111111111,1.0,2.0
+F28-J-080,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-080,train_1469,5.0,,,,,A,0.0,False,1.0,0.0,0.0
+F28-J-049,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-049,train_68,,,4.0,,,C,0.0,False,0.25,0.0,0.0
+F28-J-126,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-126,train_1290,3.0,,,,,A,0.0,False,1.0,0.0,0.0
+F28-J-027,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-027,train_1983,,,3.0,,,C,0.0,False,0.09090909090909091,0.0,0.0
+F28-J-226,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-226,train_920,2.0,,,,,A,0.0,False,1.0,0.0,0.0
+F28-J-181,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-181,train_1626,,4.0,,,,B,0.5,False,0.0,1.0,0.0
+F28-J-039,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-039,train_247,,2.0,,5.0,4.0,B|D|E,0.0,False,0.0,0.0,0.0
+F28-J-122,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-122,train_1715,,3.0,,,5.0,B|E,0.0,False,0.0,0.0,0.0
+F28-J-199,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-199,train_1029,,,,,3.0,E,2.0,True,0.0,2.0,2.0
+F28-J-128,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-128,train_1629,,,5.0,,,C,0.0,False,0.1,0.0,0.0
+F28-J-217,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-217,train_324,,5.0,,,,B,0.0,False,0.0,0.0,0.0
+F28-J-017,F28,BelagaviCity_MalmarutiPS9028/2023,Cheating / breach of trust,420,J-017,train_419,,,1.0,3.0,,C|D,0.0,False,0.5,0.0,0.0
+F29-J-172,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-172,train_181,5.0,,,,,A,1.5,False,0.5,0.0,3.0
+F29-J-200,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-200,train_1957,2.0,,,,,A,2.0,False,0.4,1.0,3.0
+F29-J-029,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-029,train_1330,4.0,,1.0,1.0,1.0,A|C|D|E,2.0,False,0.18181818181818182,1.0,3.0
+F29-J-035,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-035,train_1061,3.0,,3.0,4.0,,A|C|D,2.0,False,0.2222222222222222,1.0,3.0
+F29-J-040,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-040,train_1816,,3.0,,,,B,0.0,False,0.0,0.0,0.0
+F29-J-109,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-109,train_1571,,2.0,,3.0,3.0,B|D|E,0.0,False,0.0,0.0,0.0
+F29-J-189,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-189,train_1815,,,5.0,,,C,0.0,False,0.3333333333333333,0.0,0.0
+F29-J-101,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-101,train_888,,5.0,,,,B,0.0,False,0.0,0.0,0.0
+F29-J-186,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-186,train_1159,,,4.0,5.0,,C|D,0.0,False,0.125,0.0,0.0
+F29-J-181,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-181,train_1626,,1.0,2.0,2.0,2.0,B|C|D|E,0.5,False,0.5,0.0,1.0
+F29-J-174,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-174,train_1044,,,,,5.0,E,0.0,False,0.16666666666666666,0.0,0.0
+F29-J-020,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-020,train_1577,1.0,,,,,A,2.5,True,0.6666666666666666,2.0,3.0
+F29-J-130,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-130,train_1921,,4.0,,,4.0,B|E,0.0,False,0.0,0.0,0.0
+F30-J-139,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-139,train_1227,2.0,,,,,A,1.0,False,1.0,0.0,2.0
+F30-J-191,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-191,train_1765,3.0,,,,,A,1.0,False,1.0,0.0,2.0
+F30-J-166,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-166,train_348,,,2.0,2.0,2.0,C|D|E,1.5,False,0.3333333333333333,1.0,2.0
+F30-J-203,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-203,train_1210,,5.0,,,,B,0.0,False,0.0,0.0,0.0
+F30-J-117,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-117,train_447,,3.0,,,,B,0.0,False,0.0,0.0,0.0
+F30-J-169,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-169,train_1197,5.0,,,,,A,1.0,False,0.5,0.0,2.0
+F30-J-179,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-179,train_1977,,,3.0,3.0,3.0,C|D|E,2.0,True,0.125,2.0,2.0
+F30-J-039,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-039,train_247,,2.0,,,,B,0.0,False,0.0,0.0,0.0
+F30-J-147,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-147,train_1091,,1.0,1.0,1.0,1.0,B|C|D|E,2.0,True,0.16666666666666666,2.0,2.0
+F30-J-168,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-168,train_1834,,4.0,,,,B,1.0,False,0.0,2.0,0.0
+F30-J-196,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-196,train_563,1.0,,,,,A,1.0,False,1.0,0.0,2.0
+F30-J-229,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-229,train_2077,,,5.0,5.0,5.0,C|D|E,1.5,False,0.1111111111111111,1.0,2.0
+F30-J-063,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-063,train_745,,,4.0,4.0,4.0,C|D|E,1.0,False,0.1111111111111111,0.0,2.0
+F30-J-131,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-131,train_750,4.0,,,,,A,1.0,False,0.5,0.0,2.0

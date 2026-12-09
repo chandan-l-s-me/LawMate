@@ -1,0 +1,69 @@
+Full expanded pool fold 1 complete
+Full expanded pool fold 2 complete
+Full expanded pool fold 3 complete
+Full expanded pool fold 4 complete
+Full expanded pool fold 5 complete
+{
+  "status": "Retrospective full-section development; not independent test",
+  "metrics": {
+    "legacy": {
+      "precision5": 0.74,
+      "ndcg5": 0.6192315053505698,
+      "recall5": 0.34199666618784264
+    },
+    "train_expanded_eligible": {
+      "precision5": 0.7666666666666667,
+      "ndcg5": 0.589724863500578,
+      "recall5": 0.33146349565467215
+    },
+    "train_original_eligible": {
+      "precision5": 0.76,
+      "ndcg5": 0.5817983833581141,
+      "recall5": 0.3249367952309129
+    }
+  },
+  "paired": {
+    "precision5_vs_legacy": {
+      "delta": 0.026666666666666672,
+      "ci95": [
+        -0.06666666666666665,
+        0.10666666666666667
+      ]
+    },
+    "precision5_vs_train_original_eligible": {
+      "delta": 0.006666666666666665,
+      "ci95": [
+        -0.05333333333333334,
+        0.06666666666666664
+      ]
+    },
+    "ndcg5_vs_legacy": {
+      "delta": -0.029506641849992,
+      "ci95": [
+        -0.12102439055530313,
+        0.05298311659371727
+      ]
+    },
+    "ndcg5_vs_train_original_eligible": {
+      "delta": 0.007926480142463825,
+      "ci95": [
+        -0.05367181127415767,
+        0.06617512064560784
+      ]
+    },
+    "recall5_vs_legacy": {
+      "delta": -0.010533170533170537,
+      "ci95": [
+        -0.08010719373219373,
+        0.042511090761090733
+      ]
+    },
+    "recall5_vs_train_original_eligible": {
+      "delta": 0.0065267004237592385,
+      "ci95": [
+        -0.026662727591036422,
+        0.03932156698149343
+      ]
+    }
+  }
+}

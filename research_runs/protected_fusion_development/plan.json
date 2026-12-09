@@ -1,0 +1,23 @@
+{
+  "status": "Retrospective expanded-pool development; not independent",
+  "models": [
+    "logistic_0.1",
+    "logistic_1",
+    "extra_trees",
+    "random_forest",
+    "gradient_boosting"
+  ],
+  "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "selection": "Four inner FIR-grouped folds; P@5 then nDCG@5; choose model and blend without outer labels",
+  "metric_pool": "558 graded pairs; full-condition candidates from eight actual source lists",
+  "candidate_count": 471,
+  "graded_pairs": 558,
+  "unchanged_grades": true,
+  "partial_Rating": "Not accessed"
+}

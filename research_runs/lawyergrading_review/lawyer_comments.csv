@@ -1,0 +1,31 @@
+pair_id,fir,judgment,GRADE,Rating,Short Comment
+F01-J-236,F01,J-236,1,0,unrelated facts and issues
+F01-J-170,F01,J-170,1,0,unrelated facts and issue; summarisation not accurate
+F01-J-228,F01,J-228,2,1,"relevant, however summary is incomplete"
+F01-J-161,F01,J-161,2,1,relevant but summary excludes the relevant portions of the judgement
+F01-J-263,F01,J-263,1,1,relevant but summary excludes the relevant portions of the judgement
+F01-J-211,F01,J-211,1,1,summary incomplete
+F02-J-020,F02,J-020,2,1,different factual matrix; points of law are relevant
+F02-J-050,F02,J-050,2,1,summary incomplete 
+F03-J-022,F03,J-022,3,2,summary incomplete
+F03-J-240,F03,J-240,2,1,summary incomplete
+F03-J-011,F03,J-011,2,1,summary incomplete
+F04-J-031,F04,J-031,0,0,no relevance
+F04-J-042,F04,J-042,0,0,unrelated offence
+F04-J-185,F04,J-185,0,0,procedural law issue
+F04-J-048,F04,J-048,3,0,different offence
+F04-J-071,F04,J-071,1,0,unrelated offence 
+F06-J-124,F06,J-124,0,0,no relevance
+F06-J-263,F06,J-263,1,0, no relevance
+F07-J-299,F07,J-299,2,3,helpful
+F07-J-113,F07,J-113,1,0,no relevance
+F07-J-087,F07,J-087,0,0,no relevance
+F08-J-303,F08,J-303,1,0,unrelated dispute
+F08-J-123,F08,J-123,1,0,unrelated offence
+F08-J-134,F08,J-134,1,0,unrelated dispute
+F08-J-214,F08,J-214,0,0,unrelated dispute
+F08-J-186,F08,J-186,1,0,unrelated dispute 
+F09-J-325,F09,J-325,1,0,unrelated
+F10-J-123,F10,J-123,1,0,unrelated facts
+F10-J-094,F10,J-094,1,0,unrelated facts
+F10-J-031,F10,J-031,0,0,different offence 

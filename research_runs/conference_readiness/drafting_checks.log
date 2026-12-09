@@ -1,0 +1,76 @@
+
+prompt shape matches the fine-tune
+  ok    input_text byte-identical to step2
+  ok    instruction · criminal_complaint
+  ok    instruction · anticipatory_bail
+  ok    messages roles
+  ok    user turn joins instruction and input with a blank line
+
+a PDF upload and a corpus row reach the adapter identically
+  ok    PDF context == corpus context
+  ok    PDF name column dropped from accused
+
+age/sex normalisation
+  ok    None → []
+  ok    empty string → []
+  ok    corpus string passes through
+  ok    bare dict wrapped
+  ok    two rows
+
+section labelling
+  ok    bare numbers prefixed
+  ok    already-prefixed not doubled
+  ok    letter sub-section kept
+  ok    duplicates collapsed
+  ok    empty → Not specified in prompt
+
+section selection and provenance
+  ok    declared wins over neighbourhood
+  ok    declared source
+  ok    declared ignores the floor (511 not added)
+  ok    inferred keeps sections at or above the floor
+  ok    inferred source
+  ok    below-floor section dropped, not silently
+  ok    floor recorded
+  ok    support carries the weights that justify each section
+
+corrections beat extraction
+  ok    station override applied
+  ok    section override applied
+  ok    override marks its own provenance
+
+language guard
+  ok    Kannada facts rejected
+  ok    English facts accepted
+  ok    stray Kannada digits tolerated
+
+facts budget
+  ok    long facts clipped
+  ok    clipping is reported
+  ok    short facts not flagged
+
+authorities are rendered, not generated
+  ok    every retrieved judgment appears
+  ok    matched sections shown
+  ok    empty case list → empty block
+  ok    model output cannot reach this block
+
+all checks passed
+
+────────────────────────────────────────────────────────────────────────────
+prompt the adapter will receive, for an inferred-section FIR:
+────────────────────────────────────────────────────────────────────────────
+[system]
+You are an expert Indian legal drafter specializing in Karnataka court documents. Use ONLY the facts explicitly supplied below. A short accurate draft is better than an invented complete one. Do not invent actions, witnesses, evidence, relationships, motives, admissions, prior history, arrest details, locking, forced entry, or statements about what anyone knows or believes. Do not infer that an accused is known to the complainant. Preserve dates and chronology exactly; do not add 'the same day' or 'the next day' unless supplied. If a required fact is absent, write [NOT PROVIDED] or omit that assertion. Do not invent case citations or statutory explanations. Write concise numbered paragraphs without repeating allegations.
+
+[user]
+You are an expert Indian legal drafter. Draft a Anticipatory Bail for a Karnataka court based on the following FIR details.
+
+Police Station: Adugodi PS, Bengaluru City
+Date: 02/01/2021
+IPC Sections: IPC 379, IPC 427
+Victim details: []
+Accused details: [{"age": "20", "sex": "Male"}]
+Facts: That on 02/01/2021 at about 21:30 hours, the complainant Paul, resident of Adugodi, left his motorcycle bearing registration KA-01-AB-1234 parked outside his residence. On returning at about 06:00 hours the following morning he found the motorcycle missing. Enquiries with neighbours revealed that an unknown person had been seen near the vehicle. The complainant therefore lodged this report.
+
+section provenance: inferred (floor 0.4, dropped ['323'])

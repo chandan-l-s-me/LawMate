@@ -1,0 +1,911 @@
+{
+ "meta": {
+  "model": "Hybrid retrieval (semantic + statutory fusion, alpha=0.1)",
+  "corpus_size": 2122,
+  "n_queries": 10,
+  "top_k": 10,
+  "total_results": 100
+ },
+ "queries": [
+  {
+   "query_no": 1,
+   "bucket": "1-2",
+   "title": "Kamayani D Ixit v. Sunita Dixit, 2020",
+   "sections": "12, 482",
+   "acts": "CrPC",
+   "excerpt": "This application under [SECTION] of [ACT] has been filed for quashing further proceedings in Case No.06/[SECTION]16 (Domestic Violence) pending before the Court of JMFC, Gwalior under [SECTION] of Protection of Women from Domestic Violence Act, [SECTION]05 [in short [ACT] ].\n\nThe necessary facts for the disposal of the present application in short are that the respondent has filed an application under [SECTION] of [ACT] for reliefs under [SECTION], [SECTION], [SECTION], [SECTION] and [SECTION] of [ACT] against the applicant and other persons, which is pending before the Court of JMFC, Gwalior. The Magistrate has issued summons on the said complaint to the respondents mentioned therein, including the applicant. \u2026",
+   "results": [
+    {
+     "result_id": "Q01-R01",
+     "rank": 1,
+     "title": "Shri Amit Sundra S/O Shri Satish v. Ms. Sheetal Khanna W/O Shri Amit, 2020",
+     "sections": "482",
+     "acts": "CrPC",
+     "excerpt": "1. The appellant has filed the present petition under Article 227 of the Constitution of India challenging the impugned order dated 1st August, 2007 passed by the Ld. Metropolitan Magistrate, New Delhi.\n\n2. The respondent herein had filed an application under Section 23 of The Protection of Woman from Domestic Violence Act, 2005 before the Magistrate praying for grant of interim relief seeking therein her entry into the shared house hold at 7, Sunder Nagar, New Delhi and also prayed for interim maintenance of Rs. 45,000/- per month.\n\n3. Vide the impugned order, the Ld. Magistrate directed the present petitioners to allow the respondent to enter into the aforesaid shared house hold at Delhi and stay over there under the prosecution of Protection Officer. Petitioners were also directed to pay interim maintenance of Rs. 8,000/- per month to the respondent. However, it was made clear that this relief passed in the favor of the respondent shall not create any special equities in her favor for passing any further order in the case and nothing in this order shall have any effect upon the merits of the case.\n\n4. Being dissatisfied with the order passed by the Magistrate, the appellants challenged this order by way of present petition. Along with this petition an application under Section 482 Cr.P.C. has also been filed seeking stay of the operation of the impugned order and for giving a direction to the Protection Officer to remove the respondent and her family members from the house.\n\n5. On the stay application, an ex-parte order was passed by this Court on 10th August, 2007, staying the operation of the impugned order dated 1st August, 2007. \u2026"
+    },
+    {
+     "result_id": "Q01-R02",
+     "rank": 2,
+     "title": "(untitled)",
+     "sections": "12",
+     "acts": "(none identified)",
+     "excerpt": "An aggrieved person or a Protection Officer or any other person on behalf of the aggrieved person may present an application to the Magistrate seeking one or more reliefs under this Act Provided that before passing any order on such application, the Magistrate shall take into consideration any domestic incident report received by him from the Protection Officer or the service provider.\n\nThe relief sought for under sub-section 1 may include a relief for issuance of an order for payment of compensation or damages without prejudice to the right of such person to institute a suit for compensation or damages for the injuries caused by the acts of domestic violence committed by the respondent Provided that where a decree for any amount as compensation or damages has been passed by any court in favour of the aggrieved person, the amount, if any, paid or payable in pursuance of the order made by the Magistrate under this Act shall be set off against the amount payable under such decree and the decree shall, notwithstanding anything contained in the Code of Civil Procedure, 1908 5 of 1908 , or any other law for the time being in force, be executable for the balance amount, if any, left after s uch set off.\n\nEvery application under sub-section 1 shall be in such form and contain such particulars as may be prescribed or as nearly as possible thereto.\n\nThe Magistrate shall fix the first date of hearing, which shall not ordinarily be beyond three days from the date of receipt of the application by the court.\n\nThe Magistrate shall endeavour to dispose of every application made under sub-section 1 within a period of sixty days from the date of its first hearing."
+    },
+    {
+     "result_id": "Q01-R03",
+     "rank": 3,
+     "title": "Umesh Sharma v. State, 2020",
+     "sections": "482",
+     "acts": "CrPC",
+     "excerpt": "1. This is a petition under [SECTION] of the [ACT] challenging the Order of the learned Sessions Judge dated 29th January, 2009, whereby he directed respondent No.2, Shri [ENTITY], husband of the petitioner-[ENTITY] to pay rent of Rs.5,000/- per month to her for maintaining an alternative accommodation w.e.f. 7 th February, 2009. The petitioner was directed to vacate the shared household within 15 days of receiving the first payment of Rs.5,000/-.\n\n2. A perusal of the Order dated 16th April, 2008, passed by the learned Metropolitan Magistrate, would show that the petitioner, Smt. [ENTITY], filed an application under [SECTION] of [ACT], seeking restraint order against the respondents [ENTITY], who is her brother-in-law, [ENTITY], who is her father-in-law and [ENTITY], who is her husband, alleging torture and cruelty with her, besides demand of dowry and ill-treatment. She sought order restraining the respondents from dispossessing her or her son from shared flat bearing No.A-18-C, Second Floor, Janta Flats, Raghubir Nagar, New Delhi.\n\n3. The respondents contested the application, claiming that house No. A-18-C, Second Floor, Janta Flats, Raghubir Nagar, New Delhi is owned by respondent No.2- [ENTITY]. The learned Metropolitan Magistrate restrained the respondents from dispossessing the petitioner from the aforesaid house and from disturbing her possession in any manner. The Order of the learned Metropolitan Magistrate was, however, modified by the learned Additional Sessions Judge, relying upon the decision of Honble Supreme Court in [PRECEDENT]. \u2026"
+    },
+    {
+     "result_id": "Q01-R04",
+     "rank": 4,
+     "title": "Shallu Mehta & Another v. State Of Punjab, 2020",
+     "sections": "482",
+     "acts": "CrPC",
+     "excerpt": "The present petition has been filed by the complainant- wife as well as husband jointly for quashing of the FIR 65 dated 22.04.2011 under [SECTION], [SECTION] [ACT] P S City Moga, District Moga on the basis of compromise.\n\nBoth the petitioners are present in Court along with their Counsel. The aforesaid FIR was got registered by the complainant wife petitioner No. 1 herein against her husband (petitioner No. 2). The matrimonial dispute between the parties led to filing of the same FIR. Now, as per both the petitioners, the matter has been amicably resolved and the complainant-wife is happily residing with her husband (petitioner No. 2) in her matrimonial home. Copy of the compromise dated 17.01.2012 has peen attached with this petition as P2.\n\nFrom the above, it is clear that the matter has been resolved amicably and the complainant wife (petitioner No. 1) is happily residing with her husband (petitioner No. 2) in her matrimonial home. Allowing the criminal proceedings to continue in such life cases, would be nothing but a sheer misuse of process of law.\n\nThe Full Bench of this Court in the case of Kulwinder Singh and others v. [ENTITY] and another-2007(3) RCR (Criminal) 1052 has observed as under:- \u2026"
+    },
+    {
+     "result_id": "Q01-R05",
+     "rank": 5,
+     "title": "Mr. Miraj Mehta v. Mrs. Nidhi Shah, 2020",
+     "sections": "12",
+     "acts": "(none identified)",
+     "excerpt": "insistence, she returned to Bangalore on 08.11.[SECTION]13 and having regard to her fragile mental state, her parents took her to a Psychiatrist. She was diagnosed with depression, anxiety and panic disorder and was suggested medication. Upon follow-up, the Doctor opined that she should remain with the family for a period of two months. During this time, accused No.1 wrote letter threatening to initiate proceedings for divorce in the US and in the said circumstances, she was constrained to present the petition for divorce for the very same reason. Thus, she prayed for appropriate orders under [SECTION], [SECTION], [SECTION] and [SECTION] of the Act.\n\n3. Accused No.1 (petitioner in Crl.P.No.7987/[SECTION]17) and accused Nos.2 and 3 (petitioners in Crl.P.No.5551/[SECTION]17) the in- laws of respondent have sought to quash the aforesaid proceedings on the following grounds:\n\n(i) Respondent is a permanent resident of USA and as such, in view of [SECTION] of [ACT], learned Magistrate has no jurisdiction to conduct enquiry into the alleged offences and to issue notice to the petitioners.\n\n(ii) The application does not make out the ingredients of [SECTION], [SECTION], [SECTION], [SECTION] and [SECTION] of the Act insofar as petitioners are concerned.\n\n(iii) Respondent is a permanent resident of USA and works for gain in USA. She got married in USA and has her permanent residence and permanent residence permit in the USA and as such, respondent cannot invoke the provisions of the Act. \u2026"
+    },
+    {
+     "result_id": "Q01-R06",
+     "rank": 6,
+     "title": "Moosa v. Sub Inspector Of Police, 2020",
+     "sections": "482",
+     "acts": "CrPC",
+     "excerpt": "1. The above Criminal Miscellaneous Cases are filed under Section 432 of the Code of Criminal Procedure seeking to quash the criminal proceedings initiated against the petitioners herein on the ground that the co-accused in the respective cases were acquitted on trial. The case of the petitioners who were absconders were separated and are now proceeded with in their respective cases. The co-accused against whom case was proceeded with earlier were finally acquitted on appreciation of the evidence in each of the cases above. It was contended that as the prosecution failed to prove the guilt of any of them, no useful purpose will be served by conducting trial against them and it will be an abuse of process of the court and to secure the ends of justice further proceedings against the petitioners is to be quashed. In support thereof reliance was placed on the decision of a Division Bench of this Court in Arun Kumar v. State of Kerala . Crl. M.C. Nos. 1053, 1067 & 1078/2005 came up for consideration before a Learned Judge of this Court who after referring to the decisions in Joy v. State of Kerala 2002 (3) KLT 425, Chellappan v. State of Kerala 1992(1) KLT 609, Balakrishna Pillai v. State of Kerala 1971 KLT SN.3, Felix v. State and Ors. 1980 KLT 612 and also Arun Kumar's case cited supra, was of the view that there is apparent conflict in the Division Bench and Single Bench rulings of this Court and the matter required to be referred to a Full Bench In the reference order, Ramkumar, J. also expressed his feeling that granting relief to an absconder accused may give a wrong message to a law abiding co-accused who stood trial that it was foolish on his part to attend the proces \u2026"
+    },
+    {
+     "result_id": "Q01-R07",
+     "rank": 7,
+     "title": "D. Vinod Shivappa v. Nanda Belliappa, 2020",
+     "sections": "482",
+     "acts": "CrPC",
+     "excerpt": "CASE NO.: Appeal (crl.) 1255-1261 of 2004 PETITIONER: D. Vinod Shivappa RESPONDENT: Nanda Belliappa DATE OF JUDGMENT: 25/05/2006 BENCH: B. P. SINGH & R.V. RAVEENDAN JUDGMENT:\n\nThese seven appeals arise out of seven separate orders passed by a learned Single Judge of the Karnataka High Court on July 19, 2004 dismissing seven criminal petitions filed under Section 482 of the Code of Criminal Procedure for setting aside the orders of the JMFC Medikeri issuing process against the appellant on the complaints filed by the respondent under Section 138 of the Negotiable Instruments Act, 1881 (for short 'Act').\n\nThe facts of the cases are similar and the same question arises for consideration in each of the appeals. The only distinction is that whereas in Criminal Appeal Nos. 1256 and 1257 of 2004 the notices sent to the appellant were returned with the endorsement \"addressee always absent during delivery time. Hence returned to sender\", in the remaining five cases the notices were returned with the endorsement \"party not in station. Arrival not known.\" \u2026"
+    },
+    {
+     "result_id": "Q01-R08",
+     "rank": 8,
+     "title": "Amar Nath & Others v. State Of Haryana & Others, 2019",
+     "sections": "482",
+     "acts": "CrPC",
+     "excerpt": "s petition under ss. 397 and 482 of the Code of Criminal Procedure, 1973, for quashing the order of the Judicial Magistrate, the High Court held that the Judicial Magistrate\\ \u2026"
+    },
+    {
+     "result_id": "Q01-R09",
+     "rank": 9,
+     "title": "Saju v. State Of Kerala, 2020",
+     "sections": "482",
+     "acts": "CrPC",
+     "excerpt": "IN THE HIGH COURT OF KERALA AT ERNAKULAM PRESENT THE HONOURABLE MR. JUSTICE RAJA VIJAYARAGHAVAN V THURSDAY, THE 22ND DAY OF NOVEMBER 2018 / 1ST AGRAHAYANA, 1940 [CASE NUMBER] [CASE NUMBER] ON THE FILES OF THE J.M.F.C.-II, KOLLAM CRIME NO. 589/2010 OF KOTTIYAM POLICE STATION , KOLLAM PETITIONER/ACCUSED: SAJU, AGED 38 YEARS, S/O SHERAFFUDEEN RESIDING AT HOUSE NO.123, NATIONAL NAGAR VAYALILTHOPP KARPPOORAM CHERI, VADAKKEVILA VILLAGE, KOLLAM TALUK KOLLAM DISTRICT. BY ADVS. SRI.C.R.JAYAKUMAR SRI.NOBEL RAJU RESPONDENTS/COMPLAINANTS: 1 STATE OF KERALA, REPRESENTED BY THE PUBLIC PROSECUTOR, HIGH COURT OF KERALA, ERNAKULAM-682031 REPRESENTING THE SHO, KOTTIYAM POLICE STATION, KOLLAM DISTRICT-691571. 2 VAHIDA SALIM, AGED 49 YEARS, D/O SHEREEFA BEEVI, RESIDING AT SABITHA MANZIL, PARAKKULAM, VADAKKUMKARA KIZHAKKE CHERI, THAZHUTHALA VILLAGE, KOLLAM DISTRICT, PIN-691589. [CASE NUMBER] 2 3 SABITHA, AGED 29 YEARS, D/O. VAHIDA SALIM, RESIDING AT SABITHA MANZIL, PARAKKULAM, VADAKKUMKARA KIZHAKKE CHERI, THAZHUTHALA VILLAGE, KOLLAM DISTRICT, PIN-691589. R2 & R3 BY ADV. SRI.S.K.PRADEEP R1 BY PUBLIC PROSECUTOR SRI. [ENTITY] THIS CRIMINAL MISC. CASE HAVING COME UP FOR ADMISSION ON 22.11.2018, THE COURT ON THE SAME DAY PASSED THE FOLLOWING: [CASE NUMBER] 3 ORDER \u2026"
+    },
+    {
+     "result_id": "Q01-R10",
+     "rank": 10,
+     "title": "Municipal Corporation Of Delhi v. Purshotam Dass Jhunjunwala, 2019",
+     "sections": "482",
+     "acts": "CrPC",
+     "excerpt": "Appeal by special leave from the judgment and order dated the 5th March, 1980 of the Delhi High Court in Criminal Misc. (Main) No. 501 of 1974.\n\nV.S. Desai and Arvind Minocha for the Respondents. The Judgment of the Court was delivered by PAZAL ALI, J. This appeal by special leave is directed against a judgment dated 5.3.1980 of the Delhi High Court by which the High Court quashed the proceedings taken by the Municipal Corporation of Delhi against respondent Nos. I to\n\n11. This is a case where the facts are almost identical with the facts of Criminal Appeal No. 701 of 1980 which we have decided today, with a vital difference which we shall point out hereafter.\n\nIn this case also, Shri M.M. Gupta, Food Inspector in the Municipal Corporation of Delhi purchased a sample of milk toffees from shop of Jagdish Chander Mehta situate at Lajpat Nagar, New Delhi. The milk toffees which were purchased by the food inspector were found to be adulterated by the Public Analyst. The toffees in this case were manufactured by Hindustan Sugar Mills, Sl, Mahatma Gandhi Road, Bombay. A complaint was filed before the Metropolitan Magistrate against accused Nos. I to 12 under sections 7116117 of the Prevention of Food Adulteration Act mentioning the facts stated above. \u2026"
+    }
+   ]
+  },
+  {
+   "query_no": 2,
+   "bucket": "6+",
+   "title": "Smt. Bimla Devi v. Shri Rahul Sital, 2020",
+   "sections": "140, 149, 166, 279, 337, 338",
+   "acts": "IPC, Motor Vehicles Act",
+   "excerpt": "1. This is a claim petition which is filed under [SECTION] and [SECTION] of the [ACT], 19[SECTION] for grant of compensation.\n\n2. Respondent No. 1 is the Driver, Respondent No. 2 is the owner of the offending vehicle and Respondent No. 3 its insurer.\n\n3. It is stated in this claim petition that on 07.10.2010, at about 2:45 p.m., petitioner after finishing her work at a Kothi at Sector - 10 was going towards market of Sector - 10, with her neighbour Smt. [ENTITY] and when they were crossing the road near Godrej Apartments, one Car bearing No. DL9CS9848, being driven at a very high speed, in a rash and negligent manner hit the petitioner.\n\n4. It is stated that due to this forceful and sudden impact, petitioner fell down on the road and received severe injuries.\n\n5. It is stated that FIR No. 278/11 was registered under [SECTION] of [ACT] against Respondent No. 1 in P.S. Dwarka South, New Delhi.\n\n6. It is stated that petitioner regained consciousness at Ayushman Hospital and thereafter she was referred to J.P.N. Trauma Centre, AIIMS where she remained admitted till 21.10.2010.\n\n7. It is stated that Transiliac Plating was done on 13.10.2010 and petitioner is still under active treatment and plating MACT No. 204/12 Smt. [ENTITY] Vs. Shri [ENTITY] & Ors. Page No. 2 of 13 is yet to be removed.\n\n8. It is stated that petitioner has spent more than Rs. 1,00,000/ on her medical treatment, conveyance charges, medicines, special diet and attendance charges.\n\n9. It is also stated that removal of Transiliac Plate shall be required in future for which another expenditure of Rs. 20,000/ will be needed.\n\n10. She has deposed that she was working as a maidservant in various houses and due to the injuries, she has lost her job.\n\n11. In these circumstances, petitioner has claimed a compensation of Rs. 5,00,000/ with interest @ 18% per annum from the respondents.\n\n12. Respondent No. 1 and 2 have filed a common written statement stating that petitioner has failed to show any negligence on the part of Respondent No. 1 who was not negligent at any point of time. \u2026",
+   "results": [
+    {
+     "result_id": "Q02-R01",
+     "rank": 1,
+     "title": "Shashi Bhushan Kumar v. Rajesh Kumar, 2020",
+     "sections": "140, 149, 166, 279, 337, 338",
+     "acts": "IPC, Motor Vehicles Act",
+     "excerpt": "Final Arguments heard : 09.03.2015 Award reserved for : 07.04.2015 Date of Award : 07.04.2015 [ENTITY] Vs [ENTITY] & Ors. AWARD\n\n1. Vide this judgmentcumaward, I proceed to decide the DAR which is treated as a petition filed u/[SECTION] and [SECTION] of [ACT], as amended uptodate (hereinafter referred to as the Act) for grant of compensation in a road accident.\n\n2. It is the case of the petitioner that on 03.02.2014, the petitioner was on his duty near TPT Company, Dhaula Kuan on night duty, there he saw a vehicle in accidental condition and he reached near the accidental vehicle and was looking for the injured if any, in the meantime a Mahindra Champion bearing No.DL1LJ1750 came from Naraina side and hit the petitioner very hard. It is averred that as a result of the hit, the petitioner became critically injured and was taken to JPN Apex Trauma Centre, AIIMS. It is stated that in respect of the accident FIR No.48/14 under [SECTION] [ACT] was registered at PS South Campus. Later on the petitioner was shifted to Sir Ganga Ram Hospital where he remained admitted till 08.02.2014. He was operated at Sir Ganga Ram Hospital on 5.2.2014 and unreamed intramedullary nailing right tibia was done under GA. It is averred that the petitioner was working with L&T Ltd. through KMS Project and Services LLP Ltd. and was earning about Rs.18,000/ per month. It is averred that the petitioner remained on leave till 16.7.2014 and later on he was released from his job due to the accident. It is averred that the petitioner spent Rs.1,50,000/ on his treatment, Rs.30,000/ on conveyance, Rs.30,000/ on special diet and [ENTITY] Vs [ENTITY] & Ors. \u2026"
+    },
+    {
+     "result_id": "Q02-R02",
+     "rank": 2,
+     "title": "Vikram Singh @ Leelu & Anr v. Reliance General Insurance, 2020",
+     "sections": "140, 149, 166, 2, 279, 337, 338, 427",
+     "acts": "IPC, Motor Vehicles Act",
+     "excerpt": "This order shall dispose of [CASE NUMBER] ([ENTITY] and another v. [ENTITY] and others) and 1072 of 2013 ([ENTITY] v. [ENTITY] and others) as both the appeals arise out of the same accident. [CASE NUMBER] has been filed by the driver and the owner of the offending vehicle i.e. Bus bearing registration No.HR47A-1322 impugning the award dated 5.1.2013 passed by the Motor Accident Claims Tribunal, Rewari to the extent that recovery rights have been granted to the Insurance Company to recover the awarded amount from the present appellants.\n\n2. [CASE NUMBER] has been filed by the claimant seeking enhancement of compensation. Injured in the present case is [ENTITY] son of Shri [ENTITY].\n\n3. Facts, in brief, are that a claim petition was filed by [ENTITY] under [SECTION] and [SECTION] of the [ACT] claiming compensation to the tune of `75 lacs along with interest @ 24% per annum on account of injuries having been sustained in an accident that is stated to have occurred on 11.12.2010 while claimant [ENTITY] was going on his motorcycle and was hit by a Bus bearing registration No.HR47A- 1322 being driven in a rash and negligent manner by [ENTITY], driver. In the accident, claimant [ENTITY] is stated to have sustained simple and grievous injuries on his head as also other vital parts of the body. FIR No.274 dated 11.12.2010 under [SECTION] of [ACT] was duly lodged against the driver of the offending vehicle.\n\n1. Whether [ENTITY] sustained injuries in the accident occurred on 11.12.2010 on account of rash and negligent driving of vehicle No.HR47A-1322 by its driver respondent No.1? OPP \u2026"
+    },
+    {
+     "result_id": "Q02-R03",
+     "rank": 3,
+     "title": "Sh. Satish Kumar @ Sanky v. Ram Charan Singh, 2020",
+     "sections": "147, 149, 166, 279, 337, 338",
+     "acts": "IPC, Motor Vehicles Act",
+     "excerpt": "Presented on : 29.10.2010 Reserved for Order on : 15.04.2014 Date of Award : 21.04.2014 [CASE NUMBER] Page : 1/15 A W A R D\n\n1. This D.A. Report is filed by Investigating Officer in FIR no. 332/10 registered at PS Madhu Vihar (East) u/[SECTION] of [ACT] in which Sh. [ENTITY], the claimant had suffered grievous injuries in a road accident on 2.10.10.\n\n2. Respondent no.1 is the driver, Respondent no.2 is the owner and Respondent no.3 is the insurer of the offending vehicle.\n\n3. The facts in brief are that the claimant stated that on 02.10.2010, he was going with his friend Mr. [ENTITY] as a pillion rider on motorcycle no. DL 5S AB 1439 towards his house. As he reached near EDM Mall, Anand Vihar, suddenly a DTC bus bearing no. DL 1PB 0769 driven by respondent no.1 rashly, negligently and at a very high speed, came from wrong direction and hit the motorcycle. Claimant states that due to forceful impact, he fell down and sustained serious injuries i.e. Fracture in left thigh, Fracture shaft Femur (L), Fracture neck Femur (L) besides injuries on head, left hand and abrasions all over the body. He was removed to LBS hospital with the help of public persons. On same day he was taken to Narender Mohan Hospital, Ghaziabad. \u2026"
+    },
+    {
+     "result_id": "Q02-R04",
+     "rank": 4,
+     "title": "Shri Surender Kumar Yadav v. Shri Dinesh Paswan, 2020",
+     "sections": "140, 166, 279, 337, 338, 91",
+     "acts": "CrPC, IPC, Motor Vehicles Act",
+     "excerpt": "[CASE NUMBER] [ENTITY] v [ENTITY] & Ors. Page no. 1 of 30 Final Arguments heard : 31.01.2015 Award reserved for : 28.02.2015 Date of Award : 28.02.2015 AWARD\n\n1. Vide this judgmentcumaward, I proceed to decide the petition filed u/[SECTION] and [SECTION] of [ACT], as amended uptodate (hereinafter referred to as the Act) for grant of compensation in a road accident.\n\n2. It is the case of the petitioner that on 01.04.2013 at about 4.00 a.m. in the morning, the petitioner was on way to Tapukara, Near Gurgaon to join his duty by his Motorcycle bearing No.DL8SAZ7776 and he was driving his motorcycle in moderate speed and was in his lane and just after crossing the subway, Ring Road, Dhaula Kuan, New Delhi one Truck bearing No.HR38M9287 driven by the respondent No.1 in rash and negligent manner and also in high speed, came after crossing the divider and knocked the petitioner dangerously, resultantly the petitioner turned down on the road with his motorcycle and sustained multiple fractures and injuries upon his hip, thigh and knee and other parts of the body and the motorcycle of the claimant was also damaged badly. After the accident the petitioner was admitted in AIIMS, Trauma Centre by the police official and he got his treatment there. It is averred that the case was registered vide FIR No.103/13 at PS Delhi Cantt., u/[SECTION] [ACT]. \u2026"
+    },
+    {
+     "result_id": "Q02-R05",
+     "rank": 5,
+     "title": "At Present v. Shri Devender Singh Rawat, 2020",
+     "sections": "140, 149, 166, 279, 304A, 337",
+     "acts": "IPC, Motor Vehicles Act",
+     "excerpt": "1. Vide this judgmentcumaward, I proceed to decide petition filed u/[SECTION] and [SECTION] of [ACT], as amended uptodate (hereinafter referred to as the Act) for grant of compensation in a road accident arising out of the same accident. \u2026"
+    },
+    {
+     "result_id": "Q02-R06",
+     "rank": 6,
+     "title": ") Brijesh Kumar Srivastva v. ) Sh. Naresh Kumar, 2020",
+     "sections": "166, 279, 337, 338",
+     "acts": "IPC, Motor Vehicles Act",
+     "excerpt": "1. Petitioner aged about 21 years filed the present claim petition claiming therein a compensation of Rs. 20 lakhs alongwith interest on the ground that on 03.03.2008 at about 9.30 a.m. the petitioner was driving motorcycle no. DL-4SAG-4894 and Sh.[ENTITY] was sitting on pillion seat while proceedings from Ghevra to Narela. When the petitioner was driving his motorcycle on Narela-Bawana road and reached near school, at that time a truck dumper bearing registration no. HR-69-7292 driven by respondent no. 1 at fast speed in a rash and negligent manner came from back side and hit the motorcycle of the petitioner and due to the forceful impact the petitioner fell down and was injured. Further stated that accident was caused due to negligence on part of respondent no. 1. A criminal case under [SECTION] [ACT] was registered against respondent no.1 vide FIR No. 112/08 in police station Narela.\n\n2. Petitioner alleged that at the time of accident he was painter by profession and used to paint houses and was earning Rs. 4,500/- per month as wages. Further stated that he could not do his painting work after his accident and he remained bedridden and was unable to move. Further stated that he could not do any work for about two years on account of injuries sustained in this accident. He claimed sum of Rs. 20 lakhs alongwith interest as compensation from the respondents being driver, owner and insurance company under various pecuniary and non pecuniary heads. \u2026"
+    },
+    {
+     "result_id": "Q02-R07",
+     "rank": 7,
+     "title": "Shri Neeraj Sehrawat v. Shri Santosh Kumar, 2020",
+     "sections": "133, 140, 149, 166, 279, 337, 338, 465, 468, 471",
+     "acts": "IPC, Motor Vehicles Act",
+     "excerpt": "2. In both the claim petitions, Respondent No. 1 is the driver of the offending vehicle, Respondent No. 2 is its owner and Respondent No. 3 is the insurer.\n\n3. It is stated in the claim petition that on 04.11.10 at about 12.10 a.m. the petitioner was coming on a motorcycle bearing no. DL4SAY9377 alongwith his friend namely [ENTITY] after completion of his duties. When they reached at Chowk in front of [SECTION] Metro Station, at that time one truck bearing no. HR55A5361 came from right side and hit the petitioner's vehicle with a great force. As a result of this impact, the petitioner alongwith his friend fell down on the road and sustained multiple injuries due to rash and negligent driving of respondent no. 1.\n\n4. It is stated that petitioner was removed to DDU Hospital for treatment and was also treated at Gandhi Nursing Home where he spent Rs. 5 lacs and the treatment is still continuing.\n\n5. It is stated that petitioner was serving in DTC and he has suffered financial loss being loss of income due to this accident.\n\n7. In [CASE NUMBER] where Sh. [ENTITY] is the claimant, he has also stated similar facts as are already stated by other petitioner Sh. [ENTITY].\n\n9. This petitioner has also stated that he has suffered financial loss in the nature of loss of income as he was also employed in DTC.\n\n12. Respondent no. 2 stated in his written statement that no such accident as alleged in the claim petition has ever taken place due to rash and negligent driving of respondent no. 1.\n\n13. It is further stated that as alleged offending vehicle was duly insured with respondent no. 3, the liability, if any, is of respondent no. 3 to pay the compensation. \u2026"
+    },
+    {
+     "result_id": "Q02-R08",
+     "rank": 8,
+     "title": "Prem Nath v. Manish Goyal & Ors, 2020",
+     "sections": "140, 166, 279, 337",
+     "acts": "IPC, Motor Vehicles Act",
+     "excerpt": "1. Present claim suit has been preferred by the petitioner under [SECTION] & [SECTION] of the [ACT] (in short MV Act) claiming compensation of ` 5 lac in respect of grievous injury caused to the petitioner in a motor vehicular accident that had taken place on September 06, 2008 within jurisdiction of this Tribunal.\n\n2. Facts in brief as emerged from the claim petition are that on September 06, 2008, petitioner [ENTITY] was going on foot from his residence at main Patel Nagar to Shadipur and at about 8:45 AM when he reached near Metro Pillar No. 225, Patel Nagar Road, New Delhi, a motor cycle bearing registration No. DL-4SB-H-2444 came at high speed in a rash and negligent manner and hit the petitioner. Consequently, he fell down and sustained injuries including severe internal head injury, due to which, he became unconscious. Injured was removed to Ram Manohar Lohia Hospital where he remained admitted till September 11, 2008. It was alleged that due to accident, petitioner sustained permanent disability and he is unable to speak and walk properly. In this regard, an FIR under [SECTION] [ACT] was got registered at PS Patel Nagar.\n\n(i). It was alleged that offending vehicle was being driven by respondent no. 1 whereas it was registered in the name of respondent no. 3 and insured with respondent no.\n\n(i) Respondent No.1 in the written statement took the plea that he was driving the motor cycle very carefully at the speed of 35-45 km/h but petitioner came in a very [CASE NUMBER] PageNo.3of21 [ENTITY].ManishGoyal&ors. \u2026"
+    },
+    {
+     "result_id": "Q02-R09",
+     "rank": 9,
+     "title": "Also At v. Mohd. Noor Islam, 2020",
+     "sections": "140, 166, 279, 337",
+     "acts": "IPC, Motor Vehicles Act",
+     "excerpt": "2. Respondent no. 1 is the driver, Respondent No. 2 is the owner and Respondent no. 3 is the insurer of the offending vehicle.\n\n3. Claimant has stated in his claim petition that on 04.06.10, at about 2.00 p.m., he was at IGI Airport No. 3 when the offending vehicle bearing no. DL1LK5299 came at a high speed, in a rash and negligent manner and hit him and also hit one of his friends. As a result of this accident, the claimant sustained grievous injuries and was taken to Ayushman Hospital for treatment. Thereafter, claimant was referred to Holy Family Hospital for better treatment.\n\n4. Claimant has stated that police has registered FIR No. 312/10 at P.S. IGI Airport under [SECTION] of [ACT] against Respondent No. 1.\n\n5. Claimant has stated that at the time of accident, he was 23 years of age and was employed with L & T Ltd. at a salary of Rs. 6,000/ per month.\n\n7. Respondent No. 1 and 2 were proceeded exparte and only insurance company filed its written statement. Insurance company has stated in para 3 of its written statement as under: \"That the answering respondent denies all liabilities in this case as the Insurer, if it is found that insured vehicle No. DL1LK5299 was being driven by a person without permission or authority of the insured and the said vehicle was used contrary to the terms of the Insurance Policy, permit and was being driven by its driver without holding a proper and valid driving license.\"\n\n8. Rest of the averments of the claim petition were also denied but the factum of the insurance of the offending vehicle on the date of accident was admitted. \u2026"
+    },
+    {
+     "result_id": "Q02-R10",
+     "rank": 10,
+     "title": "Dheeraj v. Rajeev Kapoor, 2020",
+     "sections": "133, 140, 161, 166, 279, 337, 338",
+     "acts": "CrPC, IPC, Motor Vehicles Act",
+     "excerpt": "Final Arguments heard : 06.10.2015 Award reserved for : 30.10.2015 Date of Award : 30.10.2015 [CASE NUMBER] Page no. 1 of 24 [ENTITY] v Rajiv Kapoor & Ors. AWARD\n\n1. Vide this judgmentcumaward, I proceed to decide the claim petition filed u/[SECTION] and [SECTION] of [ACT], 1988, as amended uptodate (hereinafter referred to as the Act) for grant of compensation in a road accident.\n\n2. It is the case of the petitioner that on 25.02.2015 at about 23.40 hours he was going on motorcycle bearing No.DL6SAR1158 as a pillion rider which was driven by his friend Shri [ENTITY] as per rules and regulations and in a normal speed and on proper way and correct side of the road. They were going from Inderpuri to Connaught Place, New Delhi. During the said process when the injured/ petitioner reached \"Near Ramlila Ground Main Road Todapur, Inderpuri, New Delhi\" all of a sudden one vehicle bearing No.DL8CAF3017 (Car) came in a high speed which was driven by the respondent No.1 in rash and negligent manner and in contravention of rules of traffic without blowing any horn and without giving indicator and hit the motorcycle with very great force. Due to the forceful impact the petitioner/ injured fell down on the road along with the other person and the motorcycle and received multiple grievous injuries along with the other person. The petitioner was removed to RML Hospital, New Delhi where MLC was prepared by the doctors of the concerned hospital. It is contended that the accident occurred due to rash and negligent driving of the respondent No.1 who was [CASE NUMBER] Page no. 2 of 24 [ENTITY] v Rajiv Kapoor & Ors. \u2026"
+    }
+   ]
+  },
+  {
+   "query_no": 3,
+   "bucket": "6+",
+   "title": "Sant Kuamr Namdeo v. The State Of Madhya Pradesh, 2020",
+   "sections": "294, 3, 320, 323, 34, 4, 482, 498A, 506",
+   "acts": "CrPC, Dowry Prohibition Act, IPC",
+   "excerpt": "Shri [ENTITY],PL for the respondent/State. None for respondent no.2/complainant. Applicant/accused and complainant/non-applicant no.2 are also present in person.\n\n(O R D E R) (29.07.2015) This petition under [SECTION] [ACT] has been filed by the applicant for quashment of FIR registered vide [CASE NUMBER] under [SECTION] of the [ACT] and under [SECTION] [ACT] at PS-Kotwali, District-Panna.\n\n02. The non-applicant no.2 Smt. [ENTITY] was married with applicant [ENTITY] in the year 2009. On complaint lodged by the non-applicant no.2, a case was registered under the aforesaid crime no. against her husband [ENTITY].\n\n03. Certain unfortunate incidents relating to matrimonial matter have dragged the parties to this Court. Now, the parties have settled all their disputes and want to compromise the matter. [CASE NUMBER] and [CASE NUMBER] applications under [SECTION] and [SECTION] of the [ACT]have also been filed along with affidavits by the parties.\n\n04. As per order of this Court willingness and consent of the parties have been recorded before Registrar (J-I) today i.e.on dated 06.07.15. Non-applicant no.2 Smt. [ENTITY] (complainant before the trial Court) and applicant [ENTITY] (accused) were present in person . They were identified by their respective counsel. Both parties submit that they are ready and willing to resolve their disputes voluntarily and by free consent. They have expressed in clear unequivocal terms that disputes have also been resolved. In the light of the aforesaid factual position it is apparent that the applicant and the accused have entered into compromise voluntarily without any fear, undue influence or pressure.\n\n05. The question which now remains to be answered is whether since offence punishable under [SECTION] of [ACT] and [SECTION] of [ACT] are not compoundable, the criminal proceedings or FIR could be quashed.\n\n06. It is apparent from perusal of the related documents that the applicant and non-applicant no.2 are respectable citizens. It is pertinent to mention here that dispute between the parties is of private nature and having no adverse effect to others. \u2026",
+   "results": [
+    {
+     "result_id": "Q03-R01",
+     "rank": 1,
+     "title": "Mahendra Singh & Another v. State Of Uttarakhand & Another, 2020",
+     "sections": "3, 320, 323, 4, 482, 498A, 504, 506",
+     "acts": "CrPC, Dowry Prohibition Act, IPC",
+     "excerpt": "Mr. [ENTITY], Advocate, for the applicants/petitioners. Mr. [ENTITY], Deputy Advocate General, for the State/respondent no. 1. Mr. [ENTITY], Advocate, for the complainant/respondent no. 2. Applicants and the complainant in person.\n\n20h December, 2018 Hon'ble [ENTITY]. (Oral) Present criminal miscellaneous application under [SECTION] [ACT] has been filed for quashing the summoning order dated 05.5.2018 and the entire criminal proceedings of [CASE NUMBER], State v. [ENTITY] Bhandari & Another, under [SECTION], [SECTION], [SECTION], [SECTION] [ACT] and one under [SECTION] of the [ACT], pending before the Court of Judicial Magistrate-Ist, Dehradun.\n\nIn the present case, complainant/respondent no. 2 lodged an FIR on 4.9.2017 in the Police Station Nehru Colony, Dehradun and after the investigation, the police submitted the chargesheet and thereafter the learned Magistrate vide the impugned summoning order summoned the accused applicants to face the trial for the aforementioned offences.\n\nNow, the present criminal miscellaneous application has been filed along with the joint compounding application. Compounding application is duly supported by the affidavits of the accused applicant no. 1 [ENTITY] as well as the complainant Smt. [ENTITY] wherein it has been stated that parties have entered into a compromise and the dispute between the accused applicants and the complainant has amicably been settled and now, the complainant has no grievance or grudge against the accused persons and, therefore, she does not want to prosecute the accused applicants and to continue the proceedings initiated pursuant to FIR lodged by the complainant. \u2026"
+    },
+    {
+     "result_id": "Q03-R02",
+     "rank": 2,
+     "title": "Rinku v. The State Of Madhya Pradesh Thr, 2020",
+     "sections": "294, 320, 323, 34, 452, 482, 498A, 506",
+     "acts": "CrPC, IPC",
+     "excerpt": "Petitioners have filed this petition under Section 482 of the Code of Criminal Procedure for quashing the FIR registered vide Crime No.66/2018 at Police Station Rithora, District-Morena against them on the complaint of respondent No.2- Bharat Singh under Sections 452, 323, 506, 294 and 34 of IPC as well as subsequent proceedings of the trial Court.\n\nLearned counsel for the petitioners submits that petitioners and the complainant/respondent No. 2-Bharat Singh have moved an application for compromise under Section 320 of Cr.P.C. vide I.A. No.6384/2018 before this Court. The application is duly signed by the petitioners as well as respondent No.2 and they submitted that they are ready to compromise the matter. The parties have appeared before the Principal Registrar of this Court for verification of the factum of compromise and the Principal Registrar has given report dated 04/09/2018 regarding compromise, which is perused. Counsel for the parties have relied upon the decision of Hon'ble Supreme Court in the case of Gyan Singh Vs. State of Punjab, (2012) 10 SCC 303, Jagdish Chanana & Ors vs State Of Haryana & Anr (2008) 4 SCC 511 and Nikhil Merchant Vs. Central Bureau of Investigation & Anr., 2008 (9) SCC 677 as well as of this Court in the matter of Umaprasad Shrivas and Ors. Vs. State of M.P. & Anr., 2013 Legal Eagle 2352 and Ramvati and Anr. Vs. Smt. Sadhana and Anr., 2016 (I) MPWN 159.\n\nBoth the parties submit that now there is no likelihood of any kind of dispute between them. Respondent No. 2-Bharat Singh submits that now he wishes that petitioners be exonerated and be not 2 HIGH COURT OF MADHYA PRADESH (Rinku and Another Vs. State of M.P. and Another) sent to jail. \u2026"
+    },
+    {
+     "result_id": "Q03-R03",
+     "rank": 3,
+     "title": "Manish Mahor v. The State Of Madhya Pradesh Thr, 2020",
+     "sections": "294, 3, 323, 34, 482, 506",
+     "acts": "IPC",
+     "excerpt": "This application under [SECTION] of [ACT] has been filed seeking a direction to the respondents for arresting the accused persons and filing the charge sheet in Crime No.18/2018 registered at Police Station Girwai, District Gwalior for offence punishable under [SECTION], [SECTION], [SECTION] of [ACT] and [SECTION], [SECTION] of the [ACT].\n\nIt is submitted by the counsel for the applicant that a complaint was made by the applicant. On the basis of the aforesaid complaint, the police registered the FIR under the aforesaid Sections, but the police has neither arrested the accused nor has concluded the investigation so far.\n\nSo far as the prayer made by the applicant for issuing a direction to the police to arrest the accused persons is concerned, the same cannot be granted.\n\n19. The High Court, within a period of one month from the date of filing of the petition, finally disposed of the same observing that, \"it is obligatory on the part of the respondent police to conduct investigation in accordance with law, including recording of statements from witnesses, arrest, seizure of property, perusal of various documents and filing THE HIGH COURT OF MADHYA PRADESH Manish Mahor Vs. State of M.P. and another of chargesheet. It is also needless to state that if any account is available with the accused persons, or any amount is in their possession and any account is maintained in a nationalised bank, it is obligatory on the part of the respondent police to take all necessary steps to safeguard the interest of the aggrieved persons in this case\". \u2026"
+    },
+    {
+     "result_id": "Q03-R04",
+     "rank": 4,
+     "title": "Harish Kathuria & Ors v. State Of Haryana & Anr, 2020",
+     "sections": "320, 323, 34, 482, 498A, 506",
+     "acts": "CrPC, IPC",
+     "excerpt": "Prayer is under [SECTION] [ACT] for quashing of FIR No.439 dated 27.08.2012 for offences punishable under [SECTION], [SECTION], [SECTION] and [SECTION] of [ACT] registered with Police Station Sector 55, Faridabad, District Faridabad and the subsequent proceedings arising therefrom on the basis of compromise (Annexure P-2).\n\nAs per allegations in the FIR levelled by complainant [ENTITY], petitioners being husband and father-in-law and mother-in-law of the complainant used to harass her on the pretext of bringing insufficient dowry and also gave beatings to her which resulted into lodging of the aforesaid FIR.\n\nUpon notice of motion, parties were given liberty to approach [CASE NUMBER] # 2# the learned Illaqa Magistrate by making appropriate application for getting their statements recorded in terms of the compromise and who shall submit its report regarding the genuineness of the compromise.\n\nAt the time of hearing today, learned Counsel for the petitioner states that the matter was kept pending due to listing of the petition for divorce by mutual consent at the second motion on 01.05.2015 and same has been granted vide order dated 01.05.2015 passed by learned District Judge, Family Court, Faridabad. \u2026"
+    },
+    {
+     "result_id": "Q03-R05",
+     "rank": 5,
+     "title": "Urmila v. The State Of Madhya Pradesh, 2020",
+     "sections": "3, 320, 34, 4, 482, 494, 498A",
+     "acts": "CrPC, Dowry Prohibition Act, IPC",
+     "excerpt": "1. Both the parties have come before this Court on the ground that they have settled their dispute amicably and prays for quashment of FIR bearing Crime No.237/16 of Police Station- Kotwali, District Dhar alongwith the proceedings of [CASE NUMBER] arising out of the said FIR and pending before the JMFC, Dhar under [SECTION] and [SECTION] of [ACT] and [SECTION] /4 of [ACT].\n\n2. On 11.09.2017, both the parties entered into the compromise. Due to this settlement, the complainant does not wants to prosecute FIR bearing Crime No.237/16 of Police Station- Kotwali, District Dhar and the proceedings as stated above.\n\n3. During pendency of the petition as well as the criminal case, both the parties have arrived at compromise and filed the same before this Court also.\n\n4. Complete record of the case has been sent to the Principal Registrar of this Court for verification of the compromise and the parties were directed to appear before him. On verification, the Principal Registrar has certified that both the parties have entered into a compromise without any fear or favour or without under coercion or threatening from either side. The complainant has admitted before the Principal Registrar that they have amicably settled their dispute with the petitioner and admitted that she has voluntarily entered into compromise.\n\n5. It is submitted that the matter pertains to offence registered against the petitioner under [SECTION] and [SECTION] of [ACT] and [SECTION] /4 of [ACT]. Now both the parties have amicably settled the matter and the respondent no.2/complainant has no more grievance against the petitioner. \u2026"
+    },
+    {
+     "result_id": "Q03-R06",
+     "rank": 6,
+     "title": "Gurmej Singh & Others v. Santokh Singh, 2020",
+     "sections": "3, 323, 4, 482, 498A, 504, 506",
+     "acts": "CrPC, Dowry Prohibition Act, IPC",
+     "excerpt": "[ENTITY], J.(oral) The crux of the facts, which needs a necessary mention for a limited purpose of deciding the core controversy, involved in the instant petition and emanating from the record is that, the marriage of [ENTITY] son of complainant-[ENTITY](respondent) was solemnised with [ENTITY] (petitioner No.3) daughter of [ENTITY] No.1) on 06.12.199[SECTION], according to the Hindu Rites and Ceremonies, at Ludhiana.\n\n2. According to the petitioners, [ENTITY] and his parents started treating [ENTITY]) with cruelty in connection with and on account of demand of dowry. They could not adjust with each other and separation ensued.\n\n3. Thereafter, [ENTITY]) lodged a criminal case against her husband-[ENTITY], respondent(complainant) and others through the medium of FIR No.131 dated 1[SECTION].0[SECTION].2011, on accusation of having committed the offence punishable under [SECTION] [ACT] read with [SECTION] and [SECTION] of The [ACT], in the Police Station Chakeri, Kanpur(U.P.). In the same sequence of events, complainant-[ENTITY], father of [ENTITY]) filed a private complaint(Annexure P-1) against the petitioners under [SECTION], [SECTION] and [SECTION] [ACT].\n\n[SECTION]. Taking cognizance of the complaint(Annexure P-1), the Judicial Magistrate Ist Class, Ludhiana, summoned the petitioners as accused, for the commission of offence punishable under [SECTION], [SECTION] and [SECTION] [ACT], by means of impugned summoning order dated 15.12.2003(Annexure P-2). \u2026"
+    },
+    {
+     "result_id": "Q03-R07",
+     "rank": 7,
+     "title": "Smt. Nazimunnisa v. State By Vijayanagar Police, 2020",
+     "sections": "3, 320, 34, 354, 4, 482, 498A",
+     "acts": "CrPC, Dowry Prohibition Act, IPC",
+     "excerpt": "1. In this petition under [SECTION] of the [ACT], the petitioner has prayed for quashing of the entire proceedings in C.C. No. 139[SECTION][SECTION] of 200[SECTION] on the file of IV Additional Chief Metropolitan Magistrate, Bangalore.\n\n2. The brief facts necessary for the purpose of deciding the case are to the effect that the petitioner lodged the complaint with Vijayanagar Police against her husband [ENTITY] and his family members on the ground that subsequent to the marriage on 9-3-1998, the petitioner was harassed by her husband's family in connection with demand of dowry of Rs. 3,00,000/- along with one house, jewels and other household articles and the petitioner underwent torture both physically and mentally by her husband's family, which finally led the complainant to lodge the complaint which ultimately came to be registered as C.C. No. 139[SECTION][SECTION] of 200[SECTION] for the offences punishable under [SECTION] and [SECTION] of the [ACT] and [SECTION] and [SECTION] of the [ACT] read with [SECTION] of the [ACT] and the case is pending before the Additional Chief Metropolitan Magistrate Court, Bangalore.\n\n3. The present petition is filed for quashing of the proceedings mainly on the ground that the petitioner who is the complainant, is now not willing to prosecute the case against her husband and in-laws and intends to withdraw the case against them. Therefore, the petitioner seeks quashing of the entire proceedings before the Trial Court.\n\n[SECTION]. Heard the learned Counsel for the petitioner as well as the learned Government Pleader and perused the material on record. \u2026"
+    },
+    {
+     "result_id": "Q03-R08",
+     "rank": 8,
+     "title": "Parmanand Dayaldas Khatri & 9 v. State Of Gujarat & 2, 2020",
+     "sections": "226, 3, 320, 323, 4, 406, 41, 482, 498A, 506",
+     "acts": "CrPC, Dowry Prohibition Act, IPC",
+     "excerpt": "BythiswritapplicationunderArticle226oftheConstitutionof India, the applicantsoriginal accused Nos.2 to [SECTION] and 11 to 13 have prayedforquashingoftheFirstInformationReportbeing[CASE NUMBER] registered with the Vadodara (Rural) Mahila Police Station, Vadodara,fortheoffencepunishableunderSections498(A)[SECTION],504 readwithSection114oftheIndianPenalCode.\n\nItappearsfromthematerialsonrecordthatthefirstinformantgot marriedwithoneParmanandKhatriintheyear2008.Themarriagewas solemnizedatVaododara.Itappearsthattheapplicantsbeforemeare allresidents ofJaipur,[ENTITY].Theapplicant Nos.1 and 2 are the fatherinlaw and motherinlaw. The applicant R/SCR.A/1[SECTION]33/2013 ORDER Nos.3to10aredistantrelativesofthehusband.\n\nAttheoutset,Mr.[ENTITY],thelearnedadvocateappearingfor thefirstinformant,veryclearlysubmittedthatsofarastheapplicant Nos.3to10areconcerned,theredoesnotappearanycaseagainstthem. Therefore,Iamleftnowtoconsiderwhethertheproceedingsagainstthe applicantNos.1and2i.e.thefatherinlawandmotherinlawdeserves tobequashed.\n\nAfter the marriage was solemnized in the year 2008, the first informantstayedatJaipurforaperiodofonemonth.FromJaipur,the firstinformantandherhusbandleftforSpain.TheystayedatSpainfora particularperiod of time. In2009, She came backtoIndia. Whilein India,shehasstayedatherparentalhomeatVadodara.Sheagainwent backtoSpainintheyear2011.ShecamebackallalonefromSpainand startedresidingatherparentalhomeatVadodara.Therewashardlyany periodspentbyherwithherinlaws.\n\nItappearsthattheactsofallegedcruelty,evenifbelieved,were committedatJaipur.Itisonlybecausethatshehasnowstartedresiding atVadodaraatherparentalhome,shethoughfittolodgetheFIRat Vadodara. \u2026"
+    },
+    {
+     "result_id": "Q03-R09",
+     "rank": 9,
+     "title": "Salma Begum & Ors v. The State, 2020",
+     "sections": "173, 307, 320, 323, 34, 482, 498A, 506",
+     "acts": "CrPC, IPC",
+     "excerpt": "1. The present petition under [SECTION] [ACT] has been filed by the petitioners, namely, Smt. [ENTITY], Sh.[ENTITY] and Sh.[ENTITY] for quashing of FIR No.308/2009 dated 14.10.2009, under Sections [SECTION] [ACT] registered at Police Station Jamia Nagar on the basis of the Memorandum of Understanding (MOU) arrived at between petitioners along with [ENTITY] and respondent no.2 & respondent no.3, namely, Sh. [ENTITY] and Smt. [ENTITY], respectively, on 23.08.2015 at New Delhi.\n\n2. Learned Additional Public Prosecutor for respondent-State submitted that the respondent No.3, present in the Court has been identified to be the complainant/first-informant in the FIR in question by SI [ENTITY]. \u2026"
+    },
+    {
+     "result_id": "Q03-R10",
+     "rank": 10,
+     "title": "Rajendra Karotia & Ors v. Shokin Khan @ Shokat & Ors, 2020",
+     "sections": "308, 320, 323, 34, 482, 506",
+     "acts": "CrPC, IPC",
+     "excerpt": "1. The present petition under [SECTION] [ACT] has been filed by the petitioners, namely, Sh. [ENTITY], Sh. [ENTITY], Sh. [ENTITY], [ENTITY] and [ENTITY] for quashing of FIR No.362/2015 dated 09.04.2015, under [SECTION] [ACT] registered at Police Station Ambedkar Nagar on the basis of compromise deed arrived at between the petitioners and respondent nos. 2, 3 & 4, namely, [ENTITY], [ENTITY] and [ENTITY] at New Delhi on 12.08.2015.\n\n2. Learned Additional Public Prosecutor for respondent-State submitted that the respondent no.2, present in the Court has been identified to be the complainant/first-informant of the FIR in question and respondent nos.3 and 4 to be the victims in the present petition by the SI [ENTITY]. \u2026"
+    }
+   ]
+  },
+  {
+   "query_no": 4,
+   "bucket": "3-5",
+   "title": "Kailash Nath Phuljale v. State Of Chhattisgarh & Ors, 2020",
+   "sections": "120B, 13, 166, 19",
+   "acts": "IPC, PC Act",
+   "excerpt": "For Petitioner : Mr. [ENTITY], Advocate For Res.1, 3, 4 & 5 : Mr. [ENTITY] & Mr.[ENTITY], Panel Lawyer For Res.No.6 to 8 : Mr.[ENTITY], Advocate on behalf of Mr.[ENTITY], Advocate\n\n1. The petitioner is facing trial for commission of offence under Section 13 (1) (d) read with Section 13(2) of the Prevention of Corruption Act, 1988 (hereinafter called as \"[ACT]\") and [SECTION] of the IPC. After having been charge-sheeted sanction for prosecution has been granted vide order dated 19th June, 1998 (Annexure P/5) by the then State of Madhya Pradesh and it has been signed by the Additional Secretary to the Government of Madhya Pradesh. The petitioner has filed this writ petition particularly on the ground that he being the public servant sanction granted by order dated 19 th June, 1998 as Additional Secretary was not competent to grant sanction as only Hon\\\n\n\"2. Mr.[ENTITY], learned counsel appearing for the petitioner, would submit that respondent No.2/Additional Secretary to the Government has no power to grant sanction and only Hon\n\n;drk gksr h gS A orZ e ku esa bu nksu ksa laL Fkkuksa ds iz d j.kksa esa vfHk;kst u Lohd` f r nsu s dh iz f dz ; k fHkUu&fHkUu gS A yksd k;q D r lax Bu ds lHkh iz d j.kksa esa vfHk;kst u Lohd` f r fof/k foHkkx }kjk tkjh dh tkrh gS ] tcfd vkfFkZ d vijk/k vUos\" k.k C;wj ks ds iz d j.kksa esa vfHk;kst u Lohd` ` f r fu;q f DrdrkZ vf/kdkjh }kjk tkjh dh tkrh gS A blds QyLo:i C;wj ks ds vusd iz d j.kksa esa vfHk;kst u Lohd` f r tkjh gksu s esa foyac gksr k gS vkS j ,d gh iz k :Ik esa Lohd` f r tkjh ugha gksu s dh laH kkouk cuh jgrh gS ] D;ksaf d fofHkUu fu;q f DrdrkZ vf/kdkfj;ksa dks bldh dkuwu h ckjhfd;ksa dh tkudkjh ugha jgrhA 2+ mijksD r dkj.kksa ls \\\n\nk.k C;wj ks ds iz d j.kksa esa vfHk;kst u Lohd` ` f r ds fy, ogh iz f dz ; k viuk;h tk,xh] tks yksd k;q D r lax Bu ds iz d j.kksa esa lkekU; iz \\' kklu foHkkx ds Kkiu dz e kad ,Q-15@6@96@1&10] fnukad 21&4&97 }kjk fu/kkZ f jr dh xbZ gS vkS j lela[ ;d Kkiu fnukad 10&7&97 }kjk la\\' kksf /kr dh xbZ gS vFkkZ r vkfFkZ d vijk/k vUos\n\nkkldh; foHkkx }kjk vfHker ij fopkj dj] viuk vfHker fof/k foHkkx dks miyC/k ugha djk;k tkrk rks fof/k foHkkx fcuk muds vfHker ds vfHk;kst u Lohd` ` f r tkjh dj ldsx kA \" \u2026",
+   "results": [
+    {
+     "result_id": "Q04-R01",
+     "rank": 1,
+     "title": "State Of M.P v. Virendra Kumar Tripathi, 2020",
+     "sections": "13, 166, 19",
+     "acts": "PC Act",
+     "excerpt": "2. These appeals are inter linked and are therefore disposed of by this common judgment. Challenge in these appeals is to the order passed by a learned Single Judge of the Madhya Pradesh High Court, Indore Bench, questioning the order dated 3.10.2002 passed by a learned Special Judge and First Additional Sessions Judge, Indore framing charges in relation to accusations under [SECTION] of the [ACT]in short the `Act'). A revision petition was filed by [ENTITY] (hereinafter referred to as the `accused'). The State through Special Police Establishment, Lokayukt Office, Indore filed charge sheet against the accused alleging that during the period of 1.1.1980 to 1.1.1990 while serving as Ranger in Forest Department of the State of Madhya Pradesh he acquired assets disproportionate to the known sources of income. At the time of framing charge the accused took the stand that he was liable to be discharged as the investigation was not conducted by the authorized police officer as required under [SECTION] of the Act. Further sanction was not accorded in accordance with law by the Law Department who was required to consult the parent department of the applicant i.e. Forest Department in view of the order dated 9th February, 1988 of the State Government. It was also submitted that the investigating agency had wrongly excluded the income of the wife of the accused though the same was properly disclosed as her income before the department as well as in the income tax returns. Similarly, certain receipts were not taken into account. The trial court held that the investigation was done by the authorized police officers i.e. Deputy Superintendent of Police who had obtained search warrant \u2026"
+    },
+    {
+     "result_id": "Q04-R02",
+     "rank": 2,
+     "title": "Special Police Establishment v. The State Of M.P. & Ors, 2020",
+     "sections": "13, 166, 19, 226, 3, 4",
+     "acts": "IPC, PC Act",
+     "excerpt": "(2.2.2011) By this petition, under [SECTION] and [SECTION] of the [ACT], the petitioner [ENTITY] (for short \"[ENTITY]\") seeks writ of certiorari for order dated 28.10.2000 (Annexure P-[SECTION]), passed by the Additional Secretary, Department of Law and Legal Affairs, Bhopal in relation to a case registered as Crime No.1[SECTION][SECTION]/98 at Bhopal Office of the [ENTITY] ([ENTITY]a) for the offences punishable under [SECTION], [SECTION], [SECTION], [SECTION] of the [ACT] and also under [SECTION] of the [ACT], refusing sanction to prosecute public servants found involved therein and writ of mandamus requiring the respondent-State to reconsider and decide 2\n\n2. The case was registered on 18.11.1998, upon a complaint regarding irregularities, illegalities and corruption allegedly committed in the process of selection of Shiksha Karmis Grade III in the Janpad Panchayat Jawa, Distt. Rewa. Its investigation revealed that : -\n\n(a) As many as 193 candidates were appointed whereas Janpad Panchayat, Jawa had invited applications for recruitment to only 1[SECTION]0 posts of Shiksha Karmis Grade III (110 in the School Education Department and [SECTION]0 in the Rajeev Gandhi Shiksha Mission).\n\n(b) As against [SECTION]0 posts fallen vacant after the aforesaid selection process, in all 198 candidates were appointed.\n\n(c) Appointments were made without following the statutory rules viz. Madhya Pradesh Panchayat Shiksha Karmis (Recruitment and Conditions of Service) Rules, 199[SECTION] and regulations including those governing reservation. \u2026"
+    },
+    {
+     "result_id": "Q04-R03",
+     "rank": 3,
+     "title": "Uma Shankar Singh v. Central Coalfields Limited, 2020",
+     "sections": "120B, 13, 409",
+     "acts": "IPC",
+     "excerpt": "2. The petitioner herein has sought a direction upon the respondents not to proceed in a departmental proceeding initiated against him vide memorandum dated 17th October 2012 by the Chairman-cum-Managing Director-cum- Disciplinary Authority, [ENTITY] (Respondent No. 2) during the pendency of the criminal case lodged by the Central Bureau of Investigation on the identical facts. \u2026"
+    },
+    {
+     "result_id": "Q04-R04",
+     "rank": 4,
+     "title": "Navinder Kumar Sharma v. C B I, 2020",
+     "sections": "120B, 13, 389, 418",
+     "acts": "CrPC, IPC, PC Act",
+     "excerpt": "1. Vide this common order, I shall dispose off [CASE NUMBER] in [CASE NUMBER], [CASE NUMBER] in [CASE NUMBER], [CASE NUMBER] in [CASE NUMBER] as the applications have been filed in respective appeals against a common judgment dated 23.07.2013 and order on sentence dated 31.07.2013 wherein the appellants were convicted for offences punishable u/[SECTION] [ACT] read with 418 [ACT], under [SECTION] [ACT] read with [SECTION] [ACT] and under [SECTION] read with [SECTION] of [ACT] and sentenced as under:\n\nAll the three appellants were sentenced to undergo two years rigorous imprisonment and a fine of Rs.5,000/-, in default one month simple imprisonment, each, for offence u/[SECTION] [ACT] read with [SECTION] [ACT] and for the offence u/[SECTION] [ACT] read with [SECTION] [ACT], three years rigorous imprisonment and a fine of Rs.10,000/-, in default two months simple imprisonment each;\n\n[CASE NUMBER] in [CASE NUMBER], [CASE NUMBER] in [CASE NUMBER], Appellants [ENTITY] and [ENTITY] were sentenced to three years rigorous imprisonment and a fine of Rs.25,000/-, in default six months simple imprisonment each for offence u/s [SECTION] read with [SECTION] of the [ACT]; \u2026"
+    },
+    {
+     "result_id": "Q04-R05",
+     "rank": 5,
+     "title": "State v. Jai Bhagwan Vashist, 2020",
+     "sections": "13, 19, 20, 313",
+     "acts": "CrPC, PC Act",
+     "excerpt": "1. The precise case of the prosecution is that on dated 24.10.2005 complainant [ENTITY] S/o Late [ENTITY] went to Anti Corruption Branch, Delhi and got lodged his complaint Ex.PW5/A regarding demand of bribe of Rs.200/ by the accused [ENTITY] who was working as UDC in the Office of SDM, Distt North, I Kripanarayan Marg, Delhi for issuance of Date of Birth Certificate of the son of the complainant.\n\n2. The gist of the said complaint is that the complainant had submitted application on dated 28.09.2005 for obtaining the Date of Birth Certificate of his son in the Office of SDM, (D.C. Office), Distt. North, I Kripanarayan Marg, Delhi for which the accused [ENTITY] posted as UDC had called the complainant on 19.10.2005 for taking the said Birth Certificate but despite several visits by the complainant after 19.10.2005 the accused had not issued the required Certificate and ultimately in the morning of 24.10.2005 when the complainant met accused for said purpose, accused demanded Rs.200/ towards bribe. Since the complainant was not having said amount by that time, he requested time for 02:30 p.m. Since the complainant was against giving of bribe, he went to Anti Corruption Branch and got his complaint lodged before the Inspector [ENTITY], Raid Officer PW9 in presence of Panch witness [ENTITY], PW8. \u2026"
+    },
+    {
+     "result_id": "Q04-R06",
+     "rank": 6,
+     "title": "Dharamvir Bhadoria v. Union Of India Through Sp-Cbi, 2020",
+     "sections": "120, 120B, 13, 3, 482",
+     "acts": "CrPC, IPC, PC Act",
+     "excerpt": ". All these three applications are directed against the order dated 4.12.2010 passed by the Special Judge, C.B.I, Ranchi in [CASE NUMBER] whereby and whereunder cognizance of the offences has been taken under [SECTION] of the [ACT] and also under [SECTION] read with [SECTION](1)\n\nPursuant to the order passed by this Court in [CASE NUMBER] directing the C.B.I to enquire and investigate the matter relating to embezzlement of public money by the engineers, contractors and other persons towards procurement of Bitumen for the construction of the road, the matter was enquired into by the C.B.I and found the case as that of criminal liability on the part of the [ENTITY], the then Executive Engineer, Road Construction Department, Chaibasa, M/s. Nav Nirman Builders and some unknown persons and hence, lodged a case which was registered as [CASE NUMBER] on the allegation that the then Executive Engineer during the period from 2006-07 entered into criminal conspiracy with M/s. Nav Nirman Builders and others whereby he facilitated M/s. Nav Nirman Builders to draw the money upon submission of false/vague invoices showing procurement of Bitumen for the execution of contractual work awarded to him. \u2026"
+    },
+    {
+     "result_id": "Q04-R07",
+     "rank": 7,
+     "title": "Manoj Kumar Gupta v. State Of Rajasthan Through P.P, 2020",
+     "sections": "120B, 13, 162, 420, 7",
+     "acts": "CrPC, IPC, PC Act",
+     "excerpt": "Connected With (2) S.B. Criminal Miscellaneous (Petition) No. 1622/2009 [ENTITY] son of Dharma Nath Prasad Gupta aged about 41 years, R/o 36-37, Ashok Vihar Colony, Jhotwra, Jaipur, Jaipur Rajasthan\n\nThese are three clubbed S.B. Criminal Misc. Petitions preferred respectively by petitioner/s [ENTITY], Brij (2 of 11) [[CASE NUMBER]] [ENTITY] and [ENTITY] with a prayer to quash FIR No.179/2009 dated 21.07.2009 registered for the offence punishable under [SECTION] of the [ACT] read with [SECTION] and [SECTION] of [ACT] with Police Station Anti Corruption Department, Jaipur Rajasthan.\n\nPetitioner/s have questioned and assailed validity of FIR No.179/2009 with contentions that property in question was a heritage/protected government property notwithstanding accused [ENTITY] acting contrary to law and to cause harm to the complainant State, being Sub-Registrar, Amer, in collusion with vendors and vendees and others, registered a deed of conveyance on 14.02.2007 vide conveyance deed No.2007064000721. [ENTITY], Director of archaeological Department under criminal league with Sub-Registrar [ENTITY] helped alienate government heritage property through Bhattacharya family favouring M/s Heritage City Construction Private Limited, Sanganer through authorized signatory/vendee [ENTITY] and [ENTITY].\n\n\"Heard submissions of rival sides, learned counsel for the petitioners has argued that the allegations recited in the FIR are false since petitioner [ENTITY], who registered document in the capacity of Sub-Registrar, Amer, did not violate law because [SECTION] of [ACT] having been declared ultra vires, by Hon \u2026"
+    },
+    {
+     "result_id": "Q04-R08",
+     "rank": 8,
+     "title": "Cc No. 140/19, State v. Hc Om Prakash & Another, 2020",
+     "sections": "120B, 13, 384, 45, 7",
+     "acts": "Evidence Act, IPC, PC Act",
+     "excerpt": "1). In this case accused Head Constable [ENTITY] and constable [ENTITY] who were posted FIR NO. 27/08, in Delhi Police has been charge sheeted for the commission of offence under [ACT], on the basis of complaint of one [ENTITY]. The charge has been framed u/[SECTION] [ACT] r/w [SECTION] [ACT] & [SECTION]) of [ACT] and u/[SECTION] [ACT], u/[SECTION] and [SECTION] punishable u/[SECTION] of [ACT] readwith [SECTION] [ACT] against both the accused.\n\n2). As per the factual matrix of this case, on 09.08.2008, some quarrel had broken out between complainant and his niece, namely [ENTITY]. As a result of which she made a call to PCR and the inquiry thereof was assigned to [ENTITY] and constable [ENTITY] who were posted in PS [ENTITY]. \u2026"
+    },
+    {
+     "result_id": "Q04-R09",
+     "rank": 9,
+     "title": "The State v. Captain Jagjit Singh, 2019",
+     "sections": "120B",
+     "acts": "IPC",
+     "excerpt": "Appeal by special leave from the judgment and order dated May 10, 1961, of the Punjab High Court (Circuit Bench) at Delhi in Criminal Misc. No. 256-D of 1961., C. K. Daphtary, Solicitor-General of India, Bepin Behari Lal, T. M. Sen and R. H. Dhebar, for the appellant. N. C. Chatterjee, Mehar Singh Chaddah A. K. Nag and I. S. Sawhney, for the respondent.\n\n1961. September 14. The Judgment of, the Court was delivered. by WANCHOO, J. The respondent Jagjit Singh along with two other's' was prosecuted for conspiracy and also under ss. 3 and 5 of the Indian Official Secrets Act, No. XIX of 1923, (hereinafter called the Act) The respondent is, a former captain of the Indian Army and was at the time of. his arrest in December, 1960, employed in the delegation in India of a French company. The other two persons were employed in the Ministry of Defence and the Army Headquarters, New Delhi. The case against the three persons was that they in conspiracy had passed on official secrets to a foreign agency. \u2026"
+    },
+    {
+     "result_id": "Q04-R10",
+     "rank": 10,
+     "title": "R.S. Nayak v. A.R. Antulay & Anr, 2019",
+     "sections": "120B",
+     "acts": "IPC",
+     "excerpt": "case to be applied. Sections 227, 239 and 245 - Comparison between. Indian Penal Code, 1860 Sections 161 and 165 - Scope and difference between - Motive or reward for abuse of office - Relevancy of. Sections 415 and 420 - Ingredients of Cheating explained. Sections 383 and 384 - \"extortion\" - Ingredients of. Prevention of Corruption Act, 1947, s. 4 - Presumption raised under s. 4 is a presumption of law - It will have to be drawn against an accused once acceptance of a valuable thing by him is proved. HEADNOTE: The respondent was at the relevant time Chief Minister of the State of Maharashtra. The appellant lodged a complaint on August 9, 1982 alleging commission of offences by the respondent punishable under ss. 161, 165, 384 and 420 read with s. 120B, Indian Penal Ccie as also s. 5(2) read with s. 5(1)(d) of the Prevention of Corruption Act. It was alleged in the complaint that the respondent, as the Chief Minister of the State, had created seven Trusts, one of them being Indira Gandhi Pratishthan shown to be a Government Trust and that he extended favours to those who made donations to the said trusts. In all the trusts, except the Indira Gandhi Pratibha Pratishthan, the respondent, his wife, close relations and friends were associated as trustees. 622 The complaint was registered as Special Case No. 24/82 and was transferred to the High Court of Bombay for trial under an order of this Court dated Feb. 16, 1984. Fifty- seven witnesses for prosecution were examined before the Trial Judge and 43 draft charges were placed for his consideration. The prosecution examined specific witnesses with reference to the allegations supporting the draft charges and documents were als \u2026"
+    }
+   ]
+  },
+  {
+   "query_no": 5,
+   "bucket": "3-5",
+   "title": "Khalolullah v. State Of Madhya Pradesh, 2019",
+   "sections": "193, 2, 209",
+   "acts": "CrPC",
+   "excerpt": "1. Appellant [ENTITY] is alleged to have committed the murder of one [ENTITY] on 18-9-1980. After due investigation, the police filed the challan before the Magistrate for an action Under [SECTION], [ACT] for commitment of the case to court of Session the offence being triable exclusively by Court of Session. The learned Magistrate by order dt. 28-1-1981 committed the case to the Court of Session and forwarded the papers accordingly to that Court. The Sessions Judge, however, took up the matter only on 17-2-1981 and proceeded to try the appellant. Meanwhile, the Madhya Pradesh [ENTITY], 1970 (Act No. 15 of 1970) was made applicable to Raisen district with effect from 15-2-1981, vide notification No. D. 739-6835-XXVI-81, dt. 5th Feb. 1981, and in exercise of powers Under [SECTION] of that Act, a Juvenile Court was constituted for Raisen district. After trial, the learned Sessions Judge found the appellant guilty and by judgment dt 24-6-1981 convicted him Under [SECTION], [ACT], and awarded a sentence of rigorous imprisonment for life.\n\n2. Without addressing on the merits of the case, Shri [ENTITY], learned Counsel for the appellant, made an application before this Court and also filed certain documents contending that the appellant was born on 4- 1-1967 and, therefore, on the date of the commission of the crime, was less than sixteen years of age and was thus a \"child\" within the meaning of [SECTION] of the [ENTITY], reading as follows:\n\nIt was, therefore, submitted that since the [ENTITY] was made applicable to Raisen district, not the Sessions Court but the Juvenile Court had jurisdiction and, therefore, the entire trial is vitiated.\n\n3. The contention that the appellant was below sixteen years of age and, therefore, a \"child\" within the meaning of the [ENTITY] was not raised before the Lower Court. In case, however, the appellant was in fact a \"child\" on the date of commission of the crime, he should not be deprived of the beneficial provisions of the Adhiniyam merely because the question of the appellant\\ \u2026",
+   "results": [
+    {
+     "result_id": "Q05-R01",
+     "rank": 1,
+     "title": "Joginder Singh & Anr v. State Of Punjab & Anr, 2019",
+     "sections": "193, 209",
+     "acts": "CrPC",
+     "excerpt": "s head whereas Ram Singh had dealt him blows with the butt of his gun and when Bir Singh tried to rescue Ajaib Singh, Joginder Singh and Ranjit Singh gave blows on his head and that on medical examination Ajaib Singh was found to have four injuries by blunt weapons and Bir Singh was found to have suffered one injury with a blunt weapon. During the investigation the police found Joginder Singh and Ram Singh (the appellants) to be innocent and, therefore a charge-sheet was submitted by the police only against the remaining three accused Bhan Singh, Darshan Singh and Ranjit Singh. The learned Magistrate who held a preliminary inquiry committed the three accused Bhan Singh, Darshan Singh and Ranjit Singh to the Sessions Court and the learned Additional Sessions Judge, Ludhiana, framed charges against the three accused for offence:, under ss. 452/308/323 read with s. 34 I.P.C. but at the trial evidence of Mohinder Singh and Ajaib Singh was recorded during the course of which both of them implicated Joginder Singh and Ram Singh in the incident. Thereupon at the instance of Mohinder Singh, the Public Prosecutor moved an application before the learned Additional Sessions Judge for summoning and trying Joginder Singh and Ram Singh along with the three accused, who were already facing their trial. The application was opposed by the counsel for the accused principally on the ground that the Sessions Judge had no jurisdiction or power to summon the two appellants and direct them to be made accused to stand their trial along with three accused because they had neither been charge- sheeted nor committed and the Sessions Court had no jurisdiction or power directly to take cognizance aga \u2026"
+    },
+    {
+     "result_id": "Q05-R02",
+     "rank": 2,
+     "title": "(untitled)",
+     "sections": "209",
+     "acts": "IPC",
+     "excerpt": "Dishonestly making false claim in Court.Whoever fraudulently or dishonestly, or with intent to injure or annoy any person, makes in a Court of Justice any claim which he knows to be false, shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine."
+    },
+    {
+     "result_id": "Q05-R03",
+     "rank": 3,
+     "title": "A.M. Ramadasan v. State Of Kerala, 2020",
+     "sections": "2",
+     "acts": "IPC",
+     "excerpt": "IN THE HIGH COURT OF KERALA AT ERNAKULAM PRESENT THE HONOURABLE THE CHIEF JUSTICE MR.HRISHIKESH ROY & THE HONOURABLE MR. JUSTICE [ENTITY] MONDAY ,THE 22ND DAY OF OCTOBER 2018 / 30TH ASWINA, 1940 WA.No. 1892 of 2018 AGAINST THE JUDGMENT IN [CASE NUMBER] DTD.7.12.2017 APPELLANTS/PETITIONERS: 1 [ENTITY],S/O [ENTITY], THADUKKASSERY, KERALESSERY P.O., PALAKKAD. 2 [ENTITY], RESIDING AT SANTHANIVAS, VADAKKUMTHARA, PALAKKAD. 3 [ENTITY], RESIDING AT SANTHANIVAS, VADAKKUMTHARA, PALAKKAD. 4 [ENTITY] RESIDING AT SANTHANIVAS, VADAKKUMTHARA, PALAKKAD. 5 [ENTITY] RESIDING AT SANTHANIVAS, VADAKKUMTHARA, PALAKKAD. 6 [ENTITY] RESIDING AT SANTHANIVAS, VADAKKUMTHARA, PALAKKAD. BY ADV. [ENTITY] [ENTITY] [ENTITY] G. RESPONDENTS/RESPONDENTS: 1 [ENTITY] REPRESENTEDBY ITS SECRETARY, FOREST AND WILD LIFE, SECRETARIAT, [ENTITY]. 2 THE [ENTITY] DISTRICT PALAKKAD. 3 THE DIVISIONAL FOREST OFFICER, MANNARKAD, PALAKKAD DIST. SRI.SANDHESH [ENTITY], SPECIAL GOVT PLEADER THIS WRIT APPEAL HAVING COME UP FOR ADMISSION ON 22.10.2018, THE COURT ON THE SAME DAY PASSED THE FOLLOWING: [CASE NUMBER] 2 JUDGMENT\n\n1. Heard Sri.[ENTITY], the learned counsel for the appellants/writ petitioners. The learned Special Government Pleader Sri.[ENTITY] is appearing for the respondents. \u2026"
+    },
+    {
+     "result_id": "Q05-R04",
+     "rank": 4,
+     "title": "(untitled)",
+     "sections": "193",
+     "acts": "CrPC",
+     "excerpt": "Cognizance of offences by Courts of Session. Except as otherwise expressly provided by this Code or by any other law for the time being in force, no Court of Session shall take cognizance of any offence as a Court of original jurisdiction unless the case has been committed to it by a Magistrate under this Code."
+    },
+    {
+     "result_id": "Q05-R05",
+     "rank": 5,
+     "title": "(untitled)",
+     "sections": "2",
+     "acts": "NDPS Act",
+     "excerpt": "cannabis hemp means a charas, that is, the separated resin, in whatever form, whether crude or purified, obtained from the cannabis plant and also includes concentrated preparation and resin known as hashish oil or liquid hashish b ganja, that is, the flowering or fruiting tops of the cannabis plant excluding the seeds and leaves when not accompanied by the tops , by whatever name they may be known or designated and c any mixture, with or without any neutral material, of any of the above forms of cannabis or any drink prepared therefrom\n\na charas, that is, the separated resin, in whatever form, whether crude or purified, obtained from the cannabis plant and also includes concentrated preparation and resin known as hashish oil or liquid hashish\n\nb ganja, that is, the flowering or fruiting tops of the cannabis plant excluding the seeds and leaves when not accompanied by the tops , by whatever name they may be known or designated and\n\nc any mixture, with or without any neutral material, of any of the above forms of cannabis or any drink prepared therefrom\n\ncoca derivative means a crude cocaine, that is, any extract of coca leaf which can be used, directly or indirectly, for the manufacture of cocaine b ecgonine and all the derivatives of ecgonine from which it can be recovered c cocaine, that is, methyl ester of benzoyl-ecgonine and its salts and d all preparations containing more than 0.1 per cent. of cocaine\n\na crude cocaine, that is, any extract of coca leaf which can be used, directly or indirectly, for the manufacture of cocaine \u2026"
+    },
+    {
+     "result_id": "Q05-R06",
+     "rank": 6,
+     "title": "Muhammad Abdul Hadi v. Baldeo Sahai, 2019",
+     "sections": "2",
+     "acts": "CrPC",
+     "excerpt": "1. I am asked in the application to interfere with an order of discharge passed by a First Class Magistrate in a casa whish was brought be Muhammad Abdul Hadi against one Baldeo Sahai.\n\n3. It appears that a certain unit for profits was brought against Abdul Hadi by a no sharer in the village and in the course of the trial of that case the Patwari was examined for the purpose of showing what the collections of rent had been during the years in suit.\n\n4. In connection with one tenant named Majju, the Patwari deposed that his rent was Rs. 58 a year. On the contrary the Lambardar produced certain evidence for the purpose of showing that a cases had been given by him to Majju at the rent of Rs. 34 only. The result in the Revenue Court was that when the account same to be taken between the parties, the rate of Rs. 34 per annum was accepted and the plaintiff's claim decreed accordingly.\n\n5. Abdul Hadi then applied for an order to prosecute the Patwari, Baldeo Sahai, on a charge under Section 218 of the Indian Penal Code, that is, a charge of having framed an incorrect record. A charge under this section is triable by the Court of Session only.\n\n6. The Magistiate took the evidence for the prosecution, framed a charge and acting under the powers conferred upon him by Section 212 of the Code of Criminal Procedure, he examined certain witnesses whom the accused had sited in by defense. After hearing these witnesses he wrote an order of discharge under the provisions of Section 213, Sub-section 2 of the Code of Criminal Procedure.\n\n7. The complainant Abdul Hadi went to the Sessions Judge in revision. The learned Judge refused to interfere with the order of discharge. \u2026"
+    },
+    {
+     "result_id": "Q05-R07",
+     "rank": 7,
+     "title": "(untitled)",
+     "sections": "193",
+     "acts": "CrPC",
+     "excerpt": "REPORTABLE IN THE SUPREME COURT OF INDIA CRIMINAL APPELLATE JURISDICTION CRIMINAL APPEAL NO. 148 of 2003 1 2 DHARAM PAL & ORS. APPELLANTS VS. 2 STATE OF HARYANA & ANR. RESPONDENTS WITH CRIMINAL APPEAL NOS. 865 of 2004, 1334 of 2005 and 537 of 2006 J U D G M E N T \u2026"
+    },
+    {
+     "result_id": "Q05-R08",
+     "rank": 8,
+     "title": "(untitled)",
+     "sections": "193",
+     "acts": "IPC",
+     "excerpt": "Punishment for false evidence.Whoever intentionally gives false evidence in any stage of a judicial proceeding, or fabricates false evidence for the purpose of being used in any stage of a judicial proceeding, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine, and whoever intentionally gives or fabricates false evidence in any other case, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine. Explanation 1.A trial before a Court-martial 1 is a judicial proceeding. Explanation 2.An investigation directed by law preliminary to a proceeding before a Court of Justice, is a stage of a judicial proceeding, though that investigation may not take place before a Court of Justice. Illustration A, in an enquiry before a Magistrate for the purpose of ascertaining whether Z ought to be committed for trial, makes on oath a statement which he knows to be false. As this enquiry is a stage of a judicial proceeding, A has given false evidence. Explanation 3.An investigation directed by a Court of Justice according to law, and conducted under the authority of a Court of Justice, is a stage of a judicial proceeding, though that investigation may not take place before a Court of Justice. Illustration A, in any enquiry before an officer deputed by a Court of Justice to ascertain on the spot the boundaries of land, makes on oath a statement which he knows to be false. As this enquiry is a stage of a judicial proceeding. A has given false evidence."
+    },
+    {
+     "result_id": "Q05-R09",
+     "rank": 9,
+     "title": "Hs Bedi v. National Highway Authority Of, 2020",
+     "sections": "209",
+     "acts": "IPC",
+     "excerpt": "$~ *IN THE HIGH COURT OF DELHI AT NEW DELHI + RFA 784/2010 % Date of Decision : 22nd January, 2016 HS BEDI Appellant Through : Mr. Suhail Dutt, Senior Advocate with Mr. Azhar Alam, Advocate. versus NATIONAL HIGHWAY AUTHORITY OF INDIA Respondent Through : Mr. Rohit Jain, Advocate for NHAI. Mr. Siddharth Luthra, Senior Advocate as amicus curiae with Mr. Satyam Thareja, Advocate. CORAM :- HON'BLE MR. JUSTICE J.R. MIDHA JUDGMENT\n\n1. In Subrata Roy Sahara v. Union of India, (2014) 8 SCC 470, J.S. Khehar, J. observed that the Indian judicial system is grossly afflicted with frivolous litigation and ways and means need to be evolved to deter litigants from their compulsive obsession towards senseless and ill-considered claims. The Supreme Court, discussed the menace of frivolous litigation. Relevant portions of the said judgment are as under: \u2026"
+    },
+    {
+     "result_id": "Q05-R10",
+     "rank": 10,
+     "title": "M. S. Sheriff v. The State Of Madras & Others, 2019",
+     "sections": "193",
+     "acts": "IPC",
+     "excerpt": "CRMINAL APPELLATE JURISDICTION: Case No. 281 of 1951. Appeal under article 132 of the Constitution of India from the Judgment and Order dated the 1st August, 1951, of the High Court of Judicature at Madras in Criminal Miscellaneous Petitions Nos.1261 and 1263 of 1951.\n\nK. Rajah Iyer (R. Ganapathy Iyer and M. S. K. Aiyangar, with him) for the appellant/petitioners, H.J. Umrigar and S., Subramaniam for respondent No. 2. 1954. March 18. The Judgment of the Court was delivered by BOSE J.-The question in this case is whether an appeal lies to this court under section 476B of the Criminal Procedure Code from an order of a Division Bench of a High Court directing the filing of a complaint for perjury. Two persons, Govindan and Damodaran, filed petitions under section 491 of the Criminal Procedure Code for release claiming that they had been illegally detained by two Sub- Inspectors of Police who are the appellants before us. Govindan said he was being detained by one Sub-Inspector and Damodaran said he was being detained by the other. Both the Sub Inspectors said that the petitioners were not in their custody. The first Sub-Inspector, who was concerned with Govindan, said that Govindan had never been arrested by him and had not been in his custody at. any time. The other denied that Damodaran was in his custody. He admitted that he had arrested him at one time but said that he had been released long before the petition. Each swore an affidavit in support of his return. In view of this conflict between the two sets of statements the High Court directed the District Judge to make an enquiry. \u2026"
+    }
+   ]
+  },
+  {
+   "query_no": 6,
+   "bucket": "1-2",
+   "title": "Majeed v. Mohammad Nabi & Others, 2020",
+   "sections": "308",
+   "acts": "IPC",
+   "excerpt": "2. This criminal revision under [SECTION] [ACT], has been filed aggrieved by order dated 23.05.1997 passed by IInd Additional Sessions Judge, Rampur in [CASE NUMBER], whereby Respondents were acquitted from the offence under [SECTION] [ACT].\n\n3. It is contended that injuries were found on the persons of victim but not considered by Court below. However, I find that all the injuries have been discussed in detail with other evidence and Court below has recorded a finding of fact on the basis of appreciation of evidence that it could not be proved that alleged injuries were caused in the same incident and in the same manner as complained and, therefore, prosecution has not proved its case beyond doubt. Thus submission made before this Court is contrary to record.\n\n4. Learned counsel for revisionist could not show any perversity in aforesaid finding of fact recorded by Court below or misreading of evidence or omission of any evidence or consideration of any irrelevant evidence. No other point has been raised.\n\n5. Scope of judicial review in exercise of revisional jurisdiction is not like an appeal. It is a supervisory jurisdiction which is exercised by the Court to correct the manifest error in the orders of subordinate courts but should not be exercised in a manner so as to turn the Revisional court in a Court of Appeal. The legislature has differently made provisions for appeal and revision and the distinction of two jurisdictions has to be maintained. \u2026",
+   "results": [
+    {
+     "result_id": "Q06-R01",
+     "rank": 1,
+     "title": "(untitled)",
+     "sections": "308",
+     "acts": "IPC",
+     "excerpt": "Attempt to commit culpable homicide.Whoever does any act with such intention or knowledge and under such circumstances that, if he by that act caused death, he would be guilty of culpable homicide not amounting to murder, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both and, if hurt is caused to any person by such act, shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both. Illustration A, on grave and sudden provocation, fires a pistol at Z, under such circumstances that if he thereby caused death he would be guilty of culpable homicide not amounting to murder. A has committed the offence defined in this section."
+    },
+    {
+     "result_id": "Q06-R02",
+     "rank": 2,
+     "title": "State v. 1. Mohd. Khan, 2020",
+     "sections": "308, 324, 34",
+     "acts": "IPC",
+     "excerpt": "1. Factual matrix as brought on record by the prosecution are that on 06.10.2015, on receipt of DD no.45A regarding a quarrel at A 480, New Ashok Nagar, SI [ENTITY] alongwith Ct. [ENTITY] reached at the spot but no one was available thereafter, on 07.10.2015, investigation was entrusted to SI [ENTITY] by the SHO who came to know that the injured was already removed to LBS Hospital by PCR van. Then they reached at LBS hospital and collected the MLC of injured [ENTITY] who was found admitted there. No eye witness was found at the spot nor at the hospital. During investigation, the statement of injured/ complainant [ENTITY] was recorded who stated that on 06.10.2015 at about 11.00 pm, after dropping his friend [ENTITY] at his house, he was returning from CBlock, New Ashok Nagar and when he reached in front of Sharma Building, B Block, New Ashok Nagar, where four boys namely [ENTITY], [ENTITY], [ENTITY] and [ENTITY] were present who were acquainted and started abusing him. When he objected to the same, [ENTITY] hit his hand on the chest of [ENTITY] due to which, he fell at his behind side. Then [ENTITY] caught him from his behind side and in the meanwhile, [ENTITY] and [ENTITY] gave a brick blow on his head due to which he sustained head injury and fell down on the road. Thereafter, all boys started beating him with brick blows and also with legs and fist blows stating that they were the bad characters of said area. Due to the beatings, he became SC No. 435/2017 [ENTITY] Vs. [ENTITY] etc. Page No. 16 of 16 semiunconscious and thereafter, all the assailants fled away from the spot. Someone informed about the incident to his family members and his mother Smt. [ENTITY] called to \u2026"
+    },
+    {
+     "result_id": "Q06-R03",
+     "rank": 3,
+     "title": "(untitled)",
+     "sections": "308, 353, 419, 482",
+     "acts": "CrPC, IPC",
+     "excerpt": "This is an application filed by the original 2nd accused in [CASE NUMBER] ([CASE NUMBER] of Vadakara Police Station of Kozhikode District) on the file of the Additional District and Sessions Court (Special Court of NDPS cases, Vadakara) to quash the proceedings as against him under [SECTION] of the [ACT] (hereinafter called 'the Code').\n\n2. It is alleged in the petition that, the petitioner was the 2nd accused in [CASE NUMBER] of Additional District and Sessions Court, Vadakara. There is no specific offence alleged against him. He is aggrieved by the final report dated 29.03.2006, alleging offence under [SECTION], [SECTION] and [SECTION] of the [ACT] on the ground that, he has made an attempt along with other accused persons to run over and attack the defacto- complainant. He is employed in Quator. The Vadakara Police registered a case against the petitioner as [CASE NUMBER] on 10.03.2006 including the petitioner as 2nd accused, alleging that he was travelling as a pillion rider in the motor cycle without any registration number and attempted to run over the defacto-complainant, when the first accused was riding the said motor cycle and created a traffic jam. He has not involved in the above crime and he had not committed any offence. The accused Nos. 3, 4, 6 and 7 were tried and they were acquitted as per Annexure- III judgment. So there is no possibility of any conviction against him. So he prayed for quashing Annexure-I final report, as against him invoking the power under [SECTION] of the 'Code', hence the petition. \u2026"
+    },
+    {
+     "result_id": "Q06-R04",
+     "rank": 4,
+     "title": "Mohd. Mubarak & Ors v. State & Ors, 2020",
+     "sections": "308, 320, 34, 482",
+     "acts": "CrPC, IPC",
+     "excerpt": "1. The present petition under [SECTION] [ACT] has been filed by the petitioners, namely, [ENTITY], [ENTITY], [ENTITY] and Smt. [ENTITY] for quashing of FIR No.104/2015 dated 07.02.2015, under [SECTION] [ACT] registered at Police Station R.K. Puram on the basis of the compromise deed arrived at between the petitioners and respondent nos.2 & 3, namely, Sh. [ENTITY] and Smt. [ENTITY], respectively on 31.10.2015.\n\n2. Learned Additional Public Prosecutor for respondent-State submitted that the respondent no.2, present in the Court has been identified to be the complainant/first informant and respondent no.3 has been identified to be the victim in the FIR in question by their counsel.\n\n3. The factual matrix of the present case is that the FIR in question was lodged by the complainant on the allegation that on 07.02.2015, at around 8:30 pm, when the complainant came to his house after consuming alcohol and demanded food from [ENTITY], who pushed him after watching looking at his condition due to which he fell down on the chulha of [ENTITY] S/o [ENTITY] and therefore, the family members of [ENTITY] got angry and the accused persons started to quarrel with him. The complainant was beaten up by wooden dandas due to which he sustained injuries on his head. All the accused persons with the intention to kill, harmed respondent no.2 & 3.\n\nAnother cross case bearing FIR No. 103/2015 dated 07.02.2015 under [SECTION] [ACT], PS R.K.Puram was registered against the respondent nos. 2 & 3 by the petitioners. After completion of the investigation, the charge sheet was filed in the matter. Later on, the parties arrived at an amicable settlement with each other. \u2026"
+    },
+    {
+     "result_id": "Q06-R05",
+     "rank": 5,
+     "title": "State v. 1. Babloo, Gaurav, 2020",
+     "sections": "161, 300, 308, 34",
+     "acts": "CrPC, IPC",
+     "excerpt": "FIR No. 24/07 [ENTITY] Vs 1. [ENTITY], [ENTITY] and [ENTITY] Police Station M. S. Park Convicted Under 308/ [SECTION] [ACT] Section 04.08.2010 Pre: Ld. APP for the state. Convict [ENTITY], [ENTITY] and [ENTITY] are in JC. Ld. Counsel Sh. [ENTITY] for accused [ENTITY]. Ld. counsel [ENTITY] for accused persons [ENTITY] and [ENTITY]. Arguments on sentence heard at length, vide separate order on sentence placed along side in the file, I release accused persons namely [ENTITY], [ENTITY] and [ENTITY] on probation of good conduct for the period of 2 years on furnishing personal bond in the sum of Rs.10,000/- each with one surety in the like amount each subject to the condition that they shall pay Rs.30,000/- to each victim namely [ENTITY], [ENTITY] and [ENTITY] respectively as compensation i.e. total compensation amount Rs.90,000/-. It is further clarified that out of these 90,000/- payment against compensation each victim will get Rs.30,000/-. Compensation Rs.90,000/- by all the accused persons paid in the court. Issue notice to all the three victims for collecting compensation amount. File be consigned to record room. [ENTITY] ASJ-1/NE KKD/Delhi /04.08.2010 FIR no.24/2007 U/[SECTION] [ACT] 1 / 28 IN THE COURT OF SH. [ENTITY], LD. ADDITIONAL SESSIONS JUDGE-1 (North-East): KARKARDOOMA COURTS: DELHI FIR No. 24/07 [ENTITY] Vs 1. [ENTITY], [ENTITY] and [ENTITY] Police Station M. S. Park Convicted Under 308/ [SECTION] [ACT] Section ORDER ON THE POINT OF SENTENCE 04.08.2010 Pre: Ld. APP for the state. Convict [ENTITY], [ENTITY] and [ENTITY] are in JC. Ld. Counsel Sh. [ENTITY] for accused [ENTITY]. Ld. counsel [ENTITY] for accused persons [ENTITY] and [ENTITY]. Arguments on sentence h \u2026"
+    },
+    {
+     "result_id": "Q06-R06",
+     "rank": 6,
+     "title": "S.C. No. 91/ v. State Of Punjab, 2020",
+     "sections": "300, 304, 308, 428, 511",
+     "acts": "CrPC, IPC",
+     "excerpt": "In the present case, charge has been framed against accused [ENTITY] in respect of offence U/[SECTION] [ACT]. The allegation in the charge is that on 26.05.10 at about 10:30 PM in front of H.No. 1842, [ENTITY], Timarpur, he [accused] caused injuries on the person of [ENTITY] with such intention or knowledge and under such circumstances that, if by that act, he had caused the death of injured [ENTITY], he would have been guilty of culpable homicide not amounting to murder.\n\n2 Accused pleaded not guilty to said charge and claimed trial. 3 To prove its case, prosecution has examined 13 witnesses. They are [ENTITY](PW-1), [ENTITY](PW-2), [ENTITY] Dr. [ENTITY]), Constable [ENTITY]), Constable [ENTITY]), ASI [ENTITY]), Dr. [ENTITY](PW-8),Constable [ENTITY] (PW-9), Sh. [ENTITY]), [ENTITY](PW-11), ASI [ENTITY]) and Dr. [ENTITY] \u2026"
+    },
+    {
+     "result_id": "Q06-R07",
+     "rank": 7,
+     "title": "Km. Phooldali v. State Of U.P. & Another, 2020",
+     "sections": "3, 354, 376, 397, 401, 439, 506",
+     "acts": "IPC",
+     "excerpt": "2. This criminal revision under [SECTION] [ACT], has been filed assailing judgment and order dated 11.05.2000 passed by Sri [ENTITY], learned Special Judge (SC/ST Act), Pilibhit in [CASE NUMBER], acquitting accused-respondent-2 from offence under [SECTION], [SECTION], [SECTION] [ACT] and [SECTION] of [ACT]. Being aggrieved, Informant preferred present revision.\n\n3. Learned counsel for revisionist contended that Court below has not properly appreciated evidence in acquitting all opposite parties. He tried to take this Court to the judgments of Court below and made his endeavor to show that the view taken by Courts below in appreciating the evidence is not correct.\n\n4. However, I find difficult in accepting above submission for the reason that in revisional jurisdiction this Court cannot sit in appeal and re-appreciate the evidence. It is not shown that any findings of Court below is contrary to record or perverse or that any material evidence has been ignored or misread. In the assessment of evidence, if Courts below have taken a view, unless it is shown that such view is impermissible, no interference is called for.\n\n5. The judicial review in exercise of revisional jurisdiction is not like an appeal. It is a supervisory jurisdiction which is exercised by the Court to correct the manifest error in the orders of subordinate courts but should not be exercised in a manner so as to turn the Revisional court in a Court of Appeal. The legislature has differently made provisions for appeal and revision and the distinction of two jurisdictions has to be maintained. \u2026"
+    },
+    {
+     "result_id": "Q06-R08",
+     "rank": 8,
+     "title": "Rajendra Karotia & Ors v. Shokin Khan @ Shokat & Ors, 2020",
+     "sections": "308, 320, 323, 34, 482, 506",
+     "acts": "CrPC, IPC",
+     "excerpt": "1. The present petition under [SECTION] [ACT] has been filed by the petitioners, namely, Sh. [ENTITY], Sh. [ENTITY], Sh. [ENTITY], [ENTITY] and [ENTITY] for quashing of FIR No.362/2015 dated 09.04.2015, under [SECTION] [ACT] registered at Police Station Ambedkar Nagar on the basis of compromise deed arrived at between the petitioners and respondent nos. 2, 3 & 4, namely, [ENTITY], [ENTITY] and [ENTITY] at New Delhi on 12.08.2015.\n\n2. Learned Additional Public Prosecutor for respondent-State submitted that the respondent no.2, present in the Court has been identified to be the complainant/first-informant of the FIR in question and respondent nos.3 and 4 to be the victims in the present petition by the SI [ENTITY]. \u2026"
+    },
+    {
+     "result_id": "Q06-R09",
+     "rank": 9,
+     "title": "State v. Himanshu, 2020",
+     "sections": "207, 308, 34, 427, 452, 506",
+     "acts": "CrPC, IPC",
+     "excerpt": "1. On receiving DD No. 3A on 25.09.2012, SI [ENTITY] alongwith Ct. [ENTITY] reached the spot i.e. A-11, Gali No. 1, Ram Vihar, Johripur, Delhi where he found that injured had already been taken to hospital. He also found that there were some marks of bricks on the walls. He reached hospital and found one [ENTITY] lying admitted vide [CASE NUMBER]. He recorded statement of injured [ENTITY]. The said injured alleged that on 25.09.2012 at about 12:45 am, he was sleeping in the outer room of his house. At that time various bricks struck against door of the room. When he asked who were doing this, in the meantime one [ENTITY], [ENTITY], [ENTITY] and many unknown persons broke the door of the room and entered in it. Complainant alleged that all the persons were carrying [ENTITY]s, lathies and [ENTITY]s. He alleged that all the said persons gave threats to kill him and started beating him with those weapons. [ENTITY] hit on the head with [ENTITY] and [ENTITY] attacked with [ENTITY]. When he raised alarm, all of them fled away. He alleged that his gold chain also went missing. Someone called at 100 number. On these allegations, FIR was registered u/s [SECTION]\n\n2. During investigation site plan was prepared. On 27.09.2012, accused [ENTITY] and [ENTITY] were arrested. They made disclosure statements confessing to their guilt. Accused [ENTITY] got recovered one [ENTITY] from his house. Accused [ENTITY] got recovered one [ENTITY] from his house. Accused [ENTITY] surrendered in the court and was arrested. Result of injuries was given as simple. After completion of investigation, chargesheet was filed u/s [SECTION] \u2026"
+    },
+    {
+     "result_id": "Q06-R10",
+     "rank": 10,
+     "title": "Lokai Chamar v. State Of U.P, 2020",
+     "sections": "147, 149, 25, 300, 302, 34, 378, 395, 396, 397",
+     "acts": "Arms Act, IPC",
+     "excerpt": "2. This is an appeal filed by the appellant, [ENTITY] against the judgment and order dated 14.04.1987 passed by learned VIIth Additional District & Sessions Judge, Sitapur, in [CASE NUMBER], whereby the appellant has been convicted for the offence under [SECTION] of [ACT] (hereinafter referred to as \"[ACT]\") and sentenced to undergo imprisonment for life. However, the co-accused, [ENTITY] has been acquitted. \u2026"
+    }
+   ]
+  },
+  {
+   "query_no": 7,
+   "bucket": "1-2",
+   "title": "State v. Azhar @ Guddu, 2020",
+   "sections": "25",
+   "acts": "Arms Act",
+   "excerpt": "a. Sl. No. of the case : 131/3 b. Date of Institution : 29.02.2008 c. Date of Commission of Offence : 23.11.2007 d. Name of the complainant : ASI [ENTITY] PS Sarita Vihar e. Name of the accused and his : [ENTITY] parentage and address S/o [ENTITY] R/o H.no.83, Attu Alanur, Shabad Gate, Rampur, U.P. f. Offence complained of : U/[SECTION] [ACT] g. Plea of the accused : Pleaded not guilty h. Order reserved : 25.02.2013 i. Final Order : Acquitted j. Date of such order : 25.02.2013 1. The accused in this case was sent up for trial for the commission of offence U/[SECTION] [ACT]. FIR NO. 861/2007 PAGE 1 OF PAGE 6 [ENTITY]\n\n2. The facts in brief are that on 23.11.2007, on receipt of DD No.30A, IO/ ASI [ENTITY] along with Ct. [ENTITY] went to LPocket Mor, Sarita Vihar, where large number of public persons were present and they were beating the accused. The accused was rescued with the help of Constable [ENTITY] and on inquiry, his name was revealed as [ENTITY]. On casual search of accused, one iron rod and one buttondar knife was recovered from his possession. Thereafter a tehrir was prepared. During the investigation site plan was prepared. Statement of witnesses were recorded. Accused was arrested and after completing the other formal investigation, the challan was presented before the court for trial.\n\n3. A prima facie case having been made out against the accused, charge was framed against the accused on 06.01.2011, under [SECTION] of [ACT] to which he pleaded not guilty and claimed trial.\n\n4. To prove its case against the accused, the prosecution has examined three witnesses namely [ENTITY] as PW1, ASI [ENTITY] as PW2 and Ct. [ENTITY] as PW3.\n\n5. PW1 [ENTITY] has testified that on 23.11.07, on receipt of rukka through Ct. [ENTITY], he recorded the present case FIR vide Ex. PW1/A and his endorsement on rukka is Ex. PW1/B. Ld. counsel for accused did not prefer to cross examine PW1. \u2026",
+   "results": [
+    {
+     "result_id": "Q07-R01",
+     "rank": 1,
+     "title": "State v. Furkan, 2020",
+     "sections": "25",
+     "acts": "Arms Act",
+     "excerpt": "1. [CASE NUMBER] 2. Name of the complainant : HC Satish 3. Date of incident : 12.09.2016 4. Name of accused persons : [ENTITY] S/o Sh.[ENTITY], R/o House No.209, Gali No.5, New Kardampuri, Delhi. 5. Offence complaint of. : 25 of [ACT] 6. Plea of accused : Pleaded not guilty 7. Final order : Acquitted 8. Date of such order : 10.10.2019 BRIEF REASONS FOR SUCH DECISION\n\n1. The brief facts of case of prosecution are that on 12.09.2016 at about 3.00 p.m. at Ganga Vihar Pulia, FBlock, Delhi, the accused was found in possession of one buttondar knife, which was recovered from left side pocket of his wearing pant and same was without any authority/licence from competent authority and in contravention of the provisions of [ACT] and notification of Delhi Government. Hence, present FIR bearing No.506/16 dated 12.09.2016 u/[SECTION] of [ACT] was registered against the accused at P.S. Gokal Puri.\n\n2. After completion of investigation, charge sheet was filed against the accused under [SECTION] of the [ACT] on 03.11.2016 and vide order dated 10.02.2017, cognizance of the offence committed by the accused was taken by Ld. Predecessor of this court and the accused was summoned. Thereafter, on 27.10.2018, accused appeared before the court and copy of the charge sheet was supplied to him in compliance of [SECTION] [ACT] \u2026"
+    },
+    {
+     "result_id": "Q07-R02",
+     "rank": 2,
+     "title": "State v. Deepak @ Rajender, 2020",
+     "sections": "25",
+     "acts": "Arms Act",
+     "excerpt": "The accused [ENTITY] has been sent up for trial by the Police of P.S. Kotla Mubarakpur for an alleged offence under [SECTION] of [ACT]. The brief facts of the prosecution case are that on 27.04.2004 at about 10:00PM at Near Sewa Nagar, PBlock Park, New Delhi, within the jurisdiction of Police Station Kotla Mubarakpur, the accused was found in unlawful possession of a button operated knife, without any license or permit in contravention of notification of the Delhi Government.\n\n2. The report U/[SECTION] [ACT] was filed on 22.09.2004. Cognizance of the offence was taken. Compliance of [SECTION] [ACT] was done.\n\n3. Charge for the offence U/[SECTION] [ACT] against the accused was framed on 14.02.2005. Accused pleaded not guilty and claimed trial. PROSECUTION EVIDENCE : \u2026"
+    },
+    {
+     "result_id": "Q07-R03",
+     "rank": 3,
+     "title": "State v. Azad Singh @ Tinda, 2020",
+     "sections": "25",
+     "acts": "Arms Act",
+     "excerpt": "The accused [ENTITY] has been sent up for trial by the Police of PS Kotla Mubarakpur for an alleged offence under [SECTION] of [ACT]. The brief facts of the prosecution case are that on 22.09.2006 at 08:50PM at Arya Samaj Mandir, Near Red Light Traffic Signal, Kotla Mubarakpur, New Delhi, within the jurisdiction of Police Station Kotla Mubarakpur, the accused was found in possession of a button actuated knife at a public place in contravention of notification issued by Delhi Administration and thereby committed an offence punishable U/[SECTION] [ACT].\n\nPW1 [ENTITY] stated, on 22.09.2006 I was posted at P. S. Kotla Mubarakpur. On that day I was on patrolling duty. I was present at Arya Samaj Mandir in front of [ENTITY]. I saw one person standing there. On seeing me he started moving at a fast speed. On suspicion, accused (correctly identified) was apprehended. On casual search of accused, one buttondar knife was recovered from the right side pocket of his pant. I sent the information about the incident to the P.S. [ENTITY] along with Ct. [ENTITY] reached the spot. I handed over the accused and the recovered case property to IO [ENTITY]. Sketch of the knife was prepared by the IO, the same is Ex.PW1/A. The recovered knife was sealed in a pulanda with the seal of JS. It was seized vide seizure memo Ex.PW1/B. IO recorded my statement Ex.PW1/C. [ENTITY] was prepared and the FIR of this case was got registered through Ct. [ENTITY]. Accused was arrested vide memo Ex.PW1/D and his personal search was conducted vide memo Ex.PW1/E. The recovered knife was identified by the witness. Same is Ex.P1. \u2026"
+    },
+    {
+     "result_id": "Q07-R04",
+     "rank": 4,
+     "title": "State v. Satish, 2020",
+     "sections": "25",
+     "acts": "Arms Act",
+     "excerpt": "The accused [ENTITY] has been sent up for trial by the Police of P.S. Kotla Mubarakpur for an alleged offence under [SECTION] of [ACT]. The brief facts of the prosecution case are that on 22.02.2005 at 04:40PM at Bus Stand, B. P. Marg, New Delhi, within the jurisdiction of Police Station Kotla Mubarakpur, the accused was found in possession of a button operated knife without any license or permit and in contravention of notification issued by the Delhi Admn. and thereby committed an offence punishable U/[SECTION] [ACT].\n\nPW1 ASI [ENTITY] (the duty officer) is a formal witness. He proved the copy of the FIR Ex.PW1/A, bearing his signature at point A. PW2 Ct. [ENTITY] stated, on 22.02.2005 I was posted at P. S. Kotla Mubarakpur. I was on Anti Pick Pocketing duty with SI [ENTITY] and Ct. [ENTITY]. At about 04:40PM we were at Bus Stand at B. P. Marg. One bus under STA permit came from South Extension side. The accused correctly identified along with other passengers alighted from the said bus. On seeing us he tried to flee away. On suspicion, accused (correctly identified) was apprehended. On casual search of accused, one buttondar knife was recovered from the right side pocket of his pant. Sketch of the knife was prepared by the IO, the same is Ex.PW2/A. The recovered knife was sealed in a pulanda with the seal of GP. It was seized vide seizure memo Ex.PW2/B. Rukka was prepared and the FIR of this case was got registered through Ct. [ENTITY]. Accused was arrested and his personal search was conducted vide memo Ex.PW2/C. The recovered knife was identified by the witness. Same is Ex.P1. \u2026"
+    },
+    {
+     "result_id": "Q07-R05",
+     "rank": 5,
+     "title": "Sahib Singh v. State Of Punjab, 2019",
+     "sections": "25",
+     "acts": "Arms Act",
+     "excerpt": "This appeal is directed against the judgment and order dated December 21, 1991 rendered by the Additional Judge, Designated Court, Amritsar in Sessions Case No. 21 of 1991 convicting and sentencing the appellant under Section 25 of the Arms Act, 1959 and Section 5 of the Terrorists and Disruptive Activities (Prevention) Act, 1987.\n\nAccording to the prosecution case on May 12, 1990 at or about 12.30 P.M. when inspector Gurmit Chand of Chheharata Police Station (P.W. 3) along with Sub Inspector Rattan Lal (P.W. 2) and other police officials were on patrol duty near Bole-di-Bambi they apprehended the appellant on suspicion and on search recovered a revolver with six live cartriges from the bag he was holding in his right hand.\n\nThe appellant pleaded not guilty to the above accusation and his defence was that he was falsely implicated at the instance of his neighbour Sewa Singh.\n\nTo prove its case, prosecution examined four witnesses of whom Manohar Lal (P.W.1), a clerk in the office of the District Magistrate, Amritsar, proved the sanction accorded for prosecution of the appellant under the Arms Act; P.Ws.2 and 3 spoke about the arrest of the appellant and the recovery of the revolver and the cartridges from him and Sital Singh (P.W.4), an Armorer, claimed to have mechanically tested the revolver and found it in working order. Accepting their evidence the learned Judge recorded the impugned order of conviction and sentence. \u2026"
+    },
+    {
+     "result_id": "Q07-R06",
+     "rank": 6,
+     "title": "(untitled)",
+     "sections": "25",
+     "acts": "Evidence Act",
+     "excerpt": "Confession to police officer not to be proved.No confession made to a police officer1, shall be proved as against a person accused of any offence.No confession made to a police officer1, shall be proved as against a person accused of any offence."
+    },
+    {
+     "result_id": "Q07-R07",
+     "rank": 7,
+     "title": "(untitled)",
+     "sections": "25",
+     "acts": "NDPS Act",
+     "excerpt": "Punishment for allowing premises, etc., to be used for commission of an offence.Whoever, being the owner or occupier or having the control or use of any house, room, enclosure, space, place, animal or conveyance, knowingly permits it to be used for the commission by any other person of an offence punishable under any provision of this Act, shall be punishable with the punishment provided for that offence."
+    },
+    {
+     "result_id": "Q07-R08",
+     "rank": 8,
+     "title": "(untitled)",
+     "sections": "25",
+     "acts": "Arms Act",
+     "excerpt": "Whoever a manufactures, sells, transfers, converts, repairs, tests or proves, or exposes or offers for sale or transfer, or has in his possession for sale, transfer, conversion, repair, test or proof, any arms or ammunition in contravention of section 5 or b shortens the barrel of a firearm or converts an immitation firearm into a firearm in contravention of section 6 or d bring into, or takes out of, India, any arms or ammunition of any class or description in contravention of section 11, shall be punishable with imprisonment for a term which shall not be less than three years but which may extend to seven years and shall also be liable to fine.\n\na manufactures, sells, transfers, converts, repairs, tests or proves, or exposes or offers for sale or transfer, or has in his possession for sale, transfer, conversion, repair, test or proof, any arms or ammunition in contravention of section 5 or\n\nd bring into, or takes out of, India, any arms or ammunition of any class or description in contravention of section 11, shall be punishable with imprisonment for a term which shall not be less than three years but which may extend to seven years and shall also be liable to fine.\n\n1A Whoever acquires, has in his possession or carries any prohibited arms or prohibited ammunition in contravention of section 7 shall be punishable with imprisonment for a term which shall not be less than five years, but which may extend to ten years and shall also be liable to fine. \u2026"
+    },
+    {
+     "result_id": "Q07-R09",
+     "rank": 9,
+     "title": "State Of Punjab v. Gurnam Singh, 2019",
+     "sections": "25",
+     "acts": "Arms Act",
+     "excerpt": "1. The respondent was prosecuted for an offence under Section 25 of the Arms Act. The trial court convicted him for the said offence and sentenced him to a term of imprisonment for six months. The High Court has reversed the order of conviction and set aside the sentence. The State has approached this Court by special leave and has called into question the order of acquittal.\n\n2. The High Court has taken the view that it is unsafe to convict the appellant merely on the basis of the uncorroborated evidence pertaining to the alleged recovery of the weapon at the instance of the respondent. And that the respondent is therefore entitled to benefit of reasonable doubt. The view taken by the High Court is a plausible one. The appeal must accordingly fail and be dismissed."
+    },
+    {
+     "result_id": "Q07-R10",
+     "rank": 10,
+     "title": "Pradeep Narayan Madgonkar Etc v. State Of Maharashtra, 2019",
+     "sections": "25",
+     "acts": "Arms Act",
+     "excerpt": "1. The appellants were convicted by the Designated Court of offences punishable under Section 5 of the Terrorists and Disruptive Activities (Prevention) Act 1987 (hereinafter referred to as TADA) read with Section 3 and Section 25 of the Arms Act 1959 and sentenced to suffer rigorous imprisonment for five years each vide judgment dated 3.10.1994. They have questioned their conviction and sentence through these appeals under Section 19 of TADA. \u2026"
+    }
+   ]
+  },
+  {
+   "query_no": 8,
+   "bucket": "6+",
+   "title": "Dilip N. Shroff v. Joint Commissioner Of Income Tax, 2020",
+   "sections": "120B, 193, 196, 277, 34, 420",
+   "acts": "IPC",
+   "excerpt": "CASE NO.: Appeal (civil) 2746 of 2007 PETITIONER: Dilip N. Shroff RESPONDENT: Joint Commissioner of Income Tax, Mumbai & Anr DATE OF JUDGMENT: 18/05/2007 BENCH: S.B. Sinha & P.K. Balasubramanyan JUDGMENT:\n\n2. The Appellant herein is an assessee under the Income Tax Act. It is an HUF. For the assessment year 1998-99, an income of Rs.30,80,030/- was declared by it, inter alia, showing a long term capital loss of Rs.34,12,000/- .\n\n, 220 Walkeshwar Road, Mumbai. Admittedly, the Appellant had 1/4th share therein. It entered into an agreement for sale of undivided 1/4th share in the said property for a sum of Rs.8 crores with one M/s Layer Exports Pvt. Ltd For the purpose of valuation of the said property, one Shri U.D. Chande, a registered valuer, was appointed. On 01.04.1981, the value of the said 1/4th share in the property was determined at Rs. 2,52,00,000/-. In the said valuation report, it was stated that the purpose was valuation for computation of capital gains. The report was filed in the prescribed form. All the required particulars/ information were furnished. In the said report, description of the property, location thereof, whether situated in residential/commercial/mixed/industrial area, and classification thereof were shown. As regard, proximity to civic amenities, it was stated that the plot is very close to \"Raj Bhawan\". All other amenities except cinema were within 1 k.m. Means and proximity to surface communication by which the locality is served were also stated. All other requisite particulars, as specified, were stated.\n\n3. After noticing that the total development area of land is 4605 sq. yds with an F.S.I. of 1.33, it was stated \"I am informed that the land was reserved for a vegetable & retail market before 1965. I am of the opinion that it is possible to get this reservation modified or waived and hence I consider the effect of this on the value of the property negligible. In any event there will be no loss of F.S.I. even if reservation is retained for the purpose of my valuation of share in the property. \u2026",
+   "results": [
+    {
+     "result_id": "Q08-R01",
+     "rank": 1,
+     "title": "Gurdeep Singh & Others v. State Of Punjab & Others, 2020",
+     "sections": "120B, 420",
+     "acts": "IPC",
+     "excerpt": "Quashing of FIR No. 95 dated 15.10.2012, under [SECTION], [SECTION] [ACT], registered at Police Station Lakho Ke Behram, District Ferozepur (Annexure P-1) is sought on the basis of compromise deed dated 22.07.2013 (Annexure P-2).\n\nThe FIR was registered on the basis of statements made by [ENTITY] and [ENTITY]-respondent Nos.2 and 3, alleging that the petitioners had defrauded them on the pretext of sending their sons abroad, but neither they sent their sons abroad nor returned their money. In this background, the FIR was registered.\n\nAfter registration of the FIR, at the stage of investigation, the matter has now been amicably resolved between the parties, vide compromise deed dated 22.07.2013 (Annexure P-2) In compliance with the order dated 02.08.2013, passed by this Court, both the parties got recorded their statements before the Illaqa Magistrate. Report from the Sub Divisional Judicial Magistrate, Guruhar Sahai, has been received in this regard. As per report, [ENTITY] and [ENTITY]-complainants made their joint statement on 22.11.2013 to the effect that with the intervention of respectable persons, they have compromised the matter with [ENTITY], [ENTITY] and [ENTITY], accused-petitioners. They have no objection if the FIR is quashed. Joint statement of [ENTITY], [ENTITY] and [ENTITY]-petitioners has also been recorded to the same effect. In view of separate statements of the parties, the court is satisfied that the compromise is valid and genuine. \u2026"
+    },
+    {
+     "result_id": "Q08-R02",
+     "rank": 2,
+     "title": "Central Bank Of India v. The State, 2020",
+     "sections": "120B, 34",
+     "acts": "IPC",
+     "excerpt": "IN THE COURT OF MS. SANTOSH SNEHI MANN, ADDITIONAL SESSIONS JUDGE - cum - SPECIAL JUDGE (PC ACT), CBI03, PATIALA HOUSE COURTS, NEW DELHI CR No. 54/2018 CIS No. 334/2018 [ENTITY], A body corporate constituted under the Banking Companies (Acquisition & Transfer) of Undertaking Act 1970, having its Head/Central Office at Chandermukhi, Nariman Point, Mumbai400021 and branch office amongst others at Nonbusiness office Service Support Branch, CCC, Chuna Mandi, New Delhi, through its authorized signatory. Petitioner Versus 1. The [ENTITY] (GNCT of Delhi) 2. [ENTITY] through its Chairman & Managing Director, Central Office/ Head Office, Post Box No. 1, Manipal576104 District Udupi, Karnataka. 3. [ENTITY] 4. [ENTITY]. CR No. 54/2018 : Page 1 of 9 [ENTITY] vs. The [ENTITY] & Ors. 5. Shri [ENTITY] s/o Shri Ramphal Soni, account holder with Branch Office [ENTITY], Mansarover Branch, Modhak Priya, Plot No. 16 & 17, PartII, Shipra Park, Mansarover, Jaipur302020 And also at : 102, UDBECO Home, Mansarover, Jaipur302020 6. [ENTITY], Mansarover Branch, Modhak Priya, Plot No. 16 & 17, PartII, Shipra Park, Mansarover, Jaipur302020 7. [ENTITY], Police Station Parliament Street New Delhi Respondents Date of Institution of Revision : 05.09.2018 Arguments heard : 21.01.2019 Order pronounced : 01.02.2019 ORDER \u2026"
+    },
+    {
+     "result_id": "Q08-R03",
+     "rank": 3,
+     "title": "K.T.M.S. Mohd. & Anr v. Union Of India, 2019",
+     "sections": "193, 277",
+     "acts": "IPC",
+     "excerpt": "or fabricated false evidence for the purpose of being used in any stage of the judicial proceeding. And such a prosecution for perjury should be taken only if it is expedient in the interest of justice. [p. 901 CD] 3.1. Every investigation or proceeding under s. 40 of FERA is deemed to be a judicial proceeding by a legal fiction embodied in its sub-section (4) though the proceedings are neither in nor before any Court at that stage. But there is no such deeming provision under s.39 of FERA bringing every investigation or proceeding in its ambit as :a judicial proceeding\" within the meaning of Ss. 193 and 228 of the Indian Penal Code. [p. 896 F-H] 884 3.2. The exercise of the power under section 40 of FERA to summon persons to give evidence and produce documents must satisfy the condition that the officer acting under that section should be a gazetted officer of Enforcement because every person summoned by such an officer to make a statement under Section 40(1) is under a compulsion to state the truth on the pain of facing prosecution. [p. 896 AB] Pushpdevi M. Jatia v. M.L. Wadhawan, [1987] 3 SCC 367, referred to. 3.3. The statements Exts. P.39 and P. 40 were recorded only in exercise of the powers under s. 39 of the FERA and the prosecution has not established that those statements were recorded by any gazetted officer of the Enforcement under the provisions of s. 40 of the FERA bringing them within the meaning of `judicial, proceeding\\ \u2026"
+    },
+    {
+     "result_id": "Q08-R04",
+     "rank": 4,
+     "title": "Abhinay Bhardwaj v. State Of U.P. & 2 Others, 2020",
+     "sections": "120B, 420",
+     "acts": "IPC",
+     "excerpt": "This application has been filed under [SECTION] [ACT] with prayer seeking stay/quashing of the non-bailable warrant order dated 3.6.2019 arising out of [CASE NUMBER], under sections [SECTION] [ACT] and [SECTION] of [ACT], Police Station- Indrapuram, District- Ghaziabad.\n\nThe contention of learned counsel for the applicant is that no offence against the applicant is disclosed and the present prosecution has been instituted with a malafide intention for the purpose of harassment. He pointed out certain documents and statements in support of his contention.\n\nFrom the perusal of the material on record and looking into the facts of the case at this stage it cannot be said that no offence is made out against the applicant. All the submissions made at the Bar relate to the disputed questions of fact, which cannot be adjudicated upon by this Court under [SECTION] [ACT]. At this stage only prime facie case is to be seen in the light of the law laid down by Supreme Court in cases of [PRECEDENT], [PRECEDENT], [PRECEDENT] and lastly [PRECEDENT]\n\nThe prayer for quashing the proceedings of the aforesaid case as well as non-bailable warrant order pending before the court concerned is refused. \u2026"
+    },
+    {
+     "result_id": "Q08-R05",
+     "rank": 5,
+     "title": "Sunil Kapoor & Anr v. State & Anr, 2020",
+     "sections": "120B, 155, 156, 193, 203, 227, 34, 340, 406, 420, 482",
+     "acts": "CrPC, IPC",
+     "excerpt": "* IN THE HIGH COURT OF DELHI AT NEW DELHI + Crl.M.C.102/2004 % Date of Reserve: 16.09.2009. Date of Decision: 06.10.2009 SUNIL KAPOOR & ANR. Petitioners Through: Mr. [ENTITY] & Mr. [ENTITY], Advocates Versus STATE & ANR. Respondents Through: Ms. [ENTITY], APP for the [ENTITY] CORAM: HON\\ \u2026"
+    },
+    {
+     "result_id": "Q08-R06",
+     "rank": 6,
+     "title": "Abhinav Srivastava v. State Of U.P. & 2 Ors, 2020",
+     "sections": "120B, 34, 406, 420, 467, 468, 471",
+     "acts": "IPC",
+     "excerpt": "This application has been filed under [SECTION] [ACT] with prayer seeking stay/quashing of entire proceedings of [PRECEDENT] out of Charge Sheet dated 7.7.2017 submitted in [CASE NUMBER], under sections [SECTION], [SECTION] [ACT] and [SECTION] of [ACT], Police Station- Surajpur, District Gautam Budh Nagar, pending in the court of [ENTITY], as well as the order of Non-Bailable Warrant dated 6.7.2019 passed by the A.C.J.M.-II, Gautam Budh Nagar in the said case.\n\nThe contention of learned counsel for the applicant is that no offence against the applicant is disclosed and the present prosecution has been instituted with a malafide intention for the purpose of harassment. He pointed out certain documents and statements in support of his contention.\n\nFrom the perusal of the material on record and looking into the facts of the case at this stage it cannot be said that no offence is made out against the applicant. All the submissions made at the Bar relate to the disputed questions of fact, which cannot be adjudicated upon by this Court under [SECTION] [ACT]. At this stage only prime facie case is to be seen in the light of the law laid down by Supreme Court in cases of [PRECEDENT], [PRECEDENT], [PRECEDENT] and lastly [PRECEDENT]\n\nThe prayer for quashing the proceedings of the aforesaid case as well as non-bailable warrant order pending before the court concerned is refused. \u2026"
+    },
+    {
+     "result_id": "Q08-R07",
+     "rank": 7,
+     "title": "T.S. Sawhney v. The State, 2019",
+     "sections": "120B, 420, 511",
+     "acts": "IPC",
+     "excerpt": "1. This petition under [SECTION], [ACT] is directed against an order of a Metropolitan Magistrate dt. September 24, 1985.\n\n2. [ENTITY], the petitioner, is as partner of M/s. [ENTITY]hers. This firm is engaged in the business of export. [ENTITY], [ENTITY] and their father, [ENTITY] are partners of M/s. Orient Enterprises. This firm is carrying on import business. M/s. Orient Enterprises, it is stated, entered into an agreement with M/s. Bentrex and Company, a Singapore firm, for the import of cloves (Zanzibar quality) of the value of Rs. 40 lacs. They lacked finances and consequently entered into an agreement, dt. July 26, 1979, with [ENTITY], Brothers. Under the agreement [ENTITY]hers agreed to open a letter of credit with its bankers at New Delhi for Rs. 40 lacs. They were to be paid 2% commission on the CIF value of the consignment of the value of Rs. 40 lacs. The agreement contained various other terms.\n\n3. Pursuant to this agreement, two insurance covers one for Rs. 44 lacs insuring the risk regarding the consignment in question and the other for Rs. 16 lacs insuring the profit on the said goods were obtained on July 31, 1979 from the Oriental Fire and General Insurance Co. Ltd. (for short \\ \u2026"
+    },
+    {
+     "result_id": "Q08-R08",
+     "rank": 8,
+     "title": "Goodwill Foods P. Ltd. & Anr v. The State Nct Of Delhi & Ors, 2020",
+     "sections": "120B, 420, 482",
+     "acts": "CrPC, IPC",
+     "excerpt": "1. This petition under [SECTION] [ACT] is directed against the order dated 16th March, 2001passed by the learned Metropolitan Magistrate (MM) summoning the Petitioner to face trial in [CASE NUMBER] titled [PRECEDENT]. under [SECTION] and [SECTION] [ACT]. \u2026"
+    },
+    {
+     "result_id": "Q08-R09",
+     "rank": 9,
+     "title": "Cc 1096/2015 Of Additional Chief v. Anil T, 2015",
+     "sections": "34, 420, 482",
+     "acts": "CrPC, IPC",
+     "excerpt": "IN THE HIGH COURT OF KERALA AT ERNAKULAM PRESENT: THE HONOURABLE MR. JUSTICE [ENTITY] V WEDNESDAY, THE 28TH DAY OF SEPTEMBER 2016/6TH ASWINA, 1938 Crl.MC.No. 5545 of 2016 () CC 1096/2015 OF ADDITIONAL CHIEF JUDICIAL MAGISTRATE COURT, ERNAKULAM. CRIME NO.593/2010 OF ERNAKULAM TOWN NORTH POLICE STATION, ERNAKULAM. PETITIONERS 1 TO 3/ACCUSED 2 TO 4: 1. ANIL T., AGED 45 YEARS, S/O.THOMAS, PUZHAMADATHIL HOUSE, MANNUMTHURUTHU, VARAPUZHA P.O., NORTH PARVUR, ERNAKULAM DISTRICT. 2. RAJESH K.V., AGED 44 YEARS, S/O.VELAYUDHAN, KANJRAPARAMBIL HOUSE, KAZHIMBRAM P.O., EDAMUTTAM, THRISSUR DISTRICT-680586. 3. JANARDHANAN V.V., AGED 62 YEARS, S/O.VELAPPAN, VAZHAPULLY HOUSE, KAZHIMBRAM P.O., EDAMUTTAM, THRISSUR DISTRICT-680586. BY ADV. SRI.E.VIJIN KARTHIK RESPONDENT(S)/RESPONDENTS/STATE OF KERALA AND DEFACTO COMPLAINANT: 1. THE STATE OF KERALA, REPRESENTED BY THE SUB INSPECTOR OF POLICE, ERNAKULAM TOWN NORTH POLICE STATION, ERNAKULAM DISTRICT, THROUGH THE PUBLIC PROSECUTOR, HIGH COURT OF KERALA, ERNAKULAM-682031. 2 2 Crl.MC.No. 5545 of 2016 () 2. SEBASTIAN, AGED 58 YEARS, S/O.GEORGE, ARAKKAL HOUSE, PET BHAVAN, BANK ROAD, KALOOR, KOCHI-6820[SECTION]. 3. LISSY SEBASTIAN, AGED 55 YEARS, S/O.SEBASTIAN, ARAKKAL HOUSE, PET BHAVAN, BANK ROAD, KALOOR, KOCHI-6820[SECTION]. 4. VIJAY SEBASTIAN, AGED 28 YEARS, S/O.GEORGE, ARAKKAL HOUSE, PET BHAVAN, BANK ROAD, KALOOR, KOCHI-6820[SECTION]. R1 BY PUBLIC PROSECUTOR SRI.AMJAD ALI R2 TO R4 BY ADV. SRI.P.V.JEEVESH THIS CRIMINAL MISC. CASE HAVING COME UP FOR ADMISSION ON 28-09-2016, THE COURT ON THE SAME DAY PASSED THE FOLLOWING: mbr/ Crl.MC.No. 5545 of 2016 () APPENDIX PETITIONER(S)' ANNEXURES: ANNEXURE A1 : CERTIFIED COPY OF THE SAID FIS GIVEN BY THE DEFACT \u2026"
+    },
+    {
+     "result_id": "Q08-R10",
+     "rank": 10,
+     "title": "Naina Ram v. State, 2020",
+     "sections": "120B, 302, 34",
+     "acts": "IPC",
+     "excerpt": "HON'BLE MR. JUSTICE [ENTITY] Judgment (per Hon'ble [ENTITY], J.) 18/04/2017 The instant appeal is directed against the judgment dated 05/12/1989 passed by Additional Sessions Judge, Rajsamand in [CASE NUMBER] by which the accused- appellant has been convicted under [SECTION] of [ACT] with life imprisonment and a fine of Rs.100/-, in default whereof, to further undergo three months' simple imprisonment.\n\nku firk nhi pan HkkWch] (2 of 11) [[CASE NUMBER]] uSukjke firk iwuk th HkkWch] gjth firk xqykc th HkkWch fu- tw.knk] pkj Hkqtkth ds eafnj ds ikl vk;s vkSj esjs HkkbZ Hkksyh jke dks dgk fd gesa rqels dqN ckr djuh gS FkksM+k ,d rjQ vkvksA bl ij esjk HkkbZ Hkksyh jke muds lkFk ekrk ds eafnj dh vksj muds lkFk x;kA esjs HkkbZ dks m/kj tkrs ns[k HkkbZ dk yM+dk \\\n\nku o gjth us esjs HkkbZ Hkksyhjke dks gkFk idM+ fy;s vkSj uSukjke us ,d Nwjk fudky dj esjs HkkbZ Hkksyhjke ds lhus esa ?kqlsM+ fn;kA ,slk gksrk ns[k ikl gh [kM+k HkkbZ dk yM+dk \\\n\nku nksuksa HkkbZ gSa vkSj nksuksa xaxkiqj ftyk HkhyokM+k ds jgus okys gSaA budh ,d cgu teuk vkSj thtk Jh mek xko ihiyh esa twrs xkBus dk dke djrs gSaA fiNys pkj&ikap eghus ls ,d vkSj nwljk ekSph ukjk;.k jsxj Hkh twrs xkaBus dk dke djus yx x;k rks mek vDlj ;g bYtke esjs HkkbZ Hkksyhjke ij yxkrk Fkk fd ukjk;.k dks Hkksyhjke us ykdj clk;kA egt mldk xkao esa /ka/kk pkSiV djus ds fy, blfy, vk, fnu mek] Hkksyhjke ls ,d fnu fuiV ysus dh /kefd;ka nsrk jgrk FkkA vkt mlus vius lkys ckcw o nsofd\\\n\n;keyky ij tku ls ekj nsus dh fu;r ls xnZu ij Nwjs ls pksV igqapkbZA eqyfteku }kjk esjs HkkbZ dks Qqlykdj ekrk th ds eafnj dh vksj ys tkus rFkk ml ij Nwjs ls geyk djus dh iwjh tkudkjh eq>s Hkksyhjke ds yM+ds \\ \u2026"
+    }
+   ]
+  },
+  {
+   "query_no": 9,
+   "bucket": "3-5",
+   "title": "In Re: State v. Hari Kishan, 2020",
+   "sections": "134, 207, 313, 34",
+   "acts": "Evidence Act, IPC",
+   "excerpt": "(a) The serial no. of the case : 2008/1/08 (b) The date of commission of offence : 31.12.1997 (c) The name of complainant : Sh. [ENTITY], S/o Dharamvir Yadav, R/o H. No. 181, [ENTITY]a, Nangloi, Delhi. (d) The name, parentage, of accused : 1 [ENTITY], S/o [ENTITY], R/o H. No. 150 [ENTITY]a, Nangloi, Delhi. 2. [ENTITY], S/o [ENTITY], R/o H. No. 27, [ENTITY], Nangloi, Delhi. Present Address : As above (e) The offence complained of : U/[SECTION] [ACT] (f) The plea of accused : Pleaded not guilty (g) The final order : Accused No. 2 Convicted. Accused No. 1 already expired and proceedings against him stands abated vide order dated 26.08.2002. (h) The date of such order : 05.02.2010 Brief statement of the reasons for the decision:\n\nIn brief the case of the prosecution is that on 31.12.1997 at about 9.45 pm at the corner of ration wali gali, [ENTITY]a, Nangloi within the jurisdiction of police station Nangloi accused [ENTITY] along with co- accused [ENTITY] (since deceased) in furtherance of their common intention voluntarily caused grievous hurt to [ENTITY] and simple injuries to [ENTITY] S/o [ENTITY] with lathis and thereby the accused persons committed offence punishable u/[SECTION] [ACT].\n\n2. Charge sheet was filed in the court and in compliance of [SECTION] accused persons were supplied the documents. Thereafter vide order dated 22.01.1999, charge u/[SECTION] [ACT] was framed against accused persons to which they pleaded not guilty and claimed trial.\n\n3. During the course of the trial accused [ENTITY] expired and proceedings against him were dropped vide orders dated 26.08.2002.\n\n4. In order to prove the charges against the accused, prosecution examined seven witnesses. After the PE was closed the statement of accused [ENTITY] u/[SECTION] [ACT] was recorded on 10.12.2004 wherein he claimed himself to be innocent and stated that he has been falsely implicated in the case and he examined one witness in his defene as DW1. \u2026",
+   "results": [
+    {
+     "result_id": "Q09-R01",
+     "rank": 1,
+     "title": "State v. Shiv Prakash @ Shiva & Anr, 2020",
+     "sections": "134, 207, 313",
+     "acts": "CrPC, Evidence Act",
+     "excerpt": "(c) The name of complainant : Sh. [ENTITY] : S/o Sh. [ENTITY], : C/o Sh. [ENTITY] : H.No. 590, Jhankar Gali, : Chirag Delhi, New Delhi.\n\n(d) The name, parentage, of accused : 1. [ENTITY] : S/o Sh. [ENTITY] : R/o H.No. 72, Block No. : E1, [ENTITY], Phase 1st , : Ambedkar Nagar, New : Delhi.\n\n: 2. [ENTITY] : S/o Sh. [ENTITY] : R/o H.No. A1 / 155, : [ENTITY], Ambedkar FIR No. 292/12, [ENTITY] & Anr. 1 of 35 : Nagar, New Delhi.\n\nPermanent Addresses : As above (e) The offence complained of : U/s 394/411/34 [ACT] (f) The plea of accused : Pleaded not guilty (g) The final order : Convicted U/[SECTION] [ACT] (h) The date of such order : 27.06.2016 Brief statement of the reasons for the decision:\n\n1. The present case arose out of information recorded vide DD No. 4 A dated 01.10.2012, [ENTITY] after which SI [ENTITY] and [ENTITY] reached at the spot where the complainant produced accused [ENTITY]. PCR vehicle was already present at the spot. Accused [ENTITY] and complainant had sustained injuries on their person and both were taken to AIIMS Trauma Center in PCR vehicle. Statement of complainant was recorded upon which endorsement was made by IO SI [ENTITY] and FIR was got registered through [ENTITY]. \u2026"
+    },
+    {
+     "result_id": "Q09-R02",
+     "rank": 2,
+     "title": "State v. Amit Etc, 2020",
+     "sections": "207, 313, 34, 392, 411",
+     "acts": "CrPC, IPC",
+     "excerpt": "(a) Sr. No. of the case 788/1/08 (b) Dates of offences 31.05.2006, 16.06.2006, 15.07.2006 (c) Complainant [ENTITY] S/o Sh. [ENTITY] R/o H. No.17, Pole No.25, Near Hanuman Mandir, Mundka, New Delhi. (d) Accused persons (1) [ENTITY] S/o Sh. [ENTITY] R/o 15/148, Kachcha Bagh, Mohalla Jatwada, Bahadurgarh, Haryana. (2) [ENTITY] S/o [ENTITY] R/o Village Kanjhawala, New Delhi. (3) [ENTITY] S/o [ENTITY] R/o Village Mundka, New Delhi. (4) [ENTITY] S/o [ENTITY] R/o 515, [ENTITY], Village Kanjhawala, New Delhi. (5) [ENTITY] S/o [ENTITY] R/o Village Rasulpur, New Delhi. (e) Offence(s) Under [SECTION], [SECTION] and [SECTION] of The [ACT] read with [SECTION] of The [ACT]. (f) Plea of accused Pleaded not guilty (g) Final Order Acquitted (h) Date of institution 14.08.2006 (i) Date when judgment Not reserved was reserved (j) Date of judgment 25.06.2014 \u2026"
+    },
+    {
+     "result_id": "Q09-R03",
+     "rank": 3,
+     "title": "Kamil v. [UNKNOWN], 2020",
+     "sections": "134, 307, 313, 324, 34",
+     "acts": "CrPC, Evidence Act, IPC",
+     "excerpt": "Prosecution case emanates from the fact that on 28.10.08 [CASE NUMBER] was assigned to [ENTITY] SI. He along with Constable [ENTITY] went to H.No. 17B, Shastri Park, Delhi, where injured [ENTITY] met them. [ENTITY] SI recorded his statement, wherein he detailed that his daughter [ENTITY], aged about 10 years, went to fetch water from a public hydrant. One lady by the name of [ENTITY] was washing her clothes there at the public hydrant. She denied his daughter to access the hydrant. His daughter returned while weeping and told him about the matter. He asked [ENTITY] as to why she denied access to public hydrant. At that juncture, she started abusing him in filthiest language. At about 12.30pm, [ENTITY], son of [ENTITY], came and wielded a sword blow on his head. In the meanwhile, [ENTITY], brother of [ENTITY], also caught hold of him. Both the brothers wielded sword blows on his head. [ENTITY] a bystander caught hold of [ENTITY], while 2 [ENTITY] managed his escape good from the spot. Someone informed the police. Police reached at the spot. [ENTITY] was removed to GTB Hospital. His statement was recorded by police, which became bedrock of the case. During the course of investigation, both accused persons were arrested. Investigation culminated into a charge sheet against them.\n\n2. Charge for offence punishable under [SECTION] [ACT] was framed against the accused persons, to which charge they pleaded not guilty and claimed trial.\n\n3. To substantiate the charge, prosecution has examined [ENTITY] (PW1), [ENTITY] (PW2), Constable [ENTITY] (PW3), [ENTITY] SI (PW4), [ENTITY], HC (PW5), Dr. [ENTITY] (PW6) and [ENTITY] ASI (PW7) in the case. \u2026"
+    },
+    {
+     "result_id": "Q09-R04",
+     "rank": 4,
+     "title": "State v. Sumit Kumar Mehta, 2020",
+     "sections": "207, 25, 313",
+     "acts": "Arms Act, CrPC",
+     "excerpt": "a) Sl. No. of the case : 162/02 b) [CASE NUMBER] c) The date of commission of the offence : 03.06.2012 d) Name of the complainant : [ENTITY] e) Name, parentage & address of accused : [ENTITY] S/o [ENTITY] R/o House No.A106, Nav Nirman Apartment, Sector 6, Dwarka, New Delhi. f) Offences complained of : 25/54/59 [ACT] g) The plea of the accused : Pleaded not guilty h) Final Judgment : Acquitted i) Date of institution of case : 30.07.2012 j) Date of final arguments : 08.11.2013 k) Date of Judgment : 06.12.2013 BRIEF FACTS AND REASONS FOR THE DECISION:\n\n1. In the present case chargesheet was filed by the State under [SECTION] [ACT] against the accused [ENTITY] on 30.07.2012. The case of the prosecution is that on 03.06.2012 at about 08:30 PM, at main gate, Moti Lal Nehru College, Berito Raj Marg, New Delhi, within the [CASE NUMBER] FIR No.60/12 Page no. 1 of 10 jurisdiction of police station South Campus, the accused [ENTITY] was apprehended by the police and found in possession of one country made pistol and 2 live cartridges without any licence and he thereby committed the offences punishable under [SECTION] [ACT].\n\n2. On the basis of aforesaid chargesheet, Ld. Predecessor Court took cognizance of the offence under [SECTION] [ACT] against the accused. Upon appearance of the accused, the documents were supplied to him in compliance of [SECTION] of [ACT] (hereinafter mentioned as '[ACT]'). Charge u/[SECTION] [ACT] framed against the accused by Ld. Predecessor Court to which he pleaded not guilty and claimed trial on 18.08.2012. Thereafter, the matter was fixed for prosecution evidence. \u2026"
+    },
+    {
+     "result_id": "Q09-R05",
+     "rank": 5,
+     "title": "State v. Dabbu, 2020",
+     "sections": "207, 25, 313",
+     "acts": "Arms Act, CrPC",
+     "excerpt": "(a) Sr. No. of the case 13.3.2012 (b) Date of offence 12.8.2008 (c) Complainant ASI [ENTITY], No.4851/D, PIS No. 28740962, PS Civil Lines, Delhi (d) Accused [ENTITY], S/o Sh.Birbal, R/o 9/39, Chandrawal, Civil Lines, Delhi (e) Offence Under [SECTION] [ACT] (f) Plea of accused Pleaded not guilty. (g) Final Order Acquitted (h) Date of institution 27.8.2008 (i) Date when judgment 15.5.2012 was reserved (j) Date of judgment 29.5.2012\n\n1. In the present case, accused has been charge sheeted for the offence under [SECTION] of [ACT]. The allegations against the accused, as detailed in the charge-sheet are that on 12.8.2008 at about 8.15 pm at STA Chowk, Rajpur Road, Civil Lines, Delhi within the jurisidiction of PS Civil Lines the accused was found in possession of a buttondar actuated knife in contravention of Delhi Administration Notification and thus, committed the offence u/[SECTION] [ACT].\n\n2. After completion of investigation, charge-sheet was filed. Copies State v. [ENTITY] FIR No. 220/2008 Page of 9 were supplied in compliance of [SECTION] [ACT]. Charge was framed under [SECTION] of [ACT] against the accused vide order dated 22.12.2009 to which the accused pleaded not guilty and claimed trial. \u2026"
+    },
+    {
+     "result_id": "Q09-R06",
+     "rank": 6,
+     "title": "Mohd Yunush & Anr v. State, 2020",
+     "sections": "120B, 207, 302, 313, 34, 377",
+     "acts": "CrPC, IPC",
+     "excerpt": "1. Present appeal has been filed by the appellant against the judgment dated 28.5.2015 and order on sentence dated 3.6.2015 passed by learned Additional Sessions Judge, in [CASE NUMBER], whereby the appellants have been acquitted for the offence punishable under [SECTION] of the [ACT] but convicted for the offence punishable under Sections [SECTION] of the [ACT] and sentenced to undergo Rigorous Imprisonment for life with fine of Rs.5,000/-, each, and in default of payment of fine to undergo further Rigorous Imprisonment for a period of six months.\n\n\"As per case of prosecution, on 11.04.2011, information was received regarding a male dead body lying in DDA Jungle, opposite Giri Nagar Mosque towards Kalkaji Mandir, New Delhi. The said information as recorded vide DD No. 40A at police station Okhla Industrial Area (Ex.PW35/A). \u2026"
+    },
+    {
+     "result_id": "Q09-R07",
+     "rank": 7,
+     "title": "The State v. Galtran Singh S/O Sh Bhag Singh, 2020",
+     "sections": "207, 313, 42",
+     "acts": "CrPC, NDPS Act",
+     "excerpt": "1. Prosecution has filed the present challan against accused [ENTITY] U/[SECTION] of [ACT] ( hereinafter referred to as the Act). Case of the prosecution, in brief, is that on 30.3.07 at about 9.50 p.m. [ENTITY] was on checking duty at in Gate ISBT when accused was seen coming out having two bags with him. On seeing the police, accused is alleged to have taken turn. On suspicion, [ENTITY] checked both the bags and they were found to contain posht powder. This fact was also allegedly confirmed by the accused. In the meantime, SI [ENTITY] is alleged to have also reached there. He is alleged to have given notice U/[SECTION] of the Act to the accused and apprised him of his legal right that since posht powder had been recovered from his possession and he could be in possession of more contraband, therefore, his search was required to be taken and if he so desired, his search could be taken in the presence of a Gazetted Officer or a Magistrate. But he is alleged to have declined this offer. Thereafter chura posht was weighed and it came to 23 Kg ( 12 Kg kept in one bag and 11 Kg in another bag) out of which 1 Kg was taken as sample and was kept in a small polythene. Two pulandas, one containing sample chura posht and another containing remaining [ENTITY] posht were allegedly prepared. Form FSL is alleged to have been filled in. Thereafter both the pulandas and form FSL are alleged to have been sealed with the seal of [ENTITY]. Case property is alleged to have been seized. Thereafter, rukka was allegedly prepared and case was got registered by sending [ENTITY] to the PS with rukka and case property with directions to hand over the rukka to duty officer and case property along w \u2026"
+    },
+    {
+     "result_id": "Q09-R08",
+     "rank": 8,
+     "title": "Cooperate With Him Despite Giving v. The, 2020",
+     "sections": "100, 207, 313",
+     "acts": "CrPC",
+     "excerpt": "1. S. No. of the Case: 4/3/08 2. Date of Commission of Offence: 30.04.2008 3. Date of institution of the case: 25.10.2008 4. Name of the complainant: Ct. [ENTITY]. 5. Name of the accused: [ENTITY] S/o [ENTITY] 6. Offence complained or proved: 61/1/14 [ACT] 7. Plea of Accused : \"Not Guilty\" 8. Final Order: Acquitted 9. Date of Final Order: 23.08.2013 FIR No. 156/08 PS Aman Vihar Page1 of 10 BRIEF FACTS AND REASONS FOR DECISION OF THE CASE\n\n1. Succinctly, the facts of the case as per prosecution are that on 30.04.2008 at about 3.40 p.m. on Main Road, behind Balalji mandir, A-Block, Rama Vihar Delhi accused [ENTITY] was found in possession of one plastic katta containing 20 bottles, each of liquor without any permit or licence. Accused was arrested, case property was deposited in malkhana and upon completion of investigation challan was prepared and filed in court for trial.\n\n3. Prima facie case having been made out, charge for offence U/[SECTION] of [ACT] was framed against the accused on 03.05.2010 to which he pleaded not guilty and claimed trial.\n\nPW-1 [ENTITY] deposed that on 30.08.2008 he was posted as duty officer and at about 5.30 p.m. he received rukka through [ENTITY] sent by [ENTITY]. He further deposed that on the basis of which he recorded FIR Ex. PW 1/A and made endorsement on the rukka Ex. PW 1/B and after registration of the FIR he handed over the copy of FIR and original rukka to [ENTITY]. \u2026"
+    },
+    {
+     "result_id": "Q09-R09",
+     "rank": 9,
+     "title": "Harik Ram @ Harik Lal Netam & Ors v. State Of Chhattisgarh 126, 2020",
+     "sections": "313, 34, 395",
+     "acts": "CrPC, IPC",
+     "excerpt": "3. [ENTITY] S/o Shri Gada Ram, aged about 19 years All R/o village Rautmuda, Police Station Magarlod, District Dhamtari, CG\n\n1. [ENTITY] aged about 20 years, son of Shree Goverdhan Singh Markam, R/o village Mukundpur, PS Sihava, District Dhamtari, CG\n\n1) was lodged by [ENTITY] (PW-1) to the effect that in the intervening night of 15/16.07.2010 when he along with other family members was sleeping in his house someone knocked at the door but as there was a rumor in the village that after threatening the villagers the Naxalites were committing dacoity, he did not open it. FIR further states that sometime thereafter few persons came to his courtyard by jumping over the roof, started knocking at the door again and asked to open the door calling him by name. Those persons are also alleged to have threatened him of being shot at in case the door was not opened and then on account of fear he opened the back door of the courtyard. FIR further goes to state that two persons then came inside the room - one carrying gun and the other carrying knife, and got opened the front door also on the point of gun. On opening the front door, 4-5 other persons - all in green uniform also got in and out of them two were carrying knife-like weapons. One of those two, kept his children aside whereas the other demanded Rs. 3 lakhs from him. When he expressed his inability to pay that much of amount and asked them to take away the household items, they did did not agree for that and remained adamant on their demand for money. They asked him to part with whatever amount was with him or else he and his entire family would be done away with. Thereupon, he took out Rs. \u2026"
+    },
+    {
+     "result_id": "Q09-R10",
+     "rank": 10,
+     "title": "State v. Shakeel, 2020",
+     "sections": "207, 25, 313",
+     "acts": "Arms Act, CrPC",
+     "excerpt": "(a) Sr. No. of the case 402/3 (b) Date of offence 13.9.2005 (c) Complainant Constable [ENTITY] (d) Accused [ENTITY], S/o Sageer, R/o H. No. 240, C Block, 25' Road, Shree Ram Colony, Kachhi Khajuri, Delhi. (e) Offence Under [SECTION] of [ACT]. (f) Plea of accused Pleaded not guilty. (g) Final Order Acquitted (h) Date of institution 14.9.2005 (i) Date when Not reserved judgment was reserved (j) Date of judgment 1/7/10\n\n2. The allegations against the accused, as detailed in the charge sheet are that on 13.9.2005, he was found in possession of a button actuated knife in contravention of provisions of [ACT].\n\n3. After completion of investigation, chargesheet was filed. After compliance of [SECTION] [ACT]. Charge was framed under [SECTION] of [ACT] against the accused vide order dated 4.6.2010 to which the accused pleaded not guilty and claimed trial.\n\n4. Prosecution adduced evidence in support of its case. PW1 deposed to the recovery and seizure of button actuated knife from the accused.\n\n5. After closure of prosecution evidence, the statement of the accused was recorded under [SECTION] of [ACT]. Incriminating evidence was put to the accused. He denied all the allegations and stated that he is innocent and has been falsely implicated in this case. The accused opted not to lead any evidence in his defence.\n\n7. Public witnesses were admittedly not joined in investigation though available. The testimony of official witnesses does not find any corroboration from any independent source. In my view, the non joining of public witness is fatal to the prosecution case, particularly when no reasonable explanation has been given by prosecution for not joining public witnesses. \u2026"
+    }
+   ]
+  },
+  {
+   "query_no": 10,
+   "bucket": "3-5",
+   "title": "Naresh Kumar & Ors v. State & Anr, 2020",
+   "sections": "320, 34, 406, 482, 498A",
+   "acts": "CrPC, IPC",
+   "excerpt": "1. The present petition under [SECTION] [ACT] has been filed by the petitioners, namely, Sh. [ENTITY], Shri [ENTITY], Smt. [ENTITY], Ms. [ENTITY] and Sh. [ENTITY] for quashing of FIR No. 195/2012 dated 12.07.2012, under [SECTION] [ACT] registered at Police Station Palam Village on the basis of settlement report of Mediation Centre, Dwarka Courts, Delhi in view of the settlement arrived at between the petitioners and the respondent no. 2, namely, Smt. [ENTITY] on 27.03.2015.\n\n2. Learned Additional Public Prosecutor for respondent-State submitted that the respondent No.2, present in the Court has been identified to be the complainant/first-informant of the FIR in question by her counsel.\n\n3. The factual matrix of the present case is that the marriage was solemnized between petitioner no.1 and the respondent no.2 on 12.12.2009 according to Hindu rites and ceremonies. The in-laws of the complainant were not satisfied with the dowry and with the fact that the complainant did not work in private sector. In March 2010, when the petitioner no. 1/husband of the complainant got admitted to the hospital, the bills amounting to Rs. 40,000/- were paid by the complainant/respondent no. 2 and her parents. On 26.11.2010, when the complainant gave birth to a male child, the in-laws again demanded gold chains and Rs. 2 lacs from the complainant. Father of the complainant gave gold and silver jewellery to the in-laws and the husband of the complainant. On 15.12.2011, in-laws of the complainant gave life threats to the complainant after which she got scared and left the matrimonial house with her father.\n\nThereafter, the complainant got lodged the complaint following which the FIR in question was registered against the petitioners. During the pendency of the proceedings, the matter was settled between the petitioners and the respondent no. 2. \u2026",
+   "results": [
+    {
+     "result_id": "Q10-R01",
+     "rank": 1,
+     "title": "Vishal Kaushik & Ors v. The State, 2020",
+     "sections": "320, 34, 406, 482, 498A",
+     "acts": "CrPC, IPC",
+     "excerpt": "1. The present petition under [SECTION] [ACT] has been filed by the petitioners, namely, Sh. [ENTITY], Sh. [ENTITY], Smt. [ENTITY], Sh. [ENTITY], Smt. [ENTITY], Sh. [ENTITY], Sh. [ENTITY], Sh. [ENTITY] and Smt. [ENTITY] for quashing of FIR No.227/2013 dated 03.08.2013, under [SECTION] [ACT] registered at Police Station Paschim Vihar on the basis of the report of the Counseling Cell, Family Courts, Dwarka Court, New Delhi between the petitioner no.1 and respondent No.2, namely, Smt. [ENTITY] on 05.12.2014.\n\n2. Learned Additional Public Prosecutor for respondent-State submitted that the respondent No.2, present in the Court has been identified to be the complainant/first-informant of the FIR in question by her counsel. \u2026"
+    },
+    {
+     "result_id": "Q10-R02",
+     "rank": 2,
+     "title": "Ravi Gupta & Ors v. State & Anr, 2020",
+     "sections": "320, 34, 406, 482, 498A",
+     "acts": "CrPC, IPC",
+     "excerpt": "1. The present petition under [SECTION] [ACT] has been filed by the petitioners, namely, Sh. [ENTITY], Sh. [ENTITY] and Smt. [ENTITY] for quashing of FIR No.111/2013 dated 06.03.2013, under [SECTION] [ACT] registered at Police Station Pandav Nagar on the basis of the compromise deed executed between petitioner no.1 and respondent no.2, namely, Smt. [ENTITY] on 12.08.2015.\n\n2. Learned Additional Public Prosecutor for respondent-[ENTITY] submitted that the respondent No.2, present in the Court has been identified to be the complainant/first-informant of the FIR in question by her counsel.\n\n3. The factual matrix in brief of the present case is that the marriage was solemnized between the petitioner no.1 and the respondent no.2 on 10.07.2008 according to Hindu rites and ceremonies and that out of the said wed-lock a female child was born on 11.08.2010. It is alleged that the in-laws and husband of the complainant were unsatisfied with the dowry brought in by the complainant at the time of marriage and that they would torture her regularly for the same. It is alleged that since 26.01.2010, the complainant has been living with her parents as she was not allowed by her in-laws to join the company of her husband.\n\nThereafter, the complainant got lodged the complaint following which the FIR in question was registered against the petitioners. During the pendency of the proceedings, the matter was settled between the accused persons and the respondent no.2. \u2026"
+    },
+    {
+     "result_id": "Q10-R03",
+     "rank": 3,
+     "title": "Arun Dev Sharma v. State Of Punjab & Anr, 2020",
+     "sections": "320, 34, 406, 482, 498A",
+     "acts": "CrPC, IPC",
+     "excerpt": "The petitioner has approached this Court by way of instant petition under [SECTION] of the [ACT] (for short '[ACT]') invoking its inherent jurisdiction for quashing of FIR No. 159 dated 12.6.2008 under Sections [SECTION] of the [ACT] ('[ACT]' for short), registered at Police Station Sadar Jalandhar and the consequential proceedings arising therefrom, on the basis of compromise. It is pertinent to mention that the said compromise has been arrived at between the parties, during the pendency of this petition.\n\nIn compliance of the order dated 7.7.2015 passed by this Court, the parties got their statements recorded before the learned trial court. Consequently, report dated 16.7.2015 sent by learned Additional Chief Judicial Magistrate, Jalandhar, has been received which is available on record of the case alongwith the statements of the parties. Learned Magistrate has reported that the parties have made their statements voluntarily and without any pressure. The compromise arrived at between the parties has been found to be a genuine one.\n\nLearned counsel for the petitioner submits that the parties have decided to bury the hatchet and are living peacefully. Learned counsel for the petitioner further submits that continuation of the impugned FIR and subsequent criminal proceedings arising therefrom, are liable to be quashed in the interest of justice.\n\nLearned counsel for respondent No.2 also fairly states that parties have entered into a compromise and she has got no objection if the impugned FIR with consequential proceedings arising therefrom are ordered to be quashed. \u2026"
+    },
+    {
+     "result_id": "Q10-R04",
+     "rank": 4,
+     "title": "Tarun Gupta & Ors v. State & Anr, 2020",
+     "sections": "12, 320, 34, 406, 482, 498A",
+     "acts": "CrPC, IPC",
+     "excerpt": "1. The present petition under [SECTION] [ACT] has been filed by the petitioners, namely, [ENTITY], [ENTITY], Smt. [ENTITY], [ENTITY], [ENTITY] and [ENTITY] for quashing of FIR No.205/2009 dated 23.04.2009, under [SECTION] [ACT] registered at Police Station Malviya Nagar on the basis of the mediation report of the Mediation Centre, Saket Courts, New Delhi arrived at between the petitioner no.1/husband and respondent No.2-Ms. [ENTITY] on 01.03.2014.\n\n2. Learned Additional Public Prosecutor for respondent-State submitted that the respondent No.2, present in the Court has been identified to be the complainant/first-informant of the FIR in question by her counsel. \u2026"
+    },
+    {
+     "result_id": "Q10-R05",
+     "rank": 5,
+     "title": "Sumit Sharma v. State & Anr, 2020",
+     "sections": "12, 320, 34, 406, 482, 498A",
+     "acts": "CrPC, IPC",
+     "excerpt": "1. The present petition under [SECTION] [ACT] has been filed by the petitioner, namely, Sh. [ENTITY] for quashing of FIR No.93/2010 dated 21.04.2010, under [SECTION] [ACT] registered at Police Station Gandhi Nagar on the basis of settlement agreement arrived at Karkardooma Courts, Delhi between petitioner and respondent no.2, Smt. [ENTITY] on 09.07.2014.\n\n2. Learned Additional Public Prosecutor for respondent-State submitted that the respondent No.2, present in the Court has been identified to be the complainant/first-informant in the FIR in question by her counsel.\n\n3. The factual matrix of the present case is that the marriage between the petitioner and the respondent no.2 was solemnized on 31.01.2009. The family of the husband of the complainant was not satisfied with the dowry and demanded one Pulsar motorcycle for taking her after the vidaai. The husband of the complainant along with his other family members used to daily beat and abuse the complainant. They also used to humiliate the complainant and her father on the demand of a motorcycle and Rs. 50,000 cash.\n\nThe respondent no.2/complainant lodged a complaint which resulted into the registration of the FIR in question against the petitioner. Subsequently, on 09.07.2014, during the pendency of the divorce petition under [SECTION] [ACT] instituted by the petitioner against the respondent no.2, the matter was amicably settled between the petitioner and respondent no.2. \u2026"
+    },
+    {
+     "result_id": "Q10-R06",
+     "rank": 6,
+     "title": "Dr Rohit Tyagi & Ors v. State, 2020",
+     "sections": "125, 320, 34, 406, 482, 498A",
+     "acts": "CrPC, IPC",
+     "excerpt": "1. The present petition under [SECTION] [ACT] has been filed by the petitioners, namely, Dr. [ENTITY], Sh. [ENTITY], Smt. [ENTITY], Sh. [ENTITY] and Smt. [ENTITY] for quashing of FIR No.49/2013 dated 28.02.2013, under [SECTION] [ACT] registered at Police Station Timarpur on the basis of the mediation report of the Mediation Centre, Tis Hazari Courts at between petitioner no.1 and respondent no.2, namely, Ms. [ENTITY] on 01.09.2015.\n\n2. Learned Additional Public Prosecutor for respondent-State submitted that the respondent No.2, present in the Court has been identified to be the complainant/first-informant of the FIR in question by her counsel.\n\n3. The factual matrix of the present case is that the marriage was solemnized between petitioner no.1 and the respondent no.2 on 27.04.2009. The dowry articles given in marriage, allegedly, seemed insufficient to the husband of the complainant and to her in-laws and that the in-laws of the complainant started to torture her. In the first week of March, 2010, the mother-in-law of the complainant forced the complainant to write her own suicide note. On 18th April 2010, the complainant suffered a miscarriage due to negligence and carelessness. In the year 2012, the complainant's mother-in-law took away all the jewellery and personal belongings of the complainant and asked the complainant to leave the matrimonial house and not show her face to her unless she bring Rs. 2 Crore from her parental home. \u2026"
+    },
+    {
+     "result_id": "Q10-R07",
+     "rank": 7,
+     "title": "Davinder Bakshi & Ors v. State Nct Of Delhi & Anr, 2020",
+     "sections": "320, 34, 406, 482",
+     "acts": "CrPC, IPC",
+     "excerpt": "1. The present petition under [SECTION] [ACT] has been filed by the petitioners, namely, [ENTITY], [ENTITY] and Ms. [ENTITY] for quashing of FIR No.731/2014 dated 28.10.2014, under [SECTION] [ACT] registered at Police Station Sarita Vihar on the basis of the Memorandum of Understanding (MOU) arrived at between M/s [ENTITY] Applied Power Pvt. Ltd. through its Authorized Signatory Ms. [ENTITY] and respondent no.2, namely, [ENTITY] through its Authorized Representative Mr. [ENTITY] on 13.07.2015 at New Delhi.\n\n2. Learned Additional Public Prosecutor for respondent-State submitted that [ENTITY], present in the Court has been identified to be the Authorized Representative of the respondent no.2/complainant in the FIR in question by his counsel. \u2026"
+    },
+    {
+     "result_id": "Q10-R08",
+     "rank": 8,
+     "title": "Shaminder Singh & Anr v. State Of Punjab & Ors, 2020",
+     "sections": "320, 406, 482, 498A",
+     "acts": "CrPC, IPC",
+     "excerpt": "Present petition under [SECTION] [ACT] is for quashing of FIR No.54 dated 04.03.2010, under [SECTION], [SECTION] of the [ACT], registered with Police Station Sadar Ludhiana, District Ludhiana City (Annexure P-1) and the subsequent proceedings on the basis of compromise dated 13.04.2015 (Annexure P-2) arrived at between the parties.\n\nThe marriage was solemnized on 21.04.2008 at Ludhiana as per Sikh rites and ceremonies and subsequently, due to the matrimonial dispute, the aforesaid FIR was lodged by the complainant/respondent No.2-[ENTITY], father of respondent No.3/wife-[ENTITY].\n\nIt is stated that a full and final settlement has been arrived and the parties are seeking divorce by mutual consent and the date for recording of the statements at 2nd motion is fixed for 15.10.2015.\n\nIt is not in dispute that in the petition for quashing of the FIR filed by the husband and mother-in-law of respondent No.3/wife, a written comprehensive settlement (P-2) was arrived at between the parties. In terms of the said compromise, husband and wife had sought a decree of divorce by way of consent.\n\nVide order dated 17.08.2015, this Court directed the learned Illaqa Magistrate/trial Court to send report with regard to compromise in pursuance of which, a report/letter No. 4353 dated 08.09.2015 has been received from learned Addl. Chief Judicial Magistrate, Ludhiana, which is taken on record as Mark-A. It is stated in the report that the complainant party has arrived at a compromise with the petitioners/accused without any undue influence and pressure. \u2026"
+    },
+    {
+     "result_id": "Q10-R09",
+     "rank": 9,
+     "title": "Shri Parveen Digani & Others v. State Of Haryana & Others, 2020",
+     "sections": "34, 406, 482, 498A",
+     "acts": "CrPC, IPC",
+     "excerpt": "This is a petition under [SECTION] of the [ACT] for seeking quashing of the proceedings arising out from FIR No.374 dated 20.09.2007 under [SECTION], [SECTION] and [SECTION] of the [ACT], Police Station Model Town, [ENTITY] in the Court of Civil Judge (Senior Division), [ENTITY].\n\nThe facts, in short, are that the petitioner No.1-[ENTITY] is the brother-in-law, petitioner No.2-[ENTITY] is the mother-in-law, petitioner No.3- [ENTITY] is the father-in-law and petitioner No.4-[ENTITY] is the husband of respondent No.2 i.e. the complainant.\n\nThe charges under [SECTION], [SECTION] and [SECTION] of the [ACT] were framed against the petitioner vide Order dated 07.05.2008. While praying for quashing of the FIR and all proceedings arising out from the same, learned counsel for the petitioner submitted that;\n\n(c) Thereafter, a communication was made on 20.08.2007 by respondent No.2-[ENTITY] to A.C.P, Krishna Nagar, Delhi praying that the case be transferred to [ENTITY] CAW-Cell.\n\n(d) It was stated that the incidents mentioned in the complaint dated 18.09.2007 which is the basis of FIR are absent from the first complaint dated 14.07.2007.\n\n(e) Thereafter, an FIR was registered at [ENTITY] on 20.09.2007. It was stated that the FIR could not be registered when a complaint was already pending before the CAW-Cell.\n\n(f) It was further argued that no offence under [SECTION] [ACT] has been made out as there is no allegation regarding entrustment of stridhan to the petitioners. \u2026"
+    },
+    {
+     "result_id": "Q10-R10",
+     "rank": 10,
+     "title": "Neeraj Verma & Ors v. State Of Punjab & Anr, 2020",
+     "sections": "320, 406, 482, 498A",
+     "acts": "CrPC, IPC",
+     "excerpt": "Prayer is under [SECTION] [ACT] for quashing of FIR No.65 dated 17.6.2015 for offences punishable under [SECTION] and [SECTION] of [ACT] registered with Police Station Women Cell, Ludhiana on behalf of the petitioners i.e. husband and parents in law of the respondent no.2 on the basis of compromise dated 25.07.2015 (P-2).\n\nAs per allegations in the FIR levelled by complainant [ENTITY], petitioners used to maltreat and harass her on account of bringing insufficient dowry which resulted into registration of aforesaid FIR.\n\nUpon notice of motion parties were given liberty to approach the learned Illaqa Magistrate by making appropriate application for getting their statements recorded in terms of the compromise and who shall submit [CASE NUMBER] # 2# its report regarding the genuineness of the compromise.\n\nReport (Mark-A) in the shape of letter dated 06.10.2015 of learned Judicial Magistrate Ist Class, Ludhiana duly forwarded by the learned District & Sessions Judge, Ludhiana vide its letter dated 09.10.2015 has been received wherein it is stated that the parties appeared before that court and suffered statements recorded separately in terms of the compromise thereby stated that the matter between the parties has been compromised and complainant has no objection if the aforesaid FIR and all consequential proceedings are quashed against the petitioners.\n\nFrom the report submitted it is evident that the dispute between the petitioners-accused and the complainant has been amicably resolved by entering into compromise wherein the complainant has stated that she has no objection if the present FIR against the petitioners-accused is quashed. \u2026"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "condition": "full",
+    "fold": 1,
+    "base_model": "extra_trees",
+    "selected_augmentation": "none"
+  },
+  {
+    "condition": "full",
+    "fold": 2,
+    "base_model": "random_forest",
+    "selected_augmentation": "duplicate_2x"
+  },
+  {
+    "condition": "full",
+    "fold": 3,
+    "base_model": "gradient_boosting",
+    "selected_augmentation": "duplicate_2x"
+  },
+  {
+    "condition": "full",
+    "fold": 4,
+    "base_model": "gradient_boosting",
+    "selected_augmentation": "duplicate_2x"
+  },
+  {
+    "condition": "full",
+    "fold": 5,
+    "base_model": "gradient_boosting",
+    "selected_augmentation": "duplicate_5x"
+  },
+  {
+    "condition": "masked",
+    "fold": 1,
+    "base_model": "random_forest",
+    "selected_augmentation": "none"
+  },
+  {
+    "condition": "masked",
+    "fold": 2,
+    "base_model": "gradient_boosting",
+    "selected_augmentation": "duplicate_2x"
+  },
+  {
+    "condition": "masked",
+    "fold": 3,
+    "base_model": "logistic_1",
+    "selected_augmentation": "none"
+  },
+  {
+    "condition": "masked",
+    "fold": 4,
+    "base_model": "logistic_0.1",
+    "selected_augmentation": "duplicate_2x"
+  },
+  {
+    "condition": "masked",
+    "fold": 5,
+    "base_model": "random_forest",
+    "selected_augmentation": "none"
+  }
+]

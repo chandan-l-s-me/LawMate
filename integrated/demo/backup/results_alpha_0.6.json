@@ -1,0 +1,1693 @@
+[
+  {
+    "label": "Dowry death filed under the wrong sections",
+    "fir_id": "Ballari_KampliPS0109/2023",
+    "eval_code": "F25",
+    "sections": [
+      "354",
+      "509"
+    ],
+    "section_source": "declared",
+    "bns_translated": {},
+    "weighted_sections": [
+      [
+        "354",
+        1.0
+      ],
+      [
+        "509",
+        1.0
+      ],
+      [
+        "34",
+        0.6
+      ],
+      [
+        "498A",
+        0.4
+      ],
+      [
+        "504",
+        0.4
+      ],
+      [
+        "506",
+        0.4
+      ],
+      [
+        "279",
+        0.2
+      ],
+      [
+        "302",
+        0.2
+      ],
+      [
+        "304A",
+        0.2
+      ],
+      [
+        "323",
+        0.2
+      ],
+      [
+        "337",
+        0.2
+      ]
+    ],
+    "similar_firs": [
+      [
+        "Davanagere_AzadNagarPS0009/2023",
+        0.928,
+        []
+      ],
+      [
+        "BelagaviCity_BelagaviCityWomenPS0001/2024",
+        0.928,
+        [
+          "323",
+          "34",
+          "498A",
+          "504",
+          "506"
+        ]
+      ],
+      [
+        "BelagaviDist_AigaliPS0003/2023",
+        0.926,
+        [
+          "302",
+          "34"
+        ]
+      ],
+      [
+        "KGF_BangarpetPS0009/2023",
+        0.924,
+        [
+          "34",
+          "498A",
+          "504",
+          "506"
+        ]
+      ],
+      [
+        "Chitradurga_BharamasagaraPS0002/2023",
+        0.923,
+        [
+          "279",
+          "304A",
+          "337"
+        ]
+      ]
+    ],
+    "judgments": [
+      {
+        "rank": 1,
+        "doc_id": "aila_C2520",
+        "title": "Naval Kishore v State of Maharashtra (Supreme Court of India, 2015)",
+        "score": 0.8182,
+        "matched": [
+          "302",
+          "34",
+          "498A"
+        ]
+      },
+      {
+        "rank": 2,
+        "doc_id": "aila_C2538",
+        "title": "Rakesh And Another v State Of Haryana (Supreme Court of India, 2013)",
+        "score": 0.7669,
+        "matched": [
+          "302",
+          "34",
+          "498A"
+        ]
+      },
+      {
+        "rank": 3,
+        "doc_id": "aila_C2354",
+        "title": "Ashok Vishnu Davare v State of Maharashtra (Supreme Court of India, 2004)",
+        "score": 0.7311,
+        "matched": [
+          "34",
+          "498A"
+        ]
+      },
+      {
+        "rank": 4,
+        "doc_id": "aila_C284",
+        "title": "State of Maharashtra Etc. v Pravin Mahadeo Gadekar Etc. (Supreme Court of India, 2015)",
+        "score": 0.7237,
+        "matched": [
+          "302",
+          "34",
+          "354",
+          "498A"
+        ]
+      },
+      {
+        "rank": 5,
+        "doc_id": "aila_C498",
+        "title": "Shanti and another v State of Haryana (Supreme Court of India, 2005)",
+        "score": 0.7082,
+        "matched": [
+          "302",
+          "34",
+          "498A"
+        ]
+      },
+      {
+        "rank": 6,
+        "doc_id": "aila_C1882",
+        "title": "S. Mahaboob Basha v State of Karnataka (Supreme Court of India, 2014)",
+        "score": 0.6335,
+        "matched": [
+          "323",
+          "34",
+          "498A",
+          "504",
+          "506"
+        ]
+      },
+      {
+        "rank": 7,
+        "doc_id": "train_2065",
+        "title": "State v. Arvind Sharma & Ors, 2020",
+        "score": 0.6137,
+        "matched": [
+          "34",
+          "498A"
+        ]
+      },
+      {
+        "rank": 8,
+        "doc_id": "aila_C2159",
+        "title": "Kashinath Jairam Mali v State of Maharashtra (Supreme Court of India, 2004)",
+        "score": 0.6115,
+        "matched": [
+          "302",
+          "34",
+          "498A"
+        ]
+      },
+      {
+        "rank": 9,
+        "doc_id": "train_732",
+        "title": "Shri Dnyaneshwar @ Deepak Vithal v. State Of Maharashtra, 2020",
+        "score": 0.6068,
+        "matched": [
+          "302"
+        ]
+      },
+      {
+        "rank": 10,
+        "doc_id": "aila_C1286",
+        "title": "State Of Andhra Pradesh v Ishaq Akbar (Supreme Court of India, 2002)",
+        "score": 0.5695,
+        "matched": [
+          "302",
+          "323"
+        ]
+      }
+    ],
+    "report": "reports/SYN25_Ballari_KampliPS0109-2023.pdf",
+    "report_pages": "64"
+  },
+  {
+    "label": "Murder of a wife",
+    "fir_id": "Belagavi_GokakRuralPS0112/2023",
+    "eval_code": "F01",
+    "sections": [
+      "302"
+    ],
+    "section_source": "declared",
+    "bns_translated": {},
+    "weighted_sections": [
+      [
+        "302",
+        1.0
+      ],
+      [
+        "323",
+        0.4
+      ],
+      [
+        "34",
+        0.4
+      ],
+      [
+        "504",
+        0.4
+      ],
+      [
+        "506",
+        0.4
+      ],
+      [
+        "109",
+        0.2
+      ],
+      [
+        "149",
+        0.2
+      ],
+      [
+        "341",
+        0.2
+      ],
+      [
+        "498A",
+        0.2
+      ]
+    ],
+    "similar_firs": [
+      [
+        "Koppal_BevoorPS0005/2023",
+        0.931,
+        [
+          "109",
+          "149",
+          "323",
+          "498A",
+          "504",
+          "506"
+        ]
+      ],
+      [
+        "Bidar_AuradPS0005/2023",
+        0.922,
+        []
+      ],
+      [
+        "BelagaviDist_AthaniPS0003/2024",
+        0.921,
+        [
+          "323",
+          "34",
+          "341",
+          "504",
+          "506"
+        ]
+      ],
+      [
+        "Davanagere_AzadNagarPS0009/2023",
+        0.921,
+        []
+      ],
+      [
+        "BelagaviDist_AigaliPS0003/2023",
+        0.92,
+        [
+          "302",
+          "34"
+        ]
+      ]
+    ],
+    "judgments": [
+      {
+        "rank": 1,
+        "doc_id": "aila_C1286",
+        "title": "State Of Andhra Pradesh v Ishaq Akbar (Supreme Court of India, 2002)",
+        "score": 0.8333,
+        "matched": [
+          "302",
+          "323"
+        ]
+      },
+      {
+        "rank": 2,
+        "doc_id": "aila_C2520",
+        "title": "Naval Kishore v State of Maharashtra (Supreme Court of India, 2015)",
+        "score": 0.8182,
+        "matched": [
+          "302",
+          "34",
+          "498A"
+        ]
+      },
+      {
+        "rank": 3,
+        "doc_id": "aila_C2128",
+        "title": "Revutappa v State of Karnataka (Supreme Court of India, 2014)",
+        "score": 0.7164,
+        "matched": [
+          "302",
+          "323",
+          "34",
+          "498A",
+          "506"
+        ]
+      },
+      {
+        "rank": 4,
+        "doc_id": "train_732",
+        "title": "Shri Dnyaneshwar @ Deepak Vithal v. State Of Maharashtra, 2020",
+        "score": 0.6497,
+        "matched": [
+          "302"
+        ]
+      },
+      {
+        "rank": 5,
+        "doc_id": "train_1201",
+        "title": "(untitled)",
+        "score": 0.6466,
+        "matched": [
+          "302",
+          "498A"
+        ]
+      },
+      {
+        "rank": 6,
+        "doc_id": "aila_C2538",
+        "title": "Rakesh And Another v State Of Haryana (Supreme Court of India, 2013)",
+        "score": 0.6367,
+        "matched": [
+          "302",
+          "34",
+          "498A"
+        ]
+      },
+      {
+        "rank": 7,
+        "doc_id": "aila_C1276",
+        "title": "Tulshiram Sahadu Suryawanshi and another v State of Maharashtra (Supreme Court of India, 2012)",
+        "score": 0.5784,
+        "matched": [
+          "302",
+          "34",
+          "498A"
+        ]
+      },
+      {
+        "rank": 8,
+        "doc_id": "train_22",
+        "title": "Muralidhar Singh, Sohan Singh v. State Of Bihar, 2020",
+        "score": 0.5775,
+        "matched": [
+          "302",
+          "34"
+        ]
+      },
+      {
+        "rank": 9,
+        "doc_id": "train_647",
+        "title": "Mohamed Najeeb Hussain v. The State Through, 2020",
+        "score": 0.575,
+        "matched": [
+          "302"
+        ]
+      },
+      {
+        "rank": 10,
+        "doc_id": "aila_C1538",
+        "title": "Ganpat v State Of Haryana & Ors. (Supreme Court of India, 2010)",
+        "score": 0.5672,
+        "matched": [
+          "149",
+          "302",
+          "323",
+          "34"
+        ]
+      }
+    ],
+    "report": "reports/SYN01_Belagavi_GokakRuralPS0112-2023.pdf",
+    "report_pages": "74"
+  },
+  {
+    "label": "Cheque dishonour (NI Act 138)",
+    "fir_id": "Kolar_BangarpetPS0094/2024",
+    "eval_code": "F23",
+    "sections": [
+      "420"
+    ],
+    "section_source": "declared",
+    "bns_translated": {},
+    "weighted_sections": [
+      [
+        "420",
+        1.0
+      ],
+      [
+        "34",
+        0.2
+      ],
+      [
+        "379",
+        0.2
+      ],
+      [
+        "406",
+        0.2
+      ],
+      [
+        "465",
+        0.2
+      ],
+      [
+        "471",
+        0.2
+      ],
+      [
+        "504",
+        0.2
+      ],
+      [
+        "506",
+        0.2
+      ]
+    ],
+    "similar_firs": [
+      [
+        "Chikkamagaluru_AldurPS0002/2024",
+        0.92,
+        [
+          "420"
+        ]
+      ],
+      [
+        "HubballiDharwadCity_DharwadSubUrbanPS0001/2024",
+        0.917,
+        [
+          "379"
+        ]
+      ],
+      [
+        "BengaluruDist_DoddaballapuraTownPS0002/2024",
+        0.915,
+        [
+          "420",
+          "465",
+          "471"
+        ]
+      ],
+      [
+        "BengaluruCity_AdugodiPS0015/2025",
+        0.914,
+        [
+          "34",
+          "420",
+          "504",
+          "506"
+        ]
+      ],
+      [
+        "BelagaviCity_BelagaviCityCENCrimePS0002/2024",
+        0.913,
+        [
+          "406",
+          "420"
+        ]
+      ]
+    ],
+    "judgments": [
+      {
+        "rank": 1,
+        "doc_id": "train_419",
+        "title": "Suryanarayana Raju v. The State Of Telangana, 2020",
+        "score": 0.8322,
+        "matched": [
+          "420",
+          "506"
+        ]
+      },
+      {
+        "rank": 2,
+        "doc_id": "train_241",
+        "title": "Mr. Aji M. Jose v. [UNKNOWN], 2020",
+        "score": 0.8001,
+        "matched": [
+          "406",
+          "420"
+        ]
+      },
+      {
+        "rank": 3,
+        "doc_id": "train_411",
+        "title": "Prema Devi v. State Of U.P. & 13 Others, 2020",
+        "score": 0.7757,
+        "matched": [
+          "420",
+          "471",
+          "504",
+          "506"
+        ]
+      },
+      {
+        "rank": 4,
+        "doc_id": "aila_C1114",
+        "title": "Teeja Devi @ Triza Devi v State of Rajasthan and others (Supreme Court of India, 2014)",
+        "score": 0.603,
+        "matched": [
+          "420",
+          "465"
+        ]
+      },
+      {
+        "rank": 5,
+        "doc_id": "train_1213",
+        "title": "Yogender Goel v. Jagdamba Electrical, 2020",
+        "score": 0.6,
+        "matched": []
+      },
+      {
+        "rank": 6,
+        "doc_id": "train_1944",
+        "title": "By This Order I Shall Dispose Off v. Arjun Som Dutt, 2020",
+        "score": 0.5931,
+        "matched": []
+      },
+      {
+        "rank": 7,
+        "doc_id": "train_1983",
+        "title": "Ganga Ram & Etc v. State Of Rajasthan, 2019",
+        "score": 0.5792,
+        "matched": [
+          "420",
+          "471"
+        ]
+      },
+      {
+        "rank": 8,
+        "doc_id": "cjpe_Punjab_Harayana_HC_2019_2829",
+        "title": "Criminal case · Punjab & Haryana High Court, 2019",
+        "score": 0.578,
+        "matched": [
+          "406",
+          "420",
+          "506"
+        ]
+      },
+      {
+        "rank": 9,
+        "doc_id": "train_1935",
+        "title": "Sh. Surinder Singh Kohli v. Unknown, 2020",
+        "score": 0.5713,
+        "matched": []
+      },
+      {
+        "rank": 10,
+        "doc_id": "train_660",
+        "title": "Sh. Ramesh Kumar v. Unknown, 2020",
+        "score": 0.5699,
+        "matched": []
+      }
+    ],
+    "report": "reports/SYN23_Kolar_BangarpetPS0094-2024.pdf",
+    "report_pages": "64"
+  },
+  {
+    "label": "Land-sale cheating and forgery",
+    "fir_id": "BengaluruCity_KengeriPS0284/2022",
+    "eval_code": "F13",
+    "sections": [
+      "120B",
+      "34",
+      "406",
+      "420",
+      "467",
+      "468",
+      "471"
+    ],
+    "section_source": "declared",
+    "bns_translated": {},
+    "weighted_sections": [
+      [
+        "120B",
+        1.0
+      ],
+      [
+        "34",
+        1.0
+      ],
+      [
+        "406",
+        1.0
+      ],
+      [
+        "420",
+        1.0
+      ],
+      [
+        "467",
+        1.0
+      ],
+      [
+        "468",
+        1.0
+      ],
+      [
+        "471",
+        1.0
+      ],
+      [
+        "419",
+        0.4
+      ],
+      [
+        "506",
+        0.4
+      ],
+      [
+        "149",
+        0.2
+      ],
+      [
+        "427",
+        0.2
+      ],
+      [
+        "447",
+        0.2
+      ],
+      [
+        "448",
+        0.2
+      ],
+      [
+        "465",
+        0.2
+      ],
+      [
+        "504",
+        0.2
+      ]
+    ],
+    "similar_firs": [
+      [
+        "BengaluruCity_AdugodiPS0084/2025",
+        0.918,
+        [
+          "120B",
+          "149",
+          "419",
+          "420",
+          "506"
+        ]
+      ],
+      [
+        "BelagaviDist_AnkalgiPS0020/2024",
+        0.917,
+        [
+          "419",
+          "420"
+        ]
+      ],
+      [
+        "BengaluruDist_DoddaballapuraTownPS0002/2024",
+        0.915,
+        [
+          "420",
+          "465",
+          "471"
+        ]
+      ],
+      [
+        "BengaluruDist_AnekalPS0021/2026",
+        0.915,
+        [
+          "34",
+          "420",
+          "427",
+          "447",
+          "448",
+          "504",
+          "506"
+        ]
+      ],
+      [
+        "Chickballapura_BagepalliPS0003/2024",
+        0.912,
+        [
+          "34",
+          "420"
+        ]
+      ]
+    ],
+    "judgments": [
+      {
+        "rank": 1,
+        "doc_id": "train_419",
+        "title": "Suryanarayana Raju v. The State Of Telangana, 2020",
+        "score": 0.6737,
+        "matched": [
+          "420",
+          "506"
+        ]
+      },
+      {
+        "rank": 2,
+        "doc_id": "train_411",
+        "title": "Prema Devi v. State Of U.P. & 13 Others, 2020",
+        "score": 0.5234,
+        "matched": [
+          "120B",
+          "149",
+          "419",
+          "420",
+          "427",
+          "467",
+          "468",
+          "471",
+          "504",
+          "506"
+        ]
+      },
+      {
+        "rank": 3,
+        "doc_id": "aila_C1242",
+        "title": "Rajendra Rajoriya v Jagat Narain Thapak and another (Supreme Court of India, 2018)",
+        "score": 0.5207,
+        "matched": [
+          "120B",
+          "420",
+          "467",
+          "468",
+          "471",
+          "506"
+        ]
+      },
+      {
+        "rank": 4,
+        "doc_id": "train_1646",
+        "title": "Zaverchand v. State, 2020",
+        "score": 0.5135,
+        "matched": [
+          "120B",
+          "34",
+          "406",
+          "420",
+          "465",
+          "467",
+          "468",
+          "471",
+          "506"
+        ]
+      },
+      {
+        "rank": 5,
+        "doc_id": "train_1302",
+        "title": "Shiv Nath Yadav & Another v. State Of U.P. & Another, 2020",
+        "score": 0.5131,
+        "matched": [
+          "419",
+          "420",
+          "467",
+          "468",
+          "471"
+        ]
+      },
+      {
+        "rank": 6,
+        "doc_id": "train_1983",
+        "title": "Ganga Ram & Etc v. State Of Rajasthan, 2019",
+        "score": 0.4854,
+        "matched": [
+          "120B",
+          "420",
+          "467",
+          "468",
+          "471"
+        ]
+      },
+      {
+        "rank": 7,
+        "doc_id": "train_247",
+        "title": "Ito v. Gulati Brothers, 2020",
+        "score": 0.4673,
+        "matched": [
+          "120B"
+        ]
+      },
+      {
+        "rank": 8,
+        "doc_id": "train_104",
+        "title": "Vijay v. The State Of Madhya Pradesh, 2020",
+        "score": 0.455,
+        "matched": [
+          "120B",
+          "406",
+          "420",
+          "467",
+          "468"
+        ]
+      },
+      {
+        "rank": 9,
+        "doc_id": "cjpe_Punjab_Harayana_HC_2008_1596",
+        "title": "Criminal case · Punjab & Haryana High Court, 2008",
+        "score": 0.4089,
+        "matched": [
+          "120B",
+          "34",
+          "406",
+          "420",
+          "504",
+          "506"
+        ]
+      },
+      {
+        "rank": 10,
+        "doc_id": "aila_C1114",
+        "title": "Teeja Devi @ Triza Devi v State of Rajasthan and others (Supreme Court of India, 2014)",
+        "score": 0.3988,
+        "matched": [
+          "120B",
+          "420",
+          "465",
+          "467",
+          "468"
+        ]
+      }
+    ],
+    "report": "reports/SYN13_BengaluruCity_KengeriPS0284-2022.pdf",
+    "report_pages": "58"
+  },
+  {
+    "label": "House-breaking theft filed as cheating",
+    "fir_id": "BelagaviCity_MalmarutiPS0201/2023",
+    "eval_code": "F28",
+    "sections": [
+      "420"
+    ],
+    "section_source": "declared",
+    "bns_translated": {},
+    "weighted_sections": [
+      [
+        "420",
+        1.0
+      ],
+      [
+        "380",
+        0.8
+      ],
+      [
+        "454",
+        0.8
+      ],
+      [
+        "457",
+        0.8
+      ],
+      [
+        "379",
+        0.2
+      ],
+      [
+        "453",
+        0.2
+      ],
+      [
+        "456",
+        0.2
+      ]
+    ],
+    "similar_firs": [
+      [
+        "Ballari_KurugodPS0004/2026",
+        0.94,
+        [
+          "380",
+          "453",
+          "454",
+          "456",
+          "457"
+        ]
+      ],
+      [
+        "HubballiDharwadCity_AshoknagarPS0001/2023",
+        0.937,
+        [
+          "380",
+          "454",
+          "457"
+        ]
+      ],
+      [
+        "Gadag_BetageriExtentionPS0025/2021",
+        0.934,
+        [
+          "380",
+          "454",
+          "457"
+        ]
+      ],
+      [
+        "HubballiDharwadCity_AshoknagarPS0010/2023",
+        0.932,
+        [
+          "379"
+        ]
+      ],
+      [
+        "Gadag_BetageriExtentionPS0005/2021",
+        0.93,
+        [
+          "380",
+          "454",
+          "457"
+        ]
+      ]
+    ],
+    "judgments": [
+      {
+        "rank": 1,
+        "doc_id": "cjpe_karnataka_HC_2019_2447",
+        "title": "Criminal appeal · Karnataka High Court, 2019",
+        "score": 0.9692,
+        "matched": [
+          "380",
+          "454",
+          "457"
+        ]
+      },
+      {
+        "rank": 2,
+        "doc_id": "cjpe_Bangalore_District_Court_2015_2020_2017_1026",
+        "title": "Criminal case · Bengaluru District Court, 2017",
+        "score": 0.6084,
+        "matched": [
+          "380",
+          "457"
+        ]
+      },
+      {
+        "rank": 3,
+        "doc_id": "cjpe_SupremeCourt_2003_608",
+        "title": "Criminal appeal · Supreme Court of India, 2003",
+        "score": 0.5505,
+        "matched": [
+          "380",
+          "457"
+        ]
+      },
+      {
+        "rank": 4,
+        "doc_id": "train_1824",
+        "title": "Ganga Singh & Others v. State Of U.P, 2020",
+        "score": 0.5422,
+        "matched": []
+      },
+      {
+        "rank": 5,
+        "doc_id": "aila_C1461",
+        "title": "Ramdas v State Of Madhya Pradesh (Supreme Court of India, 2009)",
+        "score": 0.5117,
+        "matched": []
+      },
+      {
+        "rank": 6,
+        "doc_id": "train_1554",
+        "title": "Sh. Satya Prakash v. State, 2020",
+        "score": 0.4426,
+        "matched": [
+          "380",
+          "420",
+          "454"
+        ]
+      },
+      {
+        "rank": 7,
+        "doc_id": "train_247",
+        "title": "Ito v. Gulati Brothers, 2020",
+        "score": 0.4088,
+        "matched": []
+      },
+      {
+        "rank": 8,
+        "doc_id": "train_1715",
+        "title": "State v. Himanshu, 2020",
+        "score": 0.4011,
+        "matched": []
+      },
+      {
+        "rank": 9,
+        "doc_id": "aila_C2538",
+        "title": "Rakesh And Another v State Of Haryana (Supreme Court of India, 2013)",
+        "score": 0.3871,
+        "matched": []
+      },
+      {
+        "rank": 10,
+        "doc_id": "train_419",
+        "title": "Suryanarayana Raju v. The State Of Telangana, 2020",
+        "score": 0.3485,
+        "matched": [
+          "420"
+        ]
+      }
+    ],
+    "report": "reports/SYN28_BelagaviCity_MalmarutiPS0201-2023.pdf",
+    "report_pages": "62"
+  },
+  {
+    "label": "House-breaking theft under BNS",
+    "fir_id": "BengaluruCity_AdugodiPS0074/2025",
+    "eval_code": null,
+    "sections": [
+      "380",
+      "453",
+      "454",
+      "456",
+      "457"
+    ],
+    "section_source": "declared",
+    "bns_translated": {
+      "305": [
+        "380"
+      ],
+      "331": [
+        "453",
+        "454",
+        "456",
+        "457"
+      ]
+    },
+    "weighted_sections": [
+      [
+        "380",
+        1.0
+      ],
+      [
+        "453",
+        1.0
+      ],
+      [
+        "454",
+        1.0
+      ],
+      [
+        "456",
+        1.0
+      ],
+      [
+        "457",
+        1.0
+      ]
+    ],
+    "similar_firs": [
+      [
+        "BengaluruCity_AdugodiPS0050/2025",
+        0.948,
+        [
+          "380",
+          "453",
+          "454",
+          "456",
+          "457"
+        ]
+      ],
+      [
+        "DakshinaKannada_PunjalkattePS0001/2026",
+        0.948,
+        [
+          "380",
+          "453",
+          "454",
+          "456",
+          "457"
+        ]
+      ],
+      [
+        "DakshinaKannada_BelthangadiPS0002/2026",
+        0.945,
+        [
+          "380",
+          "453",
+          "454",
+          "456",
+          "457"
+        ]
+      ],
+      [
+        "BengaluruCity_AdugodiPS0011/2026",
+        0.943,
+        []
+      ],
+      [
+        "BengaluruCity_AdugodiPS0087/2025",
+        0.941,
+        []
+      ]
+    ],
+    "judgments": [
+      {
+        "rank": 1,
+        "doc_id": "cjpe_karnataka_HC_2019_2447",
+        "title": "Criminal appeal · Karnataka High Court, 2019",
+        "score": 1.0,
+        "matched": [
+          "380",
+          "454",
+          "457"
+        ]
+      },
+      {
+        "rank": 2,
+        "doc_id": "cjpe_Bangalore_District_Court_2015_2020_2017_1026",
+        "title": "Criminal case · Bengaluru District Court, 2017",
+        "score": 0.6619,
+        "matched": [
+          "380",
+          "457"
+        ]
+      },
+      {
+        "rank": 3,
+        "doc_id": "cjpe_Delhi_District_Court_2007_2020_2013_197",
+        "title": "Criminal case · Delhi District Court, 2013",
+        "score": 0.4427,
+        "matched": [
+          "380"
+        ]
+      },
+      {
+        "rank": 4,
+        "doc_id": "cjpe_Madras_HC_2017_1649",
+        "title": "Criminal revision · Madras High Court, 2017",
+        "score": 0.4303,
+        "matched": [
+          "380",
+          "454"
+        ]
+      },
+      {
+        "rank": 5,
+        "doc_id": "train_1554",
+        "title": "Sh. Satya Prakash v. State, 2020",
+        "score": 0.4286,
+        "matched": [
+          "380",
+          "454"
+        ]
+      },
+      {
+        "rank": 6,
+        "doc_id": "cjpe_Bangalore_District_Court_2015_2020_2018_239",
+        "title": "Criminal revision · Bengaluru District Court, 2018",
+        "score": 0.4024,
+        "matched": [
+          "380",
+          "454"
+        ]
+      },
+      {
+        "rank": 7,
+        "doc_id": "train_324",
+        "title": "State v. Lucky Noel, 2020",
+        "score": 0.3685,
+        "matched": []
+      },
+      {
+        "rank": 8,
+        "doc_id": "train_247",
+        "title": "Ito v. Gulati Brothers, 2020",
+        "score": 0.357,
+        "matched": []
+      },
+      {
+        "rank": 9,
+        "doc_id": "cjpe_SupremeCourt_2003_608",
+        "title": "Criminal appeal · Supreme Court of India, 2003",
+        "score": 0.355,
+        "matched": [
+          "380",
+          "457"
+        ]
+      },
+      {
+        "rank": 10,
+        "doc_id": "train_1265",
+        "title": "Babu v. State Of Kerala, 2020",
+        "score": 0.3233,
+        "matched": []
+      }
+    ],
+    "report": "reports/REAL_BengaluruCity_AdugodiPS0074-2025.pdf",
+    "report_pages": "75"
+  },
+  {
+    "label": "Rioting and assault under BNS",
+    "fir_id": "Gadag_GajendragadPS0006/2026",
+    "eval_code": null,
+    "sections": [
+      "143",
+      "147",
+      "148",
+      "149",
+      "323",
+      "324",
+      "326",
+      "354",
+      "504",
+      "506"
+    ],
+    "section_source": "declared",
+    "bns_translated": {
+      "115": [
+        "323"
+      ],
+      "118": [
+        "324",
+        "326"
+      ],
+      "189": [
+        "143"
+      ],
+      "190": [
+        "149"
+      ],
+      "191": [
+        "147",
+        "148"
+      ],
+      "351": [
+        "506"
+      ],
+      "352": [
+        "504"
+      ],
+      "74": [
+        "354"
+      ]
+    },
+    "weighted_sections": [
+      [
+        "143",
+        1.0
+      ],
+      [
+        "147",
+        1.0
+      ],
+      [
+        "148",
+        1.0
+      ],
+      [
+        "149",
+        1.0
+      ],
+      [
+        "323",
+        1.0
+      ],
+      [
+        "324",
+        1.0
+      ],
+      [
+        "326",
+        1.0
+      ],
+      [
+        "354",
+        1.0
+      ],
+      [
+        "504",
+        1.0
+      ],
+      [
+        "506",
+        1.0
+      ],
+      [
+        "34",
+        0.6
+      ],
+      [
+        "498A",
+        0.4
+      ],
+      [
+        "354A",
+        0.2
+      ]
+    ],
+    "similar_firs": [
+      [
+        "Gadag_GajendragadPS0004/2026",
+        0.966,
+        [
+          "143",
+          "147",
+          "148",
+          "149",
+          "323",
+          "324",
+          "326",
+          "504",
+          "506"
+        ]
+      ],
+      [
+        "Gadag_GajendragadPS0013/2026",
+        0.961,
+        [
+          "323",
+          "34",
+          "354",
+          "354A",
+          "504",
+          "506"
+        ]
+      ],
+      [
+        "UttaraKannada_AmbikanagarPS0002/2026",
+        0.94,
+        [
+          "324",
+          "326",
+          "34",
+          "504",
+          "506"
+        ]
+      ],
+      [
+        "BelagaviCity_BelagaviCityWomenPS0001/2024",
+        0.935,
+        [
+          "323",
+          "34",
+          "498A",
+          "504",
+          "506"
+        ]
+      ],
+      [
+        "DakshinaKannada_KadabaPS0003/2026",
+        0.935,
+        [
+          "324",
+          "326",
+          "498A"
+        ]
+      ]
+    ],
+    "judgments": [
+      {
+        "rank": 1,
+        "doc_id": "aila_C2909",
+        "title": "C. K. Dasegowda and others v State of Karnataka (Supreme Court of India, 2014)",
+        "score": 0.7067,
+        "matched": [
+          "143",
+          "147",
+          "148",
+          "323",
+          "324",
+          "326",
+          "34"
+        ]
+      },
+      {
+        "rank": 2,
+        "doc_id": "train_880",
+        "title": "Sreehari v. State Of Kerala, 2020",
+        "score": 0.7008,
+        "matched": [
+          "143",
+          "147",
+          "148",
+          "149",
+          "326"
+        ]
+      },
+      {
+        "rank": 3,
+        "doc_id": "aila_C1461",
+        "title": "Ramdas v State Of Madhya Pradesh (Supreme Court of India, 2009)",
+        "score": 0.6289,
+        "matched": [
+          "323",
+          "324",
+          "34",
+          "504"
+        ]
+      },
+      {
+        "rank": 4,
+        "doc_id": "train_731",
+        "title": "State Of Madhya Pradesh v. Budhram Kankuram Satnami, 2019",
+        "score": 0.6,
+        "matched": []
+      },
+      {
+        "rank": 5,
+        "doc_id": "cjpe_Delhi_HC_Orders_2018_2020_2017_3709",
+        "title": "Criminal case · Delhi High Court (order), 2017",
+        "score": 0.547,
+        "matched": [
+          "354A",
+          "506"
+        ]
+      },
+      {
+        "rank": 6,
+        "doc_id": "aila_C1882",
+        "title": "S. Mahaboob Basha v State of Karnataka (Supreme Court of India, 2014)",
+        "score": 0.5421,
+        "matched": [
+          "323",
+          "34",
+          "498A",
+          "504",
+          "506"
+        ]
+      },
+      {
+        "rank": 7,
+        "doc_id": "train_1626",
+        "title": "State v. Salman Khan, 2020",
+        "score": 0.5298,
+        "matched": [
+          "34"
+        ]
+      },
+      {
+        "rank": 8,
+        "doc_id": "aila_C1972",
+        "title": "State of Maharashtra v Nisar Ramzan Sayyed (Supreme Court of India, 2017)",
+        "score": 0.4999,
+        "matched": [
+          "498A"
+        ]
+      },
+      {
+        "rank": 9,
+        "doc_id": "train_1654",
+        "title": "Ram Narain & Ors v. State, 2020",
+        "score": 0.4678,
+        "matched": [
+          "148",
+          "149",
+          "323",
+          "324"
+        ]
+      },
+      {
+        "rank": 10,
+        "doc_id": "aila_C617",
+        "title": "Byvarapu Raju v State of Andhra Pradesh and Another (Supreme Court of India, 2007)",
+        "score": 0.4438,
+        "matched": [
+          "34"
+        ]
+      }
+    ],
+    "report": "reports/REAL_Gadag_GajendragadPS0006-2026.pdf",
+    "report_pages": "63"
+  },
+  {
+    "label": "Fatal road accident under BNS",
+    "fir_id": "DakshinaKannada_BellarePS0003/2026",
+    "eval_code": null,
+    "sections": [
+      "279",
+      "304A",
+      "337"
+    ],
+    "section_source": "declared",
+    "bns_translated": {
+      "106": [
+        "304A"
+      ],
+      "125A": [
+        "337"
+      ],
+      "281": [
+        "279"
+      ]
+    },
+    "weighted_sections": [
+      [
+        "279",
+        1.0
+      ],
+      [
+        "304A",
+        1.0
+      ],
+      [
+        "337",
+        1.0
+      ],
+      [
+        "338",
+        0.2
+      ]
+    ],
+    "similar_firs": [
+      [
+        "DakshinaKannada_BellarePS0004/2026",
+        0.956,
+        [
+          "279",
+          "337"
+        ]
+      ],
+      [
+        "DakshinaKannada_BellarePS0005/2026",
+        0.944,
+        [
+          "279",
+          "338"
+        ]
+      ],
+      [
+        "DakshinaKannada_BellarePS0003/2024",
+        0.944,
+        [
+          "279",
+          "337"
+        ]
+      ],
+      [
+        "DakshinaKannada_PutturRuralPS0011/2026",
+        0.941,
+        [
+          "279",
+          "337"
+        ]
+      ],
+      [
+        "Chitradurga_BharamasagaraPS0001/2024",
+        0.941,
+        [
+          "279",
+          "304A",
+          "337"
+        ]
+      ]
+    ],
+    "judgments": [
+      {
+        "rank": 1,
+        "doc_id": "cjpe_Bangalore_District_Court_2015_2020_2018_1062",
+        "title": "Criminal case · Bengaluru District Court, 2018",
+        "score": 0.8095,
+        "matched": [
+          "279",
+          "337",
+          "338"
+        ]
+      },
+      {
+        "rank": 2,
+        "doc_id": "cjpe_Himachal_HC_2018_4476",
+        "title": "Petition to quash proceedings · Himachal High Court, 2018",
+        "score": 0.7331,
+        "matched": [
+          "279",
+          "337"
+        ]
+      },
+      {
+        "rank": 3,
+        "doc_id": "cjpe_Bangalore_District_Court_2015_2020_2018_2057",
+        "title": "Criminal case · Bengaluru District Court, 2018",
+        "score": 0.7257,
+        "matched": [
+          "279",
+          "337"
+        ]
+      },
+      {
+        "rank": 4,
+        "doc_id": "cjpe_Bangalore_District_Court_2015_2020_2017_2645",
+        "title": "Criminal case · Bengaluru District Court, 2017",
+        "score": 0.7243,
+        "matched": [
+          "279",
+          "337",
+          "338"
+        ]
+      },
+      {
+        "rank": 5,
+        "doc_id": "cjpe_karnataka_HC_2018_1420",
+        "title": "Motor accident claim · Karnataka High Court, 2018",
+        "score": 0.7178,
+        "matched": [
+          "279",
+          "337"
+        ]
+      },
+      {
+        "rank": 6,
+        "doc_id": "cjpe_Bangalore_District_Court_2015_2020_2015_1596",
+        "title": "Criminal case · Bengaluru District Court, 2015",
+        "score": 0.6906,
+        "matched": [
+          "279",
+          "337"
+        ]
+      },
+      {
+        "rank": 7,
+        "doc_id": "cjpe_Bangalore_District_Court_2015_2020_2015_1638",
+        "title": "Motor accident claim · Bengaluru District Court, 2015",
+        "score": 0.686,
+        "matched": [
+          "279",
+          "337",
+          "338"
+        ]
+      },
+      {
+        "rank": 8,
+        "doc_id": "train_888",
+        "title": ") Sh. Avadh Raj v. Shri Nitin @ Sonu, 2020",
+        "score": 0.6785,
+        "matched": [
+          "279",
+          "337"
+        ]
+      },
+      {
+        "rank": 9,
+        "doc_id": "cjpe_Delhi_HC_Orders_2018_2020_2016_4291",
+        "title": "Criminal case · Delhi High Court (order), 2016",
+        "score": 0.6712,
+        "matched": [
+          "279",
+          "304A"
+        ]
+      },
+      {
+        "rank": 10,
+        "doc_id": "train_296",
+        "title": ") Brijesh Kumar Srivastva v. ) Sh. Naresh Kumar, 2020",
+        "score": 0.6682,
+        "matched": [
+          "279",
+          "337",
+          "338"
+        ]
+      }
+    ],
+    "report": "reports/REAL_DakshinaKannada_BellarePS0003-2026.pdf",
+    "report_pages": "64"
+  }
+]

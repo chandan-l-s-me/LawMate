@@ -1,0 +1,31 @@
+fir_code,fir_id,stated_sections,offence_type_by_stated_sections,suggested_sections
+F01,BengaluruDist_HosakotePS0002/2024,307 34 504,Murder / attempt to murder,323 324 506 341
+F02,Gadag_BetageriExtentionPS0005/2023,143 147 149 307 323 504,Murder / attempt to murder,506 324 341
+F03,Chamarajanagar_BegurPS0050/2021,114 307 323 324 34 341 447 504 506,Murder / attempt to murder,354B
+F04,Kolar_GownapalliPS0002/2023,498A,Cruelty / dowry,504 506 324 323 34
+F05,BengaluruDist_AnekalPS0023/2026,323 34 498A 504 506,Cruelty / dowry,
+F06,Bagalkot_BagalkotWomenPS0009/2021,149 323 498A 504 506,Cruelty / dowry,34
+F07,Gadag_GajendragadPS0006/2026,323 324 326 354 504 506,Sexual offences against women,34 498A
+F08,Bidar_BidarSubUrbanPS0003/2024,324 34 354 447 504 506,Sexual offences against women,
+F09,Haveri_AdurPS0003/2024,143 147 148 149 323 324 354 504 506,Sexual offences against women,307
+F10,DakshinaKannada_DKCENCrimePS0002/2024,417 420,Cheating / breach of trust,
+F11,Ballari_BallariCENCrimePS0008/2024,420,Cheating / breach of trust,419
+F12,Bagalkot_BagalkotTownPS0001/2021,406 408,Cheating / breach of trust,379
+F13,Chamarajanagar_BegurPS0013/2021,406 408 409,Cheating / breach of trust,34 420
+F14,Bidar_BagdalPS0004/2023,379,Theft / house-breaking / robbery,
+F15,BelagaviCity_BagewadiPS0005/2023,379,Theft / house-breaking / robbery,
+F16,BengaluruCity_AdugodiPS0005/2023,379,Theft / house-breaking / robbery,
+F17,MangaluruCity_BajpePS0010/2023,380 454,Theft / house-breaking / robbery,457
+F18,Ballari_SirigeriPS0013/2022,380 454,Theft / house-breaking / robbery,457
+F19,Kalaburagi_AllandPS0010/2023,143 147 149 448 504 506,Rioting / unlawful assembly,323 324 341
+F20,Bagalkot_BadamiPS0003/2024,109 143 149 341 353 504,Rioting / unlawful assembly,34 506 323
+F21,Mandya_BasaraluPS0003/2023,143 149 323 341 447 504 506,Rioting / unlawful assembly,324 34
+F22,Hassan_ChannarayapatnaTrafficPS0002/2024,279 337,Road accident,
+F23,BengaluruDist_AnekalPS0042/2025,279 427,Road accident,
+F24,Bidar_AuradPS0015/2021,279 337 338,Road accident,
+F25,Chickballapura_ChickballapuraRuralPS0002/2024,279,Road accident,337 338
+F26,Kalaburagi_AllandPS0005/2023,279 338,Road accident,337
+F27,KGF_AndersonpetPS0002/2023,34 341 504 506,Hurt / intimidation,324 323
+F28,DakshinaKannada_SubramanyaPS0002/2026,34 341 504 506,Hurt / intimidation,
+F29,Bidar_ChintakiPS0001/2024,323 324 34 504,Hurt / intimidation,506 341 354 448
+F30,MysuruCity_JayalakshmipuramPS0010/2026,323 447 504 506,Hurt / intimidation,324 34 341

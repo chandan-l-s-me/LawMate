@@ -1,0 +1,19 @@
+{
+  "generated_valid": 222,
+  "rejected": {
+    "skip": 177
+  },
+  "near_duplicates_dropped": 0,
+  "max_similarity_to_eval_firs": {
+    "mean": 0.8271148019545788,
+    "max": 0.8739542365074158
+  },
+  "synthetic_queries": 222,
+  "rows": 4961,
+  "source_retrieved_share": 0.6846846846846847,
+  "recomputed_ranking_match": {
+    "A": 30,
+    "B": 30,
+    "D": 30
+  }
+}

@@ -1,0 +1,91 @@
+fir_code,condition,method,precision5,ndcg5,recall5,returned,offence_type,section_status
+F05,full,train_original_eligible,0.8,0.5219269814082175,0.4444444444444444,5,Murder / attempt to murder,CORRECT
+F08,full,train_original_eligible,0.4,0.4216135927580361,0.14285714285714285,5,Murder / attempt to murder,CORRECT
+F11,full,train_original_eligible,1.0,0.8189077487603963,0.29411764705882354,5,Murder / attempt to murder,CORRECT
+F16,full,train_original_eligible,0.8,0.5355914403573386,0.4,5,Cheating / breach of trust,CORRECT
+F25,full,train_original_eligible,0.8,0.5121307045833982,0.5,5,Cruelty / dowry,WRONG
+F26,full,train_original_eligible,1.0,0.8696307474462331,0.38461538461538464,5,Cruelty / dowry,CORRECT
+F05,full,train_expanded_eligible,0.8,0.5606029602397198,0.4444444444444444,5,Murder / attempt to murder,CORRECT
+F08,full,train_expanded_eligible,0.8,0.5042849104320142,0.2857142857142857,5,Murder / attempt to murder,CORRECT
+F11,full,train_expanded_eligible,1.0,0.8926164889744719,0.29411764705882354,5,Murder / attempt to murder,CORRECT
+F16,full,train_expanded_eligible,0.8,0.5355914403573386,0.4,5,Cheating / breach of trust,CORRECT
+F25,full,train_expanded_eligible,0.6,0.27041303818072526,0.375,5,Cruelty / dowry,WRONG
+F26,full,train_expanded_eligible,1.0,0.9250809176214709,0.38461538461538464,5,Cruelty / dowry,CORRECT
+F05,full,legacy,0.6,0.47085340836571454,0.3333333333333333,5,Murder / attempt to murder,CORRECT
+F08,full,legacy,0.4,0.49895062283219643,0.14285714285714285,5,Murder / attempt to murder,CORRECT
+F11,full,legacy,1.0,0.5960147656338043,0.29411764705882354,5,Murder / attempt to murder,CORRECT
+F16,full,legacy,0.8,0.686623359982525,0.4,5,Cheating / breach of trust,CORRECT
+F25,full,legacy,1.0,0.7894666557721787,0.625,5,Cruelty / dowry,WRONG
+F26,full,legacy,0.8,0.6023385465102203,0.3076923076923077,5,Cruelty / dowry,CORRECT
+F01,full,train_original_eligible,1.0,0.9155335184391221,0.38461538461538464,5,Murder / attempt to murder,CORRECT
+F06,full,train_original_eligible,0.4,0.561144926048035,0.2222222222222222,5,Murder / attempt to murder,WRONG
+F14,full,train_original_eligible,0.4,0.2971789963243745,0.4,5,Cheating / breach of trust,WRONG
+F15,full,train_original_eligible,1.0,0.68985085535602,0.29411764705882354,5,Cheating / breach of trust,CORRECT
+F24,full,train_original_eligible,0.8,0.4769802495333628,0.25,5,Cruelty / dowry,CORRECT
+F30,full,train_original_eligible,0.6,0.5724428002702459,0.42857142857142855,5,Theft / house-breaking / robbery,CORRECT
+F01,full,train_expanded_eligible,1.0,0.6121180008432192,0.38461538461538464,5,Murder / attempt to murder,CORRECT
+F06,full,train_expanded_eligible,0.6,0.6822042881849933,0.3333333333333333,5,Murder / attempt to murder,WRONG
+F14,full,train_expanded_eligible,0.6,0.36078524013783325,0.6,5,Cheating / breach of trust,WRONG
+F15,full,train_expanded_eligible,0.8,0.5537805061312031,0.23529411764705882,5,Cheating / breach of trust,CORRECT
+F24,full,train_expanded_eligible,0.8,0.3776489762569871,0.25,5,Cruelty / dowry,CORRECT
+F30,full,train_expanded_eligible,0.8,0.8828159614250647,0.5714285714285714,5,Theft / house-breaking / robbery,CORRECT
+F01,full,legacy,1.0,0.8334476986491034,0.38461538461538464,5,Murder / attempt to murder,CORRECT
+F06,full,legacy,0.4,0.5242440004924078,0.2222222222222222,5,Murder / attempt to murder,WRONG
+F14,full,legacy,0.6,0.5859729184500548,0.6,5,Cheating / breach of trust,WRONG
+F15,full,legacy,0.8,0.6372294477004578,0.23529411764705882,5,Cheating / breach of trust,CORRECT
+F24,full,legacy,0.8,0.5604429927801403,0.25,5,Cruelty / dowry,CORRECT
+F30,full,legacy,0.6,0.8343669340930033,0.42857142857142855,5,Theft / house-breaking / robbery,CORRECT
+F03,full,train_original_eligible,1.0,0.7807883315862127,0.29411764705882354,5,Murder / attempt to murder,CORRECT
+F04,full,train_original_eligible,0.6,0.6872458495495098,0.25,5,Murder / attempt to murder,WRONG
+F10,full,train_original_eligible,1.0,0.8457916274663706,0.3125,5,Murder / attempt to murder,CORRECT
+F13,full,train_original_eligible,1.0,0.8104430784030447,0.35714285714285715,5,Cheating / breach of trust,CORRECT
+F22,full,train_original_eligible,0.0,0.04049538463057154,0.0,5,Cheque dishonour (NI Act s.138),WRONG
+F29,full,train_original_eligible,1.0,0.5119320881395422,0.5555555555555556,5,Theft / house-breaking / robbery,CORRECT
+F03,full,train_expanded_eligible,1.0,0.752437011726088,0.29411764705882354,5,Murder / attempt to murder,CORRECT
+F04,full,train_expanded_eligible,0.6,0.5525577858871065,0.25,5,Murder / attempt to murder,WRONG
+F10,full,train_expanded_eligible,1.0,0.6516701413195043,0.3125,5,Murder / attempt to murder,CORRECT
+F13,full,train_expanded_eligible,1.0,0.8795274230481628,0.35714285714285715,5,Cheating / breach of trust,CORRECT
+F22,full,train_expanded_eligible,0.0,0.03874723240009558,0.0,5,Cheque dishonour (NI Act s.138),WRONG
+F29,full,train_expanded_eligible,0.6,0.5904642363549004,0.3333333333333333,5,Theft / house-breaking / robbery,CORRECT
+F03,full,legacy,1.0,0.8920852691457677,0.29411764705882354,5,Murder / attempt to murder,CORRECT
+F04,full,legacy,0.4,0.6051267712839963,0.16666666666666666,5,Murder / attempt to murder,WRONG
+F10,full,legacy,1.0,0.5446056369747586,0.3125,5,Murder / attempt to murder,CORRECT
+F13,full,legacy,1.0,0.8469606760275128,0.35714285714285715,5,Cheating / breach of trust,CORRECT
+F22,full,legacy,0.8,0.830419897363192,0.8,5,Cheque dishonour (NI Act s.138),WRONG
+F29,full,legacy,0.6,0.35110150315359884,0.3333333333333333,5,Theft / house-breaking / robbery,CORRECT
+F07,full,train_original_eligible,1.0,0.7723149202283224,0.38461538461538464,5,Murder / attempt to murder,CORRECT
+F12,full,train_original_eligible,0.8,0.43380218867222725,0.26666666666666666,5,Murder / attempt to murder,CORRECT
+F20,full,train_original_eligible,0.2,0.22609219252582485,0.1111111111111111,5,Cheque dishonour (NI Act s.138),CORRECT
+F21,full,train_original_eligible,0.2,0.13766952972790686,0.16666666666666666,5,Cheque dishonour (NI Act s.138),CORRECT
+F23,full,train_original_eligible,1.0,0.5067343804460828,0.3125,5,Cheque dishonour (NI Act s.138),CORRECT
+F28,full,train_original_eligible,0.8,0.8836393626148986,0.8,5,Theft / house-breaking / robbery,WRONG
+F07,full,train_expanded_eligible,0.8,0.508484362235169,0.3076923076923077,5,Murder / attempt to murder,CORRECT
+F12,full,train_expanded_eligible,1.0,0.6440869590514267,0.3333333333333333,5,Murder / attempt to murder,CORRECT
+F20,full,train_expanded_eligible,0.4,0.5278447025975386,0.2222222222222222,5,Cheque dishonour (NI Act s.138),CORRECT
+F21,full,train_expanded_eligible,0.4,0.27675230486230595,0.3333333333333333,5,Cheque dishonour (NI Act s.138),CORRECT
+F23,full,train_expanded_eligible,1.0,0.6716944512169539,0.3125,5,Cheque dishonour (NI Act s.138),CORRECT
+F28,full,train_expanded_eligible,0.6,0.48418684372698234,0.6,5,Theft / house-breaking / robbery,WRONG
+F07,full,legacy,0.6,0.4688459224521613,0.23076923076923078,5,Murder / attempt to murder,CORRECT
+F12,full,legacy,0.6,0.5008260793510516,0.2,5,Murder / attempt to murder,CORRECT
+F20,full,legacy,0.6,0.5691222098631735,0.3333333333333333,5,Cheque dishonour (NI Act s.138),CORRECT
+F21,full,legacy,0.2,0.21095499712173416,0.16666666666666666,5,Cheque dishonour (NI Act s.138),CORRECT
+F23,full,legacy,1.0,0.736753293435704,0.3125,5,Cheque dishonour (NI Act s.138),CORRECT
+F28,full,legacy,0.8,0.9187508921629,0.8,5,Theft / house-breaking / robbery,WRONG
+F02,full,train_original_eligible,1.0,0.6455461560880456,0.3125,5,Murder / attempt to murder,CORRECT
+F09,full,train_original_eligible,1.0,0.5464862149477183,0.35714285714285715,5,Murder / attempt to murder,CORRECT
+F17,full,train_original_eligible,1.0,0.7195675696559694,0.3125,5,Cheating / breach of trust,CORRECT
+F18,full,train_original_eligible,0.8,0.5592638005545825,0.2857142857142857,5,Cheating / breach of trust,CORRECT
+F19,full,train_original_eligible,0.4,0.35222155366018326,0.2857142857142857,5,Cheque dishonour (NI Act s.138),CORRECT
+F27,full,train_original_eligible,1.0,0.8009847105616286,0.23809523809523808,5,Cruelty / dowry,CORRECT
+F02,full,train_expanded_eligible,1.0,0.746066761795178,0.3125,5,Murder / attempt to murder,CORRECT
+F09,full,train_expanded_eligible,1.0,0.5842386285385855,0.35714285714285715,5,Murder / attempt to murder,CORRECT
+F17,full,train_expanded_eligible,0.8,0.8873416083003709,0.25,5,Cheating / breach of trust,CORRECT
+F18,full,train_expanded_eligible,0.8,0.5797746476817787,0.2857142857142857,5,Cheating / breach of trust,CORRECT
+F19,full,train_expanded_eligible,0.4,0.2635866940732455,0.2857142857142857,5,Cheque dishonour (NI Act s.138),CORRECT
+F27,full,train_expanded_eligible,1.0,0.8943413814169028,0.23809523809523808,5,Cruelty / dowry,CORRECT
+F02,full,legacy,1.0,0.686200567688269,0.3125,5,Murder / attempt to murder,CORRECT
+F09,full,legacy,1.0,0.46577715284864635,0.35714285714285715,5,Murder / attempt to murder,CORRECT
+F17,full,legacy,0.8,0.784489736418389,0.25,5,Cheating / breach of trust,CORRECT
+F18,full,legacy,0.4,0.3520216222783755,0.14285714285714285,5,Cheating / breach of trust,CORRECT
+F19,full,legacy,0.6,0.5113289430669437,0.42857142857142855,5,Cheque dishonour (NI Act s.138),CORRECT
+F27,full,legacy,1.0,0.6816226386191157,0.23809523809523808,5,Cruelty / dowry,CORRECT

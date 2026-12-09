@@ -1,0 +1,24 @@
+{
+  "model": {
+    "repo": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+  },
+  "passages": [
+    "facts excerpt",
+    "highest reasoning-cue-count window",
+    "final 180 words"
+  ],
+  "max_query_tokens": 256,
+  "max_passage_tokens": 224,
+  "aggregation": "maximum passage logit",
+  "weights_to_select_on_training": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "fusion": "(1-w)*legacy reciprocal rank + w*cross-encoder reciprocal rank; absent source rank contributes zero",
+  "validation": "Same 10 development-validation FIRs; historically exposed, not independent",
+  "source_sha256": "7eb9c2e3ec3e32525da496cf8896d7cd97884a6373b113276a2033c8cad034ef"
+}

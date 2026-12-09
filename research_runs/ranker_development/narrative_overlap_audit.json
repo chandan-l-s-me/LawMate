@@ -1,0 +1,55 @@
+{
+  "method": "Character 3\u20135-gram TF-IDF cosine; diagnostic only, no split changed after validation",
+  "pairs": [
+    {
+      "validation_fir": "F28",
+      "nearest_training_fir": "F30",
+      "character_tfidf_similarity": 0.2034714586807514
+    },
+    {
+      "validation_fir": "F17",
+      "nearest_training_fir": "F14",
+      "character_tfidf_similarity": 0.21754192955111237
+    },
+    {
+      "validation_fir": "F29",
+      "nearest_training_fir": "F30",
+      "character_tfidf_similarity": 0.2539648451498881
+    },
+    {
+      "validation_fir": "F24",
+      "nearest_training_fir": "F27",
+      "character_tfidf_similarity": 0.41226386906899604
+    },
+    {
+      "validation_fir": "F10",
+      "nearest_training_fir": "F03",
+      "character_tfidf_similarity": 0.4002269429080816
+    },
+    {
+      "validation_fir": "F20",
+      "nearest_training_fir": "F19",
+      "character_tfidf_similarity": 0.37704256683418663
+    },
+    {
+      "validation_fir": "F11",
+      "nearest_training_fir": "F04",
+      "character_tfidf_similarity": 0.2369606450701963
+    },
+    {
+      "validation_fir": "F08",
+      "nearest_training_fir": "F04",
+      "character_tfidf_similarity": 0.32483531172674956
+    },
+    {
+      "validation_fir": "F06",
+      "nearest_training_fir": "F12",
+      "character_tfidf_similarity": 0.28439204683298536
+    },
+    {
+      "validation_fir": "F02",
+      "nearest_training_fir": "F03",
+      "character_tfidf_similarity": 0.3036449528326629
+    }
+  ]
+}

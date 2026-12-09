@@ -1,0 +1,28 @@
+full fold 1 pairwise policy evaluated
+full fold 2 pairwise policy evaluated
+full fold 3 pairwise policy evaluated
+full fold 4 pairwise policy evaluated
+full fold 5 pairwise policy evaluated
+masked fold 1 pairwise policy evaluated
+masked fold 2 pairwise policy evaluated
+masked fold 3 pairwise policy evaluated
+masked fold 4 pairwise policy evaluated
+masked fold 5 pairwise policy evaluated
+                               precision        dcg      ndcg    recall
+condition method            k                                          
+full      A                 3   0.644444   6.757464  0.567174  0.198054
+                            5   0.653333   9.318803  0.606259  0.349999
+          B                 3   0.455556   5.645193  0.467927  0.190721
+                            5   0.420000   7.472469  0.475647  0.285303
+          D                 3   0.711111   7.255471  0.610652  0.266384
+                            5   0.660000   9.680808  0.634634  0.436989
+          pairwise_ndcg_at5 3   0.744444   8.620556  0.713458  0.290565
+                            5   0.766667  11.834963  0.756773  0.487791
+masked    AH                3   0.444444   4.314643  0.357273  0.123925
+                            5   0.400000   5.687165  0.356134  0.185873
+          BH                3   0.455556   5.645193  0.467927  0.190721
+                            5   0.420000   7.472469  0.475647  0.285303
+          DH                3   0.644444   6.799114  0.571691  0.231650
+                            5   0.626667   8.986245  0.591061  0.415650
+          pairwise_ndcg_at5 3   0.677778   7.803099  0.658798  0.270977
+                            5   0.666667  10.311902  0.669972  0.424763

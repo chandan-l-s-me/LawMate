@@ -1,0 +1,104 @@
+{
+  "source": "/Users/chandanls/Documents/Lawyergrading.xlsx",
+  "grade_column": "GRADE",
+  "source_sha256": "f8faffb7e0ea3183a513a731f9db897f5f7f15c3fa44a8625e0bd7441d562733",
+  "configs": [
+    {
+      "family": "lgb",
+      "size": 4,
+      "trees": 100
+    },
+    {
+      "family": "lgb",
+      "size": 4,
+      "trees": 300
+    },
+    {
+      "family": "lgb",
+      "size": 8,
+      "trees": 100
+    },
+    {
+      "family": "lgb",
+      "size": 8,
+      "trees": 300
+    },
+    {
+      "family": "xgb",
+      "size": 1,
+      "trees": 100
+    },
+    {
+      "family": "xgb",
+      "size": 1,
+      "trees": 300
+    },
+    {
+      "family": "xgb",
+      "size": 2,
+      "trees": 100
+    },
+    {
+      "family": "xgb",
+      "size": 2,
+      "trees": 300
+    },
+    {
+      "family": "xgb",
+      "size": 3,
+      "trees": 100
+    },
+    {
+      "family": "xgb",
+      "size": 3,
+      "trees": 300
+    },
+    {
+      "family": "pairwise",
+      "c": "0.01"
+    },
+    {
+      "family": "pairwise",
+      "c": "0.1"
+    },
+    {
+      "family": "pairwise",
+      "c": "1"
+    },
+    {
+      "family": "kernel",
+      "alpha": 0.5
+    },
+    {
+      "family": "kernel",
+      "alpha": 2
+    },
+    {
+      "family": "kernel",
+      "alpha": 8
+    }
+  ],
+  "views": [
+    "cross",
+    "deep",
+    "deep_local"
+  ],
+  "policies": [
+    "best_ndcg",
+    "best_precision",
+    "boost_only",
+    "bagged_boost_8",
+    "family_fusion",
+    "top3_equal"
+  ],
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "seed": 20261118,
+  "candidate_pool": "Original strict condition-specific union; 359 full / 326 masked",
+  "features": "base20; cross22; local32 adds within-query standardized and percentile scores for semantic, statute coverage, citation count, cross score",
+  "deep_retrieval": true,
+  "metrics": "GRADE>=2; exponential DCG; original 455-pair IDCG; @5 primary, @3 supplementary",
+  "bagging": "8 whole-FIR bootstrap members, using the inner-selected boosting configuration",
+  "fusion": "One inner-selected model from each of LGB/XGB/pairwise. Weights on quarter-step simplex selected by inner OOF nDCG@5",
+  "status": "Retrospective development, repeatedly studied queries; NOT an independent blind test"
+}

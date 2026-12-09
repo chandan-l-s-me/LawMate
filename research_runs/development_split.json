@@ -1,0 +1,40 @@
+{
+  "status": "development only; historical exposure prevents independent test claim",
+  "train_fir_ids": [
+    "Chamarajanagar_BegurPS0050/2021",
+    "Bagalkot_BagalkotWomenPS0009/2021",
+    "BengaluruCity_AdugodiPS0005/2023",
+    "MangaluruCity_BajpePS0010/2023",
+    "Gadag_BetageriExtentionPS0005/2023",
+    "Chamarajanagar_BegurPS0013/2021",
+    "BengaluruDist_HosakotePS0002/2024",
+    "Bidar_BidarSubUrbanPS0003/2024",
+    "Bagalkot_BadamiPS0003/2024",
+    "Bidar_BagdalPS0004/2023",
+    "KGF_AndersonpetPS0002/2023",
+    "Gadag_GajendragadPS0006/2026",
+    "Ballari_SirigeriPS0013/2022",
+    "Ballari_BallariCENCrimePS0008/2024",
+    "Kalaburagi_AllandPS0010/2023",
+    "Mandya_BasaraluPS0003/2023",
+    "Bidar_AuradPS0015/2021",
+    "DakshinaKannada_SubramanyaPS0002/2026",
+    "Hassan_ChannarayapatnaTrafficPS0002/2024",
+    "BengaluruDist_AnekalPS0042/2025",
+    "Chickballapura_ChickballapuraRuralPS0002/2024",
+    "BengaluruDist_AnekalPS0023/2026",
+    "Bidar_ChintakiPS0001/2024",
+    "Kalaburagi_AllandPS0005/2023"
+  ],
+  "validation_fir_ids": [
+    "Haveri_AdurPS0003/2024",
+    "BelagaviCity_BagewadiPS0005/2023",
+    "MysuruCity_JayalakshmipuramPS0010/2026",
+    "DakshinaKannada_DKCENCrimePS0002/2024",
+    "Bagalkot_BagalkotTownPS0001/2021",
+    "Kolar_GownapalliPS0002/2023"
+  ],
+  "independent_test_fir_ids": [],
+  "test_requirement": "New lawyer-blind FIRs, deduplicated by incident and narrative against training and neighbour corpus; freeze before test grading",
+  "models_fitted_this_run": []
+}

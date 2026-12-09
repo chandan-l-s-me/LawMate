@@ -1,0 +1,309 @@
+{
+  "elapsed_seconds": 10.132187166949734,
+  "fir_index": 1725,
+  "judgment_index": 4210,
+  "result": {
+    "doc_type": "criminal_complaint",
+    "draft": "1. Facts supplied for this draft:\n\nOn 02/01/2021 at 9:30 at night, a motorcycle bearing registration KA-01-AB-1234 was parked in front of my house. At 6:00 in the morning, the motorcycle was missing.\n\n2. [ADVOCATE TO COMPLETE: allegations, applicable provisions and relief sought.]",
+    "warnings": [],
+    "generation": {
+      "facts_start": 35,
+      "facts_end": 199,
+      "done_reason": "template",
+      "token_limit_reached": false,
+      "repeated_paragraphs_removed": 0,
+      "mode": "facts_only"
+    },
+    "translation": {
+      "input_truncated": false,
+      "token_limit_reached": false,
+      "done_reason": "user_supplied"
+    },
+    "authorities": "LIST OF AUTHORITIES\n(retrieved by the pipeline, not generated — verify before filing)\n1. The Case Of The Prosecution Is That v. Unknown, 2020  [train_1091]\n   sections matched: 379   ·  score 0.918  (semantic 0.825, section coverage 1.000)\n2. Fir No. 10505/16 State v. Mohd. Musa 1/31, 2020  [train_1977]\n   sections matched: 379   ·  score 0.658  (semantic 0.810, section coverage 1.000)\n3. Lalaram S/O Prabhatilal B/C Meena v. State Of Rajasthan, 2020  [train_1227]\n   sections matched: 379   ·  score 0.602  (semantic 0.807, section coverage 1.000)\n4. ) The Forged Number Plate Was Not v. State Of Maharashtra Reported Air, 2020  [train_1834]\n   sections matched: —   ·  score 0.600  (semantic 0.830, section coverage 0.000)\n5. State v. Devinder @ Dev, 2020  [train_348]\n   sections matched: 379   ·  score 0.539  (semantic 0.803, section coverage 1.000)",
+    "facts_en": "On 02/01/2021 at 9:30 at night, a motorcycle bearing registration KA-01-AB-1234 was parked in front of my house. At 6:00 in the morning, the motorcycle was missing.",
+    "context": {
+      "facts_en": "On 02/01/2021 at 9:30 at night, a motorcycle bearing registration KA-01-AB-1234 was parked in front of my house. At 6:00 in the morning, the motorcycle was missing.",
+      "ipc_sections": [
+        "IPC 379"
+      ],
+      "police_station": "Adugodi PS",
+      "district": "Bengaluru City",
+      "date": "02/01/2021",
+      "victims_age_sex": "[]",
+      "accused_age_sex": "[]",
+      "crime_no": "",
+      "fir_id": "",
+      "section_source": "declared",
+      "section_floor": null,
+      "sections_dropped": [],
+      "section_support": [
+        {
+          "section": "379",
+          "weight": 1.0,
+          "count": 5
+        }
+      ],
+      "facts_source": "supplied",
+      "facts_truncated": false
+    },
+    "prompt_sent": null,
+    "repeated_paragraphs_removed": 0,
+    "extracted": {
+      "facts": "ದಿನಾಂಕ 02/01/2021 ರಂದು ರಾತ್ರಿ 9-30 ಗಂಟೆ ಸಮಯದಲ್ಲಿ ನನ್ನ ಮನೆಯ ಮುಂದೆ ನಿಲ್ಲಿಸಿದ್ದ ಮೋಟಾರ್ ಸೈಕಲ್ ನಂಬರ್ KA-01-AB-1234 ಕಳವು ಆಗಿದೆ. ಬೆಳಿಗ್ಗೆ 6-00 ಗಂಟೆಗೆ ನೋಡಿದಾಗ ಮೋಟಾರ್ ಸೈಕಲ್ ಇರಲಿಲ್ಲ.",
+      "sections": [
+        "379"
+      ],
+      "section_source": "declared",
+      "acts": {
+        "IPC": [
+          "379"
+        ]
+      },
+      "metadata": {
+        "dates": [
+          "02/01/2021"
+        ],
+        "crime_numbers": [
+          "02/01"
+        ],
+        "times": [
+          "6-00",
+          "9-30"
+        ]
+      },
+      "char_count": 172,
+      "bns_translated": {},
+      "bns_unmapped": []
+    },
+    "similar_firs": [
+      {
+        "fir_id": "BengaluruDist_HosakotePS0003/2026",
+        "row": 115,
+        "similarity": 0.9216,
+        "sections": [
+          "379"
+        ],
+        "district": "Bengaluru Dist",
+        "police_station": "Hosakote PS",
+        "date": "05/01/2026",
+        "acts_and_sections": "[THE BHARATIYA NYAYA SANHITA (BNS), 2023:{303(2)}]",
+        "text": "ನಾನು ಈ ಮೇಲ್ಕಂಡಂತೆ ಹೊಸಕೋಟೆ ಟೌನ್ ಕುರುಬರ ಪೇಟೆಯಲ್ಲಿ ಬಾಡಿಗೆ ಮನೆಯಲ್ಲಿ ವಾಸವಾಗಿದ್ದು ನಾನು ಸ್ವಂತಕ್ಕೆ ಓಡಿಸಿಕೊಳ್ಳಲು\nನಮ್ಮ ತಾಯಿ ಭಾರತಿ ರವರ ಹೆಸರಿನಲ್ಲಿ KA 23 El 1031 ಹೊಂಡಾ ಆಕ್ಟಿವಾ ಐ ಮೋಟರ್ ಸೈಕಲ್ ಕೊಂಡು ಕೊಂಡಿರುತ್ತೇನೆ ಈಗ ದಿನಾಂಕ\n04/11/2025 ರಂದು ಬೆಳಿಗ್ಗೆ 04.30 ಗಂಟೆಯಲ್ಲಿ ಮೇಲ್ಮಂಡ ಮೋಟರ್ ಸೈಕಲ್ ಅನ್ನು ಹೊಸಕೋಟೆ ಟೌನ್ ಕೆಇಬಿ ಸರ್ಕಲ್ ಬ್ರಿಡ್ಜ್ ಕೆಳಗಡೆ\nನಿಲ್ಲಿಸಿ ಹ್ಯಾಂಡ್ ಲಾಕ್ ಮಾಡಿ ಕೆಲಸಕ್ಕೆ ನರಸಾಪುರಕ್ಕೆ ಹೋಗಿದ್ದು ಅದೇ ದಿನ ರಾತ್ರಿ ಸುಮಾರು 11.30 ಗಂಟೆಗೆ ವಾಪಸ್ಸು ನಾನು ಹೊಸಕೋಟೆಗೆ\n\nಬಂದು ನಾನು ಮೊಟರ್ ಸ್ಫೆಕಲ್ ನಿಲ್ಲಿಸಿದ ಜಾಗದಲ್ಲಿ ನೋಡಿದಾಗ ಮೋಟರ್ ಸೈಕಲ್ ಇರಲಿಲ್ಲ, ಅಕ್ಕ ಪಕ್ಕ ಎಲ್ಲಾ ಕಡೆ ಹುಡುಕಾಡಿದ್ದು\nಮೋಟರ್ ಸೈಕಲ್ ಸಿಕ್ಕಿರುವುದಿಲ್ಲ, ನನ್ನ ಸ್ನೇಹಿತರು ಯಾರದರೂ ತಗೆದುಕೊಂಡು …"
+      },
+      {
+        "fir_id": "BengaluruDist_AnugondanahalliPS0002/2024",
+        "row": 1031,
+        "similarity": 0.9207,
+        "sections": [
+          "379"
+        ],
+        "district": "Bengaluru Dist",
+        "police_station": "Anugondanahalli PS",
+        "date": "04/01/2024",
+        "acts_and_sections": "[Indian Penal Code, 1860:{379}]",
+        "text": "ದಿನಾಂಕ 04/01/2024 ರಂದು ಅರ್ಜಿದಾರರು ಠಾಣೆಗೆ ಹಾಜರಾಗಿ ನೀಡಿದ ದೂರಿನ ಸಾರಾಂಶವೆನೆಂದರೆ ನಾನು ನನ್ನ ಸ್ವಂತ ಒಡಾಟಕ್ಕೆ\nಕೆಎ-51-ಇಜೆಡ್-4837 ರ ನಂಬರಿನ ಬಜಾಜ್ ಪಲ್ಸರ್ ಬೈಕ್ ನ್ನು ಇಟ್ಟಿಕೊಂಡಿರುತ್ತೇನೆ ದಿನಾಂಕ 31/12/2023 ರಂದು ಹೊಸ ವರ್ಷದ\nಅಚರಣೆಯಲ್ಲಿ ದೇವಲಾಪುರ ಬಳಿ ಇರುವ ಇ.ಕಾರ್ಟ್ ಕಂಪನಿಯ ಮುಂದೆ ನನ್ನ ಸ್ನೇಹಿತ ಸುನೀಲ್ ರವರ ರೂಮಿಗೆ ಬಂದಿದ್ದು ರೂಮಿನ\nಮುಂಬಾಗ ಮೇಲ್ಕಂಡ ಮೋಟಾರ್ ಸೈಕಲ್ ನ್ನು ನಿಲ್ಲಿಸಿ ಮಲಗಿಕೊಂಡಿದ್ದು ಬೇಳಿಗ್ಗೆ ದಿನಾಂಕ 1/01/2024 ರಂದು ಬೆಳಿಗ್ಗೆ 9.00 ಗಂಟೆಯಲ್ಲಿ\nಎದ್ದು ನೋಡಿದಾಗ ನಾನು ನಿಲ್ಲಿಸಿದ ಬೈಕ್ ಇರಲಿಲ್ಲ ಯಾರೋ ಕಳ್ಳರು ಬೆಳಿಗ್ಗೆ 1.28 AM ರಲ್ಲಿ ಸಿಸಿ ಕ್ಯಾರಾದಲ್ಲಿ ಸೆರೆಯಾಗಿದ್ದು ಯಾರೋ\nಕಳ್ಳರು ಕಳ್ಳತನ ಮಾಡಿರುವುದು ಸೆರೆಯಾಗಿದ್ದು ನನ್ನ ಬೈಕ್ ನ್ನು ಪತ್ತೆ ಮಾಡಿಕೊಡಬೇಕಂತ …"
+      },
+      {
+        "fir_id": "Ballari_APMCYardPS0011/2021",
+        "row": 1658,
+        "similarity": 0.9187,
+        "sections": [
+          "379"
+        ],
+        "district": "Ballari",
+        "police_station": "APMC Yard PS",
+        "date": "25/02/2021",
+        "acts_and_sections": "[Indian Penal Code, 1860:{379}]",
+        "text": "ದಿನಾಂಕ: 25-02-2021 ರಂದು ಬೆಳಿಗ್ಗೆ 11-30 ಗಂಟೆಗೆ ಶ್ರೀ. ಬಿ. ಪಾಂಡುರಂಗ ವಾಸ; ಬಳ್ಳಾರಿರವರು ಠಾಣೆಗೆ ಬಂದು ದೂರು ನೀಡಿದ್ದು\nಸಾರಾಂಶ: ದಿನಾಂಕ: 21-02-2021 ರಂದು ಬೆಳಿಗಿನ ಜಾವ 3-30 ಗಂಟೆಯಿಂದ ಬೆಳಿಗ್ಗೆ 10-30 ಗಂಟೆ ಮದ್ಯಾವಧಿಯಲ್ಲಿ ಎಪಿಎಂಸಿ ಮಾರುಕಟ್ಟೆ\nಆಡಳಿತ ಕಛೇರಿ ಮುಂದುಗಡೆ ನಿಲ್ಲಿಸಿದ್ದ ತನ್ನ ರೂ: 40,000/- ಬೆಲೆಯ ಮೋಟಾರ್ ಸೈಕಲ್ ನಂ: ಕೆಎ:34/ಇಜಿ/0193 ರನ್ನು ಯಾರೋ ಕಳ್ಳರು\nಕಳವು ಮಾಡಿಕೊಂಡು ಹೋಗಿರುತ್ತಾರೆಂದು ಕಳ್ಳರನ್ನು ಪತ್ತೆ ಮಾಡಿ ಕಾನೂನು ಕ್ರಮ ಜರುಗಿಸಲು ಮತ್ತು ತನ್ನ ಮೋಟಾರ್ ಸೈಕಲ್ ಪತ್ತೆ\nಮಾಡಿಕೊಡಲು ಕೋರಿದ ಮೇರೆಗೆ ಪ್ರಕರಣ ದಾಖಲು ಮಾಡಿದೆ."
+      },
+      {
+        "fir_id": "Ballari_APMCYardPS0003/2021",
+        "row": 1394,
+        "similarity": 0.9186,
+        "sections": [
+          "379"
+        ],
+        "district": "Ballari",
+        "police_station": "APMC Yard PS",
+        "date": "17/01/2021",
+        "acts_and_sections": "[Indian Penal Code, 1860:{379}]",
+        "text": "ದಿನಾಂಕ; 17-01-2021 ರಂದು ಬೆಳೆಗ್ಗೆ 10-30 ಗಂಟೆಗೆ ಶ್ರೀ. ಹೊನ್ನೂರ್ ಸಾಬ್, ವಾಸ: WM OT HTS ಠಾಣೆಗೆ ಬಂದು ದೂರು ನೀಡಿದ್ದು\nಸಾರಾಂಶ: ದಿನಾಂಕ: 21-12-2020 ರಂದು ರಾತ್ರಿ 11-00 ಗಂಟೆಯಿಂದ ದಿನಾಂಕ: 22-12-2020 ರಂದು ಬೆಳಗಿನ ಜಾವ 5-00 ಗಂಟೆ\nಮದ್ಯಾವಧಿಯಲ್ಲಿ ಇಂದಿರನಗರಲ್ಲಿರುವ ತನ್ನ ಮನೆಯ ಮುಂದುಗಡೆ ನಿಲ್ಲಿಸಿದ್ದ ತನ್ನ ರೂ: 50,000/- ಬೆಲೆಯ ಮೋಟಾರ್ ಸೈಕಲ್ ನಂ:\nಕೆಎ:34/ಇಎಂ/5245 ರನ್ನು ಯಾರೋ ಕಳ್ಳರು ಕಳವು ಮಾಡಿಕೊಂಡು ಹೋಗಿರುತ್ತಾರೆಂದು ಕಳ್ಳರನ್ನು ಪತ್ತೆ ಮಾಡಿ ಕಾನೂನು ಕ್ರಮ ಜರುಗಿಸಲು\nಮತ್ತು ತನ್ನ ಮೋಟಾರ್ ಸೈಕಲ್ ಪತ್ತೆ ಮಾಡಿಕೊಡಲು ಕೋರಿದ ಮೇರೆಗೆ ಪ್ರಕರಣ ದಾಖಲು ಮಾಡಿದೆ."
+      },
+      {
+        "fir_id": "BengaluruDist_JiganiPS0002/2024",
+        "row": 222,
+        "similarity": 0.9171,
+        "sections": [
+          "379"
+        ],
+        "district": "Bengaluru Dist",
+        "police_station": "Jigani PS",
+        "date": "03/01/2024",
+        "acts_and_sections": "[Indian Penal Code, 1860:{379}]",
+        "text": "ದಿನಾಂಕ;-03/01/2024 ರಂದು ಸಂಜೆ 04-15 ಗಂಟೆಗೆ ಪಿರ್ಯಾದಿ ಶ್ರೀ ಸಂತೋಷ್ ಕುಮಾರ್ ರವರು ಠಾಣೆಗೆ ಹಾಜರಾಗಿ ನೀಡಿದ ದೂರಿನ\nಸಾರಾಂಶವೇನೆಂದರೆ ತಾನು ಈ ಮೇಲ್ಕಂಡ ವಿಳಾಸದಲ್ಲಿ ವಾಸವಾಗಿದ್ದು ಖಾಸಗಿ ಕಂಪನಿಯಲ್ಲಿ ಕೆಲಸ ಮಾಡಿಕೊಂಡಿದ್ದು ನಾನು ಕೆಲಸಕ್ಕೆ\nಹೋಗಲು ನನ್ನ ದ್ವಿಚಕ್ರ ವಾಹನವನ್ನು ಬಳಸುತ್ತಿದ್ದು ಕೆಲಸ ಮುಗಿಸಿ ಮನೆಗೆ ಹೋಗಿ ಮನೆಯ ಮುಂದೆ ಪಾರ್ಕಿಂಗ್ ನಲ್ಲಿ\nದಿನಾಂಕ;-02/01/2024 ರಂದು ನನ್ನ ಬಾಬು ಕೆಎ-51-ಹೆಚ್ ಆರ್-5576 ಕೆಟಿಎಂ ಗಾಡಿಯನ್ನು ಸಂಜೆ ಸುಮಾರು 06-00 ಗಂಟೆಯಲ್ಲಿ ನನ್ನ\nಮನೆಯ ಪಾರ್ಕಿಂಗ್ ನಲ್ಲಿ ನಿಲ್ಲಿಸಿ ಮನೆಗೆ ವಿಶ್ರಾಂತಿಗೆ ಹೋಗಿ ನಂತರ ಮಾರನೇ ದಿನ ಕೆಲಸಕ್ಕೆ ಹೋಗಲು ಬೆಳಿಗ್ಗೆ ಸುಮಾರು 05-30 ಗಂಟೆಯಲ್ಲಿ\nಬಂದು ನಾನು ನಿಲ್ಲಿಸಿದ ನನ್ನ ಮೋಟಾರ್ ಸೈಕಲ್ ಸ್ಥಳದಲ್ಲಿ ಇರಲಿಲ್ಲ ಕೂಡಲೇ ಅಕ್ಕ-ಪಕ್ಕ ಹುಡುಕಿದರು …"
+      }
+    ],
+    "weighted_sections": [
+      {
+        "section": "379",
+        "count": 5,
+        "weight": 1.0,
+        "from_firs": [
+          "BengaluruDist_HosakotePS0003/2026",
+          "BengaluruDist_AnugondanahalliPS0002/2024",
+          "Ballari_APMCYardPS0011/2021",
+          "Ballari_APMCYardPS0003/2021",
+          "BengaluruDist_JiganiPS0002/2024",
+          "query FIR"
+        ]
+      }
+    ],
+    "cases": [
+      {
+        "rank": 1,
+        "doc_id": "train_1091",
+        "title": "The Case Of The Prosecution Is That v. Unknown, 2020",
+        "kind": "judgment",
+        "score": 0.918,
+        "semantic_similarity": 0.8253,
+        "section_coverage": 1.0,
+        "matched_sections": [
+          "379"
+        ],
+        "matched_provisions": [],
+        "candidate_source": "facts",
+        "retrieval_mode": "legacy",
+        "sections": [
+          "100",
+          "165",
+          "207",
+          "27",
+          "379",
+          "411"
+        ],
+        "acts": [
+          "CrPC",
+          "Evidence Act",
+          "IPC"
+        ],
+        "excerpt": "1. The case of the prosecution is that on 06.05.1999, the accused got recovered one Hero Honda motorcycle bearing no. DL 2SK 7068 from the street in front of his house no. T-541, Baljeet Nagar, Delhi, belonging to the complainant [ENTITY] of which the accused received and retained knowingly and having reason to believe that the said motorcycle was stolen one.\n\n2. After investigation, charge-sheet was filed against the accused. The copies of charge-sheet were supplied to the accused in compliance of [SECTION] [ACT] Thereafter, charge was framed against the accused under [SECTION] of the [ACT] (for short '[ACT]') to which he pleaded not guilty and claimed trial. …",
+        "facts": "1. The case of the prosecution is that on 06.05.1999, the accused got recovered one Hero Honda motorcycle bearing no. DL 2SK 7068 from the street in front of his house no. T-541, Baljeet Nagar, Delhi, belonging to the complainant [ENTITY] of which the accused received and retained knowingly and having reason to believe that the said motorcycle was stolen one.\n\n2. After investigation, charge-sheet was filed against the accused. The copies of charge-sheet were supplied to the accused in compliance of [SECTION] [ACT] Thereafter, charge was framed against the accused under [SECTION] of the [ACT] (for short '[ACT]') to which he pleaded not guilty and claimed trial. …"
+      },
+      {
+        "rank": 2,
+        "doc_id": "train_1977",
+        "title": "Fir No. 10505/16 State v. Mohd. Musa 1/31, 2020",
+        "kind": "judgment",
+        "score": 0.6577,
+        "semantic_similarity": 0.8102,
+        "section_coverage": 1.0,
+        "matched_sections": [
+          "379"
+        ],
+        "matched_provisions": [],
+        "candidate_source": "facts",
+        "retrieval_mode": "legacy",
+        "sections": [
+          "162",
+          "207",
+          "27",
+          "300",
+          "313",
+          "379",
+          "411",
+          "8"
+        ],
+        "acts": [
+          "CrPC",
+          "Evidence Act",
+          "IPC"
+        ],
+        "excerpt": "1. Prosecution case: It is the case of the prosecution that on 07.04.2016, one [ENTITY] lodged an online FIR No. 10505/16 u/[SECTION] [ACT] regarding theft of his Motorcycle bearing No. DL-5S-AK-3375. On 14/4/16, Special Staff, North East apprehended accused with stolen vehicles and lodged a DD No. 70B with concerned PS regarding recovery of [ENTITY] of above said Motorcycle bearing No. 11969 recovered from the premises of the accused.\n\n[CASE NUMBER] [ENTITY]Vs.[ENTITY] 1/31 Accused was arrested in Kalandra Proceedings and sent to J/C and arrested in this case from the concerned court where he was produced on production warrant with the allegation that he had been dealing with in the stolen property habitually and a number of cases had been lodged against him. …",
+        "facts": "1. Prosecution case: It is the case of the prosecution that on 07.04.2016, one [ENTITY] lodged an online FIR No. 10505/16 u/[SECTION] [ACT] regarding theft of his Motorcycle bearing No. DL-5S-AK-3375. On 14/4/16, Special Staff, North East apprehended accused with stolen vehicles and lodged a DD No. 70B with concerned PS regarding recovery of [ENTITY] of above said Motorcycle bearing No. 11969 recovered from the premises of the accused.\n\n[CASE NUMBER] [ENTITY]Vs.[ENTITY] 1/31 Accused was arrested in Kalandra Proceedings and sent to J/C and arrested in this case from the concerned court where he was produced on production warrant with the allegation that he had been dealing with in the stolen property habitually and a number of cases had been lodged against him. …"
+      },
+      {
+        "rank": 3,
+        "doc_id": "train_1227",
+        "title": "Lalaram S/O Prabhatilal B/C Meena v. State Of Rajasthan, 2020",
+        "kind": "judgment",
+        "score": 0.6016,
+        "semantic_similarity": 0.8069,
+        "section_coverage": 1.0,
+        "matched_sections": [
+          "379"
+        ],
+        "matched_provisions": [],
+        "candidate_source": "facts",
+        "retrieval_mode": "legacy",
+        "sections": [
+          "379"
+        ],
+        "acts": [
+          "IPC"
+        ],
+        "excerpt": "The learned counsel for the petitioner has submitted that in bunch of petitions, lead case being [CASE NUMBER], titled as [PRECEDENT], a Division Bench of this Court on 06.04.2018, has held that if a vehicle has been seized under the [ACT] (for short 'MMDR Act'), for 72 hours competent Officer can retain the vehicle and thereafter, he is mandatorily required to report the matter to his superior officer as also to the Magistrate having jurisdiction.\n\nThe learned counsel for the petitioner has submitted that Division Bench has held as under:-\n\n\"In view of the above discussion, the referred questions are answered in the terms that once the Officer of the Mining Department, who seized the vehicle, has reported such seizure to his Superior Officer and to the Magistrate having jurisdiction, he shall cease to have the power to release the vehicle, and in that event, the Magistrate having jurisdiction would be empowered to release such vehicle, with or without the condition of deposit of compounding fee.\" …",
+        "facts": "The learned counsel for the petitioner has submitted that in bunch of petitions, lead case being [CASE NUMBER], titled as [PRECEDENT], a Division Bench of this Court on 06.04.2018, has held that if a vehicle has been seized under the [ACT] (for short 'MMDR Act'), for 72 hours competent Officer can retain the vehicle and thereafter, he is mandatorily required to report the matter to his superior officer as also to the Magistrate having jurisdiction.\n\nThe learned counsel for the petitioner has submitted that Division Bench has held as under:-\n\n\"In view of the above discussion, the referred questions are answered in the terms that once the Officer of the Mining Department, who seized the vehicle, has reported such seizure to his Superior Officer and to the Magistrate having jurisdiction, he shall cease to have the power to release the vehicle, and in that event, the Magistrate having jurisdiction would be empowered to release such vehicle, with or without the condition of deposit of compounding fee.\" …"
+      },
+      {
+        "rank": 4,
+        "doc_id": "train_1834",
+        "title": ") The Forged Number Plate Was Not v. State Of Maharashtra Reported Air, 2020",
+        "kind": "judgment",
+        "score": 0.6,
+        "semantic_similarity": 0.83,
+        "section_coverage": 0.0,
+        "matched_sections": [],
+        "matched_provisions": [],
+        "candidate_source": "facts",
+        "retrieval_mode": "legacy",
+        "sections": [
+          "100",
+          "411"
+        ],
+        "acts": [
+          "CrPC",
+          "IPC"
+        ],
+        "excerpt": "ii) Arguments were heard on charge. Prima facie charge u/[SECTION] [ACT] was framed against the accused on 16.09.2003 to which accused pleaded not guilty and claimed trial.\n\niii) To prove its case the prosecution has examined eight witnesses namely as under :-\n\n(1) [ENTITY], (2) Ct. [ENTITY], (3) Ct. [ENTITY], (4) [ENTITY], (5) Ct. [ENTITY], (6) Ct. [ENTITY], (7) [ENTITY] and (8) SI [ENTITY].\n\n(1) PW1 [ENTITY] was duty office who proved the FIR.\n\nAccused did not prefer to cross examine the witness.\n\n(2) PW2 Ct. [ENTITY] stated before the court that on 15.06.2003 at about 9.30 pm he along with Ct. [ENTITY], Ct.[ENTITY] and [ENTITY] were on duty at MV Raod near railway bridge and were checking the vehicles. …",
+        "facts": "ii) Arguments were heard on charge. Prima facie charge u/[SECTION] [ACT] was framed against the accused on 16.09.2003 to which accused pleaded not guilty and claimed trial.\n\niii) To prove its case the prosecution has examined eight witnesses namely as under :-\n\n(1) [ENTITY], (2) Ct. [ENTITY], (3) Ct. [ENTITY], (4) [ENTITY], (5) Ct. [ENTITY], (6) Ct. [ENTITY], (7) [ENTITY] and (8) SI [ENTITY].\n\n(1) PW1 [ENTITY] was duty office who proved the FIR.\n\nAccused did not prefer to cross examine the witness.\n\n(2) PW2 Ct. [ENTITY] stated before the court that on 15.06.2003 at about 9.30 pm he along with Ct. [ENTITY], Ct.[ENTITY] and [ENTITY] were on duty at MV Raod near railway bridge and were checking the vehicles. …"
+      },
+      {
+        "rank": 5,
+        "doc_id": "train_348",
+        "title": "State v. Devinder @ Dev, 2020",
+        "kind": "judgment",
+        "score": 0.5389,
+        "semantic_similarity": 0.8033,
+        "section_coverage": 1.0,
+        "matched_sections": [
+          "379"
+        ],
+        "matched_provisions": [],
+        "candidate_source": "facts",
+        "retrieval_mode": "legacy",
+        "sections": [
+          "207",
+          "379",
+          "411"
+        ],
+        "acts": [
+          "CrPC",
+          "IPC"
+        ],
+        "excerpt": "1. The story of the prosecution is that on 24.01.2007 at about 03.30 PM at platform No. 12 within the jurisdiction of PS RMD accused [ENTITY] committed the theft of a blue colour hand bag containing pistol and cash belongs to the complainant Sh. [ENTITY] without his consent and on 20.10.2007 at Kela Ghat Road within the area of PS Kashmere Gate. He was found in possession of aforesaid pistol belonging to the complainant which he dishonestly received or retained knowing or having reason to believe that the same is stolen property and thereby committed offence punishable under [SECTION] [ACT].\n\n2. On the basis of a complaint, present FIR was registered. …",
+        "facts": "1. The story of the prosecution is that on 24.01.2007 at about 03.30 PM at platform No. 12 within the jurisdiction of PS RMD accused [ENTITY] committed the theft of a blue colour hand bag containing pistol and cash belongs to the complainant Sh. [ENTITY] without his consent and on 20.10.2007 at Kela Ghat Road within the area of PS Kashmere Gate. He was found in possession of aforesaid pistol belonging to the complainant which he dishonestly received or retained knowing or having reason to believe that the same is stolen property and thereby committed offence punishable under [SECTION] [ACT].\n\n2. On the basis of a complaint, present FIR was registered. …"
+      }
+    ],
+    "config": {
+      "fir_k": 5,
+      "case_k": 5,
+      "alpha": 0.6,
+      "model": "intfloat/multilingual-e5-large",
+      "device": "cpu",
+      "retrieval_mode": "legacy",
+      "section_floor": 0.4,
+      "drafting_model": null,
+      "draft_mode": "facts_only",
+      "draft_prompt_version": "facts-only-v2"
+    }
+  }
+}

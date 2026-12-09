@@ -1,0 +1,199 @@
+candidate_id,RELEVANCE_GRADE,flags,title_as_printed,rationale
+Q01-C01,1,,"Umesh Sharma v. State, 2020","DV Act matter before HC, but on a residence/alternative-accommodation order, not quashing of DV proceedings"
+Q01-C02,0,METADATA_ERROR,"Municipal Corporation Of Delhi v. Purshotam Dass Jhunjunwala, 2019",Food-adulteration complaint against company officers; unrelated (1983 SC judgment shown as 2019)
+Q01-C03,0,,"Muhammed Shaffeek v. Hussain, 2020",Quashing abduction/sexual-offence case after marriage of parties; unrelated to DV Act
+Q01-C04,2,,"Mr. Miraj Mehta v. Mrs. Nidhi Shah, 2020",Husband and in-laws seek quashing of DV Act application (jurisdiction; ingredients not made out against in-laws); close analogue from another HC
+Q01-C05,1,,"Neeraj Verma & Ors v. State Of Punjab & Anr, 2020",498A FIR quashed on compromise; matrimonial quashing but different statute and ground
+Q01-C06,0,METADATA_ERROR,"D. Vinod Shivappa v. Nanda Belliappa, 2020",NI Act s.138 notice service; unrelated (2006 SC judgment shown as 2020)
+Q01-C07,3,,"Roop Lal & Ors v. Manpreet Kaur, 2020",Batch decision on the many s.482 petitions challenging DV Act processes; squarely on HC interference with DV proceedings
+Q01-C08,0,,"Tansukhlal Maneklal Chheda v. State Of Gujarat, 2020",Quashing of cheating/forgery private complaint; unrelated
+Q01-C09,0,,"Prashant Kumar Singh v. State, 2020",Bail in rape/dowry FIR; unrelated
+Q01-C10,0,THIN_EXCERPT;ANON_LEAK,"Saju v. State Of Kerala, 2020",Cause title only; no legal issue visible; party names and addresses unredacted
+Q01-C11,0,,"Mandip v. Deepak, 2020",s.482 against dismissal of revision for non-prosecution; unrelated
+Q01-C12,0,,"Moosa v. Sub Inspector Of Police, 2020",Quashing against absconding accused after co-accused acquitted; unrelated
+Q01-C13,0,,"Manish Mahor v. The State Of Madhya Pradesh Thr, 2020",Plea for direction to police to arrest/file charge-sheet; unrelated
+Q01-C14,1,,"Nitin Shivhare v. Smt. Anjali Shivhare, 2020","Maintenance revision (s.125) arising from dowry-harassment marriage; same court, different proceeding"
+Q01-C15,0,THIN_EXCERPT;METADATA_ERROR;ANON_LEAK,"Wp.No. 5201 Of 2018 v. By Advs.Sri.P, 2018",Writ about temple-committee audit complaint; cause title only; title parsed from counsel line
+Q01-C16,0,,(untitled),Quashing employee-fraud prosecution on settlement; unrelated
+Q01-C17,2,,"Shri Amit Sundra S/O Shri Satish v. Ms. Sheetal Khanna W/O Shri Amit, 2020",HC challenge (Art. 227 with s.482 application) to Magistrate's interim DV Act order; on HC's route against DV proceedings
+Q01-C18,1,,"Shallu Mehta & Another v. State Of Punjab, 2020","498A FIR quashed on compromise; matrimonial quashing, different statute"
+Q01-C19,1,,"Subash Sharma v. State Of Punjab, 2020",s.482 vs revision as alternative remedy against summoning; tangential to maintainability point
+Q01-C20,1,,"Abdul Salam Gohar & Others v. State Of Uttarakhand & Others, 2020","498A/494 compounding on compromise; matrimonial quashing, different statute"
+Q01-C21,1,STATUTE_TEXT,(untitled),Text of s.12 DV Act (provision under which query proceedings are pending); not a judgment
+Q01-C22,1,THIN_EXCERPT;METADATA_ERROR,"Amar Nath & Others v. State Of Haryana & Others, 2019",Interlocutory orders and s.397(2)/s.482 interplay; tangential (1977 SC judgment shown as 2019)
+Q02-C01,1,,"Shri Surender Kumar Yadav v. Shri Dinesh Paswan, 2020","MACT injury award (motorcyclist, fractures); same claim type, non-precedential"
+Q02-C02,1,,"Dheeraj v. Rajeev Kapoor, 2020","MACT injury award (pillion rider); same claim type, non-precedential"
+Q02-C03,2,,"Chandan Prakash & Anr v. Vidya Devi & Ors, 2020",Delhi HC appeal on proof of negligence in s.166 claim (death case); negligence is contested in query
+Q02-C04,1,,"Shri Tarun Bhardwaj v. M/S. Icici Lombard General, 2020","MACT injury award (motorcyclist, fracture); same claim type"
+Q02-C05,1,,"Sh. Rajesh Kumar v. Sh. Santosh Kumar, 2020",MACT death award; pedestrian crossing road with contributory-negligence plea
+Q02-C06,1,METADATA_ERROR,") Brijesh Kumar Srivastva v. ) Sh. Naresh Kumar, 2020","MACT injury award (motorcyclist, lost work); malformed title"
+Q02-C07,2,,"Vikram Singh @ Leelu & Anr v. Reliance General Insurance, 2020",HC appeals on enhancement of injury compensation and insurer recovery rights
+Q02-C08,2,,"Prem Nath v. Manish Goyal & Ors, 2020","Pedestrian, grievous injury, Rs 5 lakh claim, driver disputes negligence; close analogue"
+Q02-C09,1,METADATA_ERROR,") Ashwini @ Sonu v. ) Shri Sher Singh, 2020",MACT injury award (pillion rider); malformed title
+Q02-C10,1,,"Sh. Satish Kumar @ Sanky v. Ram Charan Singh, 2020","MACT DAR injury award (pillion rider, femur fractures)"
+Q02-C11,0,,"Smt. Radha Nigam v. Sh. Manas Bansal, 2020",Death claim turning on third-party status of owner's relative; different issue
+Q02-C12,2,,"Shashi Bhushan Kumar v. Rajesh Kumar, 2020","Pedestrian hit, tibia nailing, lost job, treatment costs; close analogue"
+Q02-C13,1,THIN_EXCERPT;METADATA_ERROR,"At Present v. Shri Devender Singh Rawat, 2020","One-line MACT excerpt, likely a death claim; title parsed from body text"
+Q02-C14,2,METADATA_ERROR,"Also At v. Mohd. Noor Islam, 2020","Pedestrian hit, grievous injuries, salaried claimant; close analogue; title parsed from body text"
+Q02-C15,1,,"Shri Neeraj Sehrawat v. Shri Santosh Kumar, 2020","MACT injury award (motorcyclists), negligence denied"
+Q02-C16,1,THIN_EXCERPT,"Smt. Shakuntala Devi v. Sh. Indervesh, 2020",Consolidated death and injury award
+Q02-C17,1,,"Shri Prabhu Yadav v. Shri Sunny Symon @ Anthony @ Rahul, 2020","MACT DAR, simple injury to policeman; insurer's licence/drunk-driving defence"
+Q03-C01,1,,"Parmanand Dayaldas Khatri & 9 v. State Of Gujarat & 2, 2020","498A FIR against in-laws quashed on merits/territorial grounds, not settlement"
+Q03-C02,0,,"Krishnanand Trivedi v. State Of Chhattisgarh 102, 2020",Framing of charge in 409/420/467 case; unrelated
+Q03-C03,2,,"Smt. Nazimunnisa v. State By Vijayanagar Police, 2020","Complainant-wife seeks quashing of 498A/DP Act case as unwilling to prosecute; same issue, other HC"
+Q03-C04,2,THIN_EXCERPT;PROVISIONAL;ANON_LEAK;METADATA_ERROR,"Cc. No.748/2013 Of Judicial First v. Hemanth Jayadevan, 2013",Crl.MC in 498A/DP Act case with complainant's affidavit annexed; appears to be settlement quashing - verify on full text
+Q03-C05,2,,"Urmila v. The State Of Madhya Pradesh, 2020","MP HC quashing 498A/494/DP Act FIR on verified compromise; same issue, same court (routine order)"
+Q03-C06,1,,"Rajendra Karotia & Ors v. Shokin Khan @ Shokat & Ors, 2020","Compromise quashing of s.308 FIR; same doctrine, non-matrimonial offence"
+Q03-C07,0,,"Manish Mahor v. The State Of Madhya Pradesh Thr, 2020",Plea for direction to police to arrest; unrelated
+Q03-C08,0,,"Smt.Anju Kurre v. Ramkumar & Others, 2020",MACT appeal; unrelated
+Q03-C09,0,,"State Of Himachal Pradesh v. Naresh Kumar, 2020",NDPS acquittal appeal; unrelated
+Q03-C10,0,,"Bahatar Budha Magar v. State Of H.P, 2020",NDPS conviction appeal; unrelated
+Q03-C11,2,,"Mahendra Singh & Another v. State Of Uttarakhand & Another, 2020",Quashing 498A/DP Act proceedings on joint compounding application; same issue
+Q03-C12,1,,"Rinku v. The State Of Madhya Pradesh Thr, 2020",MP HC compromise quashing of 452/323/506 (non-matrimonial); lists controlling SC/MP authorities
+Q03-C13,0,METADATA_ERROR,"State Of Gujarat v. Unknown, 2020",Anticipatory bail (immoral traffic); unrelated; respondent parsed as 'Unknown'
+Q03-C14,0,,(untitled),s.319 impleadment in cooperative-society misappropriation; unrelated
+Q03-C15,2,,"Harish Kathuria & Ors v. State Of Haryana & Anr, 2020",Quashing 498A FIR on compromise after mutual-consent divorce; same issue
+Q03-C16,0,,"M/S Goyal Mg. Gases Pvt. Ltd v. M/S Ind Synergy Ltd. 49, 2020",Company winding-up petition; unrelated
+Q03-C17,1,,"Gurmej Singh & Others v. Santokh Singh, 2020",Quashing retaliatory complaint within a matrimonial dispute; not settlement
+Q03-C18,0,,"Manish Bansal v. State Of Haryana, 2020",Medical-negligence s.304A quashing; unrelated
+Q03-C19,0,,"Manu Gunu @ Itwari Bhaina v. State Of Chhattisgarh, 2020",Murder conviction appeal; unrelated
+Q03-C20,2,,"Salma Begum & Ors v. The State, 2020",Quashing 498A/307 FIR on MOU in matrimonial dispute; same issue
+Q04-C01,1,,"Cc No. 140/19, State v. Hc Om Prakash & Another, 2020",PC Act trial (police bribery); sanction may arise at trial but not visible
+Q04-C02,0,,"Uma Shankar Singh v. Central Coalfields Limited, 2020",Departmental proceedings pending criminal case; different issue
+Q04-C03,0,METADATA_ERROR,"Mr.Sunil Kumar Roy Son Of Late v. Mr.Anil Kumar (Driver Of Car, 2020",MACT death claim; unrelated
+Q04-C04,0,,"Balubhai Ravjibhai Ahir v. State Of Gujarat, 2020",Anticipatory bail in SC/ST Act land dispute; unrelated
+Q04-C05,1,METADATA_ERROR,"R.S. Nayak v. A.R. Antulay & Anr, 2019","Excerpt concerns framing of charges and PC Act presumption, not sanction competence (1986 SC shown as 2019)"
+Q04-C06,0,,"Manish Bansal v. State Of Haryana, 2020",Medical-negligence s.304A quashing; unrelated
+Q04-C07,3,,"Special Police Establishment v. The State Of M.P. & Ors, 2020","Challenge to refusal of sanction by Additional Secretary, MP Law Department in Lokayukt case; same authority and procedure in issue"
+Q04-C08,0,,"The State Of Tripura v. Shri. Ram Sankar Shaw, 2020",Rape acquittal appeal; unrelated
+Q04-C09,1,,"Dharamvir Bhadoria v. Union Of India Through Sp-Cbi, 2020",Challenge to cognizance in PC Act case; sanction point not visible
+Q04-C10,0,,"Krishnanand Trivedi v. State Of Chhattisgarh 102, 2020",Framing of charge in 409/420/467 case; unrelated
+Q04-C11,1,,"Manoj Kumar Gupta v. State Of Rajasthan Through P.P, 2020",Quashing PC Act FIR against Sub-Registrar on merits; not sanction
+Q04-C12,0,,"Navinder Kumar Sharma v. C B I, 2020",Suspension of sentence pending PC Act appeal; unrelated question
+Q04-C13,0,,"Sita Ram Verma v. State, 2020",Service-law penalty; unrelated
+Q04-C14,0,,"Sri Jitendra Debbarma v. Sri Jitendra Debnath, 2020",MACT appeal; unrelated
+Q04-C15,0,,"M/S Goyal Mg. Gases Pvt. Ltd v. M/S Ind Synergy Ltd. 49, 2020",Company winding-up petition; unrelated
+Q04-C16,3,,"State Of M.P v. Virendra Kumar Tripathi, 2020",SC; Lokayukt DA case where sanction by MP Law Department challenged for not consulting parent department; directly on validity of sanction under same state procedure
+Q04-C17,1,,"State v. Jai Bhagwan Vashist, 2020",PC Act trap trial; s.19 sanction listed but not visible in excerpt
+Q04-C18,0,,"Sheesh Pal v. State, 2020",Rape-murder appeal; unrelated
+Q04-C19,0,,"Akshit Sachdeva & Ors v. State Of Haryana & Anr, 2020",Compromise quashing of assault FIR; unrelated
+Q04-C20,0,METADATA_ERROR,"The State v. Captain Jagjit Singh, 2019",Official Secrets Act bail; unrelated (1961 SC shown as 2019)
+Q05-C01,0,,"Rabindra Mahto & Anr v. State Of Jharkhand [Alongwith, 2020",Group-murder appeal; no juvenility issue visible
+Q05-C02,1,,"Dal Chand v. State, 2019",Murder retrial; appellant just over 17 at offence - juvenility may feature but not visible
+Q05-C03,0,METADATA_ERROR,"M. S. Sheriff v. The State Of Madras & Others, 2019",Appeal re perjury complaint (IPC s.193); section-number collision with CrPC s.193 (1954 SC shown as 2019)
+Q05-C04,0,,"Sundar Lal & Ors v. State Of U.P, 2019",Group-murder appeal; unrelated
+Q05-C05,0,STATUTE_TEXT,(untitled),IPC s.209 (false claim in court); collision with CrPC s.209
+Q05-C06,0,,"Amirul Hasan & Ors v. State Of U.P, 2020",Appeal against hurt conviction; unrelated
+Q05-C07,0,,"Hs Bedi v. National Highway Authority Of, 2020",Frivolous litigation / IPC s.209; collision with CrPC s.209
+Q05-C08,0,,"State Of Haryana v. Subhash & Ors, 2020",Dowry-death acquittal appeal; unrelated
+Q05-C09,0,STATUTE_TEXT,(untitled),IPC s.193 (false evidence); collision with CrPC s.193
+Q05-C10,1,STATUTE_TEXT,(untitled),"CrPC s.193 (Sessions Court takes cognizance only on committal); right statute, tangential"
+Q05-C11,0,STATUTE_TEXT,(untitled),NDPS s.2 definitions; collision on 's.2'
+Q05-C12,0,,"Shribai v. State Of M.P, 2020",Murder appeal; unrelated
+Q05-C13,0,,"Lalman Shivnath & Anr v. State Of Madhya Pradesh, 2019",Murder appeal and sentence enhancement; unrelated
+Q05-C14,0,THIN_EXCERPT,"A.M. Ramadasan v. State Of Kerala, 2020",Forest-department writ appeal; unrelated
+Q05-C15,2,,"Ravinder Kumar @ Ravi v. State, 2020",Appellants tried by Sessions Court seek benefit of juvenile law at appellate stage; same issue under a later statute
+Q05-C16,0,,"Ramesh v. State Of Rajasthan, 2020",Rape-murder appeal; unrelated
+Q05-C17,1,THIN_EXCERPT;METADATA_ERROR,(untitled),"Cause title only (SC, Sessions Court powers on committal under s.193 CrPC); tangential; untitled"
+Q05-C18,0,,"Mohamed Najeeb Hussain v. The State Through, 2020",Murder appeal; unrelated
+Q05-C19,1,,"Joginder Singh & Anr v. State Of Punjab & Anr, 2019","Sessions Court's powers after committal (193/209, summoning); tangential jurisdiction point"
+Q05-C20,0,,"Muhammad Abdul Hadi v. Baldeo Sahai, 2019",Old-Code discharge revision; unrelated
+Q06-C01,0,,"State v. 1. Babloo, Gaurav, 2020",Sentencing/probation after s.308 conviction; different question
+Q06-C02,0,,"Om Prakash & Ors v. State Of U.P, 2020",Murder appeal; unrelated
+Q06-C03,0,METADATA_ERROR,"Mritunjay v. Hari Shankar Dixit, 2020",Family-court custody appeal / delay condonation; metadata lists IPC 201/304B
+Q06-C04,0,METADATA_ERROR,"S.C. No. 91/ v. State Of Punjab, 2020",s.308 trial on merits (Delhi case titled 'State of Punjab'); offence overlap only
+Q06-C05,0,,"Amirul Hasan & Ors v. State Of U.P, 2020",Appeal against hurt conviction; offence overlap only
+Q06-C06,0,,"State v. 1. Mohd. Khan, 2020",s.308 trial on merits; offence overlap only
+Q06-C07,1,,(untitled),"Revision against rejection of discharge; revisional jurisdiction, different stage"
+Q06-C08,0,,"Mohd. Mubarak & Ors v. State & Ors, 2020",Compromise quashing of s.308 FIR; offence overlap only
+Q06-C09,0,STATUTE_TEXT,(untitled),IPC s.308 text; offence is incidental to the revision issue
+Q06-C10,1,,"Mohan Aggarwal v. State Of N.C.T. & Anr, 2020","Sessions revision against order directing FIR registration; revisional, different question"
+Q06-C11,0,,"Rajendra Karotia & Ors v. Shokin Khan @ Shokat & Ors, 2020",Compromise quashing of s.308 FIR; offence overlap only
+Q06-C12,0,,"Movinuddin v. State Of U.P. & Another, 2020",NDPS quashing refused; unrelated
+Q06-C13,0,,"Bhupendra Singh v. State Of U.P. & Anr, 2020",s.482 against summoning in cheating case; unrelated
+Q06-C14,0,,"State v. Himanshu, 2020",s.308 trial on merits; offence overlap only
+Q06-C15,0,,"Dil Bahadur v. State Of U.P, 2020",Murder appeal; unrelated
+Q06-C16,2,,"Suresh v. State Of U.P, 2020",Revision against concurrent conviction in hurt case (same HC); revisional re-appreciation of evidence
+Q06-C17,0,,"Nand Singh & Others v. State Of Punjab & Others, 2020",Compromise quashing of s.308 FIR; offence overlap only
+Q06-C18,0,,(untitled),Quashing after co-accused acquitted (Kerala); unrelated
+Q06-C19,3,,"Km. Phooldali v. State Of U.P. & Another, 2020",Revision by informant against acquittal in same HC; identical statement of revisional scope - would cite
+Q06-C20,0,,"Lokai Chamar v. State Of U.P, 2020",Murder appeal; unrelated
+Q07-C01,1,,"State v. Deepak @ Rajender, 2020","Knife-recovery trial (Delhi); same offence pattern, non-precedential"
+Q07-C02,2,OUTSIDE_KNOWLEDGE;METADATA_ERROR,"Pradeep Narayan Madgonkar Etc v. State Of Maharashtra, 2019","SC TADA/Arms Act appeal, widely cited on scrutiny of police-witness testimony; excerpt shows only the TADA conviction"
+Q07-C03,2,METADATA_ERROR,"3.Title Of The Case: :State v. Sagar @Bhupender, 2020","Knife-recovery trial, acquitted; passers-by declined to join - shares likely decisive issue; malformed title"
+Q07-C04,0,METADATA_ERROR,"1 v. [UNKNOWN], 2020",Attempted robbery with knife; different offence; title parsed as '1 v. [UNKNOWN]'
+Q07-C05,0,THIN_EXCERPT;METADATA_ERROR,"Cra No.168-Sb Of 2003 v. State Of Punjab, 2003",Arson appeal; unrelated
+Q07-C06,1,,"State v. Azad Singh @ Tinda, 2020",Knife-recovery trial; same offence pattern
+Q07-C07,2,METADATA_ERROR,"3.Title Of The Case: :State v. Vijay Kumar, 2020","Knife-recovery trial, acquitted; passers-by declined to join - shares likely decisive issue; malformed title"
+Q07-C08,2,METADATA_ERROR,"State Of Punjab v. Gurnam Singh, 2019",SC upholds acquittal under s.25 on uncorroborated recovery evidence
+Q07-C09,0,THIN_EXCERPT;METADATA_ERROR,"15 v. Unknown, 2020",Robbery trial; unrelated; title parsed as '15 v. Unknown'
+Q07-C10,1,,"State v. Satish, 2020",Knife-recovery trial; same offence pattern
+Q07-C11,1,,"Sahib Singh v. State Of Punjab, 2019",SC TADA/Arms Act; patrol recovery proved by police witnesses; decisive issue not visible
+Q07-C12,0,,"Lalla v. State Of Rajasthan, 2020",Murder appeal; unrelated
+Q07-C13,0,STATUTE_TEXT,(untitled),NDPS s.25; collision with Arms Act s.25
+Q07-C14,0,,"The State v. Mohd Aish-Ur-Rehman S/O, 2020",NDPS/counterfeit-currency sentencing; unrelated
+Q07-C15,0,,"Ratiram v. State Of M.P, 2020",Murder appeal; unrelated
+Q07-C16,0,,"Shribai v. State Of M.P, 2020",Murder appeal; unrelated
+Q07-C17,1,STATUTE_TEXT,(untitled),Arms Act s.25 text (the charged provision); not a judgment
+Q07-C18,0,STATUTE_TEXT,(untitled),Evidence Act s.25; collision with Arms Act s.25
+Q07-C19,0,METADATA_ERROR,"In The Court Of Sh. Vivek Kumar v. [UNKNOWN], 2020",Excise liquor-recovery trial; different statute
+Q07-C20,1,,"State v. Furkan, 2020","Knife-recovery trial, acquitted; reasons not visible"
+Q08-C01,0,THIN_EXCERPT,"Central Bank Of India v. The State, 2020",Cause title of sessions revision; no issue visible
+Q08-C02,0,,"Abhinav Srivastava v. State Of U.P. & 2 Ors, 2020",Routine refusal to quash cheating case; unrelated
+Q08-C03,1,METADATA_ERROR,"Rajendra Singh v. Superintendent Of Taxes & Ors, 2019","Tax statute (Commissioner's suo motu revision); tax law, different question"
+Q08-C04,0,,"Gurdeep Singh & Others v. State Of Punjab & Others, 2020",Compromise quashing of cheating FIR; unrelated
+Q08-C05,0,METADATA_ERROR,"G.D. Gogia v. Pradeep Kumar Chug Cc No.1878/10, 2020",NI Act s.138 trial; unrelated
+Q08-C06,0,THIN_EXCERPT,"Sunil Kapoor & Anr v. State & Anr, 2020",Cause title only; no issue visible
+Q08-C07,0,METADATA_ERROR,"By This Order I Shall Dispose Off v. Arjun Som Dutt, 2020","Summary suit, leave to defend; unrelated"
+Q08-C08,0,,"Poonam Anand Wife Of Inderjit v. The State Of Punjab & Ors, 2020",Fake-cheque bank fraud quashing; unrelated
+Q08-C09,0,,"Mithilesh v. State, 2020",Murder appeal; unrelated
+Q08-C10,0,ENCODING,"Naina Ram v. State, 2020",Murder appeal; Hindi text garbled
+Q08-C11,0,,"Sudhir Kale & Others v. State Of Haryana & Another, 2020",Compromise quashing of cheating FIR; unrelated
+Q08-C12,0,,"Goodwill Foods P. Ltd. & Anr v. The State Nct Of Delhi & Ors, 2020",s.482 against summoning in cheating case; unrelated
+Q08-C13,0,,"T.S. Sawhney v. The State, 2019",Cheating (insurance) complaint; unrelated
+Q08-C14,1,,"Dr. S.P. Kaushal v. Anil Kumar Misra & Anr, 2020",Perjury complaint arising from civil suit; overlaps only with the 193/196 IPC tags
+Q08-C15,0,,"Abhinay Bhardwaj v. State Of U.P. & 2 Others, 2020",Routine refusal to quash NBW; unrelated
+Q08-C16,0,,"Macnels Shipping Madras Ltd v. M/S.Rayalu & Co, 2020",NI Act acquittal appeal; unrelated
+Q08-C17,0,,"Chetan v. Surendra Singh, 2020",MACT appeal; unrelated
+Q08-C18,2,,"Nuchem Ltd. (Formerly Known As v. Deputy Commissioner Of, 2019",Quashing of Income-tax prosecution (ss.276C/277 IT Act); criminal counterpart of the concealment issue
+Q08-C19,1,,"K.T.M.S. Mohd. & Anr v. Union Of India, 2019",SC; perjury prosecution for statements to revenue (FERA) officers; tangential
+Q08-C20,0,THIN_EXCERPT;ANON_LEAK;METADATA_ERROR,"Cc 1096/2015 Of Additional Chief v. Anil T, 2015",Cause title only (cheating case); party names and addresses unredacted
+Q08-C21,0,ENCODING,"Mahendra Kumar Thombare v. Home Department, 2020",Departmental enquiry pending criminal case; Hindi text garbled
+Q09-C01,0,,"Harik Ram @ Harik Lal Netam & Ors v. State Of Chhattisgarh 126, 2020",Dacoity appeal; unrelated
+Q09-C02,0,METADATA_ERROR,"In Brief v. Unknown, 2020",s.304A trial; unrelated; title parsed as 'In Brief v. Unknown'
+Q09-C03,0,,"In Re: State v. Arjun @ Raju, 2020",Theft trial; shares only the query's judgment template
+Q09-C04,0,,"State v. Shakeel, 2020","Knife-recovery acquittal on non-joining of public witnesses; relevant to Q07, not here"
+Q09-C05,0,,"Central Bureau Of Investigation v. Unknown, 2020",DA charge framing (CBI); unrelated
+Q09-C06,0,THIN_EXCERPT,"State v. Amit Etc, 2020",Robbery trial; unrelated
+Q09-C07,0,,"Subhash v. State, 2020",NDPS proclaimed-offender attachment; unrelated
+Q09-C08,1,,"State v. Shiv Prakash @ Shiva & Anr, 2020",Robbery-with-hurt trial; injured complainant's testimony
+Q09-C09,0,,"Ram Bilash Singh & Anr v. State Of Bihar, 2019",Murder appeal; unrelated
+Q09-C10,0,,"Shribai v. State Of M.P, 2020",Murder appeal; unrelated
+Q09-C11,0,,"Mohd Yunush & Anr v. State, 2020",Murder appeal; unrelated
+Q09-C12,0,,"In Re: State v. Madan Singh Etc, 2020",House-trespass theft trial; shares only the query's judgment template
+Q09-C13,0,,"State v. Dabbu, 2020",Knife-recovery trial; unrelated here
+Q09-C14,0,,"The State v. Galtran Singh S/O Sh Bhag Singh, 2020",NDPS trial; unrelated
+Q09-C15,1,,"Kamil v. [UNKNOWN], 2020","Assault trial (sword blows by two brothers, 307/324); injured witness"
+Q09-C16,0,,"In Re: State v. Sukhbir Singh, 2020",s.304A trial; shares only the query's judgment template
+Q09-C17,0,,"State v. Sumit Kumar Mehta, 2020",Arms Act pistol trial; unrelated
+Q09-C18,1,METADATA_ERROR,"S.C. No. 91/ v. State Of Punjab, 2020",s.308 trial with injury evidence; Delhi case titled 'State of Punjab'
+Q09-C19,2,,"State v. Sunil Kumar, 2020",Grievous hurt (325/341) trial; closest analogue
+Q09-C20,0,METADATA_ERROR,"Cooperate With Him Despite Giving v. The, 2020",Excise liquor trial; unrelated; title parsed from body text
+Q09-C21,0,,"State v. 1. Deepak Yadav, 2020",Robbery/firing trial; unrelated
+Q10-C01,2,,"Arun Dev Sharma v. State Of Punjab & Anr, 2020","Quashing 498A/406 FIR on compromise; same issue, other HC"
+Q10-C02,1,,"Satya Pal v. State Of Nct Of Delhi & Anr, 2020",Settlement quashing of s.337 FIR; non-matrimonial
+Q10-C03,1,,"Smt Shushma & Ors v. State & Anr, 2020",Settlement quashing of 354/323/509 FIR; non-matrimonial
+Q10-C04,2,THIN_EXCERPT;PROVISIONAL;ANON_LEAK;METADATA_ERROR,"C.C.No. 407/2014 Of The Judicial v. By Adv. Sri.Babu S. Nair, 2014",Crl.MC in 498A/406 case with divorce agreement annexed; appears to be settlement quashing - verify on full text
+Q10-C05,2,,"Ravi Gupta & Ors v. State & Anr, 2020","Quashing 498A/406 FIR on compromise; same issue, same court"
+Q10-C06,2,,"Sumit Sharma v. State & Anr, 2020","Quashing 498A/406 FIR on settlement during divorce proceedings; same issue, same court"
+Q10-C07,2,,"Neeraj Verma & Ors v. State Of Punjab & Anr, 2020","Quashing 498A/406 FIR on compromise; same issue, other HC"
+Q10-C08,1,,"Raj Kumar & Anr v. State Nct Of Delhi & Anr, 2020",Settlement quashing of property cheating/forgery FIR; non-matrimonial
+Q10-C09,1,,"Shri Parveen Digani & Others v. State Of Haryana & Others, 2020","498A/406 quashing sought on merits (no entrustment; CAW Cell), not settlement"
+Q10-C10,2,,"Tarun Gupta & Ors v. State & Anr, 2020","Quashing 498A/406 FIR on mediation settlement; same issue, same court"
+Q10-C11,2,,"Vishal Kaushik & Ors v. The State, 2020","Quashing 498A/406 FIR on counselling-cell settlement; same issue, same court"
+Q10-C12,2,,"Naveen Kalra & Ors v. State, 2020","Quashing 498A/406/506/509 FIR on compromise; same issue, same court"
+Q10-C13,2,,"Neeraj Sood & Ors v. State Of Delhi & Anr, 2020","Matrimonial settlement quashing including 308/452; same issue, same court"
+Q10-C14,2,,"Shaminder Singh & Anr v. State Of Punjab & Ors, 2020",Quashing 498A/406 FIR on compromise with mutual-consent divorce; same issue
+Q10-C15,1,,"Hawa Singh v. State & Anr, 2020",Settlement quashing of s.354 case involving a child; different category of offence
+Q10-C16,2,,"Dr Rohit Tyagi & Ors v. State, 2020","Quashing 498A/406 FIR on mediation settlement; same issue, same court"
+Q10-C17,1,,"Davinder Bakshi & Ors v. State Nct Of Delhi & Anr, 2020",Commercial MOU settlement quashing of s.406 FIR; non-matrimonial

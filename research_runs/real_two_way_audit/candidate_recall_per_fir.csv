@@ -1,0 +1,61 @@
+fir_code,method,candidate_count,known_relevant_candidate_recall,known_relevant_recall5,known_relevant_recall30,known_relevant_recall50,ungraded_top5,offence_type_by_stated_sections
+F01,legacy,200,0.875,0.25,0.75,0.75,3,Murder / attempt to murder
+F01,hybrid_v2,379,0.875,0.0,0.0,0.0,5,Murder / attempt to murder
+F02,legacy,200,1.0,0.2857142857142857,1.0,1.0,3,Murder / attempt to murder
+F02,hybrid_v2,382,1.0,0.0,0.0,0.0,5,Murder / attempt to murder
+F03,legacy,200,1.0,0.2857142857142857,0.8571428571428571,1.0,3,Murder / attempt to murder
+F03,hybrid_v2,382,1.0,0.0,0.0,0.0,5,Murder / attempt to murder
+F04,legacy,200,0.6,0.0,0.2,0.6,5,Cruelty / dowry
+F04,hybrid_v2,389,0.8,0.0,0.2,0.2,5,Cruelty / dowry
+F05,legacy,200,1.0,0.0,0.8571428571428571,1.0,5,Cruelty / dowry
+F05,hybrid_v2,370,1.0,0.0,0.0,0.0,5,Cruelty / dowry
+F06,legacy,200,0.6666666666666666,0.0,0.3333333333333333,0.5,5,Cruelty / dowry
+F06,hybrid_v2,384,0.6666666666666666,0.0,0.0,0.0,5,Cruelty / dowry
+F07,legacy,200,0.8,0.0,0.6,0.8,5,Sexual offences against women
+F07,hybrid_v2,392,0.8,0.0,0.0,0.0,5,Sexual offences against women
+F08,legacy,200,1.0,0.4,1.0,1.0,3,Sexual offences against women
+F08,hybrid_v2,384,1.0,0.0,0.0,0.0,5,Sexual offences against women
+F09,legacy,200,1.0,0.0,0.5,0.6666666666666666,5,Sexual offences against women
+F09,hybrid_v2,375,1.0,0.0,0.0,0.0,5,Sexual offences against women
+F10,legacy,200,1.0,0.6666666666666666,0.8333333333333334,1.0,1,Cheating / breach of trust
+F10,hybrid_v2,324,1.0,0.0,0.0,0.0,5,Cheating / breach of trust
+F11,legacy,200,1.0,0.625,1.0,1.0,0,Cheating / breach of trust
+F11,hybrid_v2,307,1.0,0.0,0.0,0.0,5,Cheating / breach of trust
+F12,legacy,200,1.0,0.5,1.0,1.0,2,Cheating / breach of trust
+F12,hybrid_v2,382,1.0,0.0,0.5,0.5,4,Cheating / breach of trust
+F13,legacy,200,1.0,0.5,1.0,1.0,1,Cheating / breach of trust
+F13,hybrid_v2,368,1.0,0.0,0.0,0.0,5,Cheating / breach of trust
+F14,legacy,200,1.0,0.8333333333333334,1.0,1.0,0,Theft / house-breaking / robbery
+F14,hybrid_v2,240,1.0,0.0,0.0,0.16666666666666666,5,Theft / house-breaking / robbery
+F15,legacy,200,0.8333333333333334,0.5,0.8333333333333334,0.8333333333333334,1,Theft / house-breaking / robbery
+F15,hybrid_v2,388,0.8333333333333334,0.0,0.0,0.3333333333333333,5,Theft / house-breaking / robbery
+F16,legacy,200,1.0,1.0,1.0,1.0,4,Theft / house-breaking / robbery
+F16,hybrid_v2,319,1.0,0.0,0.0,0.0,5,Theft / house-breaking / robbery
+F17,legacy,200,0.42857142857142855,0.0,0.42857142857142855,0.42857142857142855,5,Theft / house-breaking / robbery
+F17,hybrid_v2,245,0.5714285714285714,0.0,0.14285714285714285,0.42857142857142855,5,Theft / house-breaking / robbery
+F18,legacy,200,0.3333333333333333,0.0,0.3333333333333333,0.3333333333333333,5,Theft / house-breaking / robbery
+F18,hybrid_v2,261,0.3333333333333333,0.0,0.0,0.3333333333333333,5,Theft / house-breaking / robbery
+F19,legacy,200,1.0,0.3333333333333333,1.0,1.0,3,Rioting / unlawful assembly
+F19,hybrid_v2,382,1.0,0.0,0.0,0.0,5,Rioting / unlawful assembly
+F20,legacy,200,1.0,0.0,1.0,1.0,3,Rioting / unlawful assembly
+F20,hybrid_v2,387,1.0,0.0,0.0,0.0,5,Rioting / unlawful assembly
+F21,legacy,200,1.0,0.16666666666666666,0.8333333333333334,1.0,4,Rioting / unlawful assembly
+F21,hybrid_v2,382,1.0,0.0,0.0,0.0,5,Rioting / unlawful assembly
+F22,legacy,200,1.0,0.16666666666666666,1.0,1.0,4,Road accident
+F22,hybrid_v2,235,1.0,0.0,0.0,0.0,5,Road accident
+F23,legacy,200,1.0,0.0,0.6,1.0,5,Road accident
+F23,hybrid_v2,243,1.0,0.0,0.0,0.0,5,Road accident
+F24,legacy,200,1.0,0.4,1.0,1.0,3,Road accident
+F24,hybrid_v2,258,1.0,0.0,0.0,0.0,5,Road accident
+F25,legacy,200,1.0,0.4,1.0,1.0,3,Road accident
+F25,hybrid_v2,374,1.0,0.0,0.0,0.0,5,Road accident
+F26,legacy,200,1.0,0.2,1.0,1.0,4,Road accident
+F26,hybrid_v2,371,1.0,0.0,0.0,0.0,5,Road accident
+F27,legacy,200,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666,5,Hurt / intimidation
+F27,hybrid_v2,383,0.6666666666666666,0.0,0.0,0.0,5,Hurt / intimidation
+F28,legacy,200,1.0,0.0,1.0,1.0,3,Hurt / intimidation
+F28,hybrid_v2,303,1.0,0.0,0.0,0.0,5,Hurt / intimidation
+F29,legacy,200,0.8,0.4,0.8,0.8,3,Hurt / intimidation
+F29,hybrid_v2,383,0.8,0.0,0.0,0.0,5,Hurt / intimidation
+F30,legacy,200,1.0,0.0,1.0,1.0,4,Hurt / intimidation
+F30,hybrid_v2,387,1.0,0.0,0.16666666666666666,0.16666666666666666,5,Hurt / intimidation

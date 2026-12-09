@@ -1,0 +1,66 @@
+{
+  "original_grade_hashes_unchanged": true,
+  "previous_control_reproduced": true,
+  "replicated_datasets": [
+    {
+      "file": "full_fold1_training_5x_private.csv",
+      "replicated_rows": 1430,
+      "original_pairs": 286,
+      "original_firs": 24
+    },
+    {
+      "file": "full_fold2_training_5x_private.csv",
+      "replicated_rows": 1430,
+      "original_pairs": 286,
+      "original_firs": 24
+    },
+    {
+      "file": "full_fold3_training_5x_private.csv",
+      "replicated_rows": 1435,
+      "original_pairs": 287,
+      "original_firs": 24
+    },
+    {
+      "file": "full_fold4_training_5x_private.csv",
+      "replicated_rows": 1440,
+      "original_pairs": 288,
+      "original_firs": 24
+    },
+    {
+      "file": "full_fold5_training_5x_private.csv",
+      "replicated_rows": 1445,
+      "original_pairs": 289,
+      "original_firs": 24
+    },
+    {
+      "file": "masked_fold1_training_5x_private.csv",
+      "replicated_rows": 1305,
+      "original_pairs": 261,
+      "original_firs": 24
+    },
+    {
+      "file": "masked_fold2_training_5x_private.csv",
+      "replicated_rows": 1305,
+      "original_pairs": 261,
+      "original_firs": 24
+    },
+    {
+      "file": "masked_fold3_training_5x_private.csv",
+      "replicated_rows": 1300,
+      "original_pairs": 260,
+      "original_firs": 24
+    },
+    {
+      "file": "masked_fold4_training_5x_private.csv",
+      "replicated_rows": 1305,
+      "original_pairs": 261,
+      "original_firs": 24
+    },
+    {
+      "file": "masked_fold5_training_5x_private.csv",
+      "replicated_rows": 1305,
+      "original_pairs": 261,
+      "original_firs": 24
+    }
+  ]
+}

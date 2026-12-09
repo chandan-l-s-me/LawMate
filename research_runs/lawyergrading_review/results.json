@@ -1,0 +1,274 @@
+{
+  "source": "/Users/chandanls/Documents/Lawyergrading.xlsx",
+  "sha256": "f8faffb7e0ea3183a513a731f9db897f5f7f15c3fa44a8625e0bd7441d562733",
+  "total_pairs": 455,
+  "rating_complete_pairs": 155,
+  "rating_missing_pairs": 300,
+  "complete_firs": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10"
+  ],
+  "rating_distribution": {
+    "0": 21,
+    "1": 73,
+    "2": 54,
+    "3": 7
+  },
+  "old_grade_matches_original_lawyer1": true,
+  "rating_agrees_with_old_grade": 82,
+  "rating_lower_than_old_grade": 57,
+  "rating_higher_than_old_grade": 16,
+  "summary_related_comments": 1,
+  "status": "Column-specific partial single-assessment results; no replacement of original two-lawyer evaluation",
+  "scoring": "Exponential gain, log2 discount, all-method graded union IDCG per complete FIR; new single-rating relevance >=2",
+  "results": [
+    {
+      "assessment": "original_two_lawyer_mean_same_FIRs",
+      "method": "A",
+      "firs": 10,
+      "ndcg5": 0.6692405812491812,
+      "ci95": [
+        0.5548147016910989,
+        0.7765387443980484
+      ],
+      "recall5": 0.36662337662337663,
+      "precision5": 0.76
+    },
+    {
+      "assessment": "original_two_lawyer_mean_same_FIRs",
+      "method": "B",
+      "firs": 10,
+      "ndcg5": 0.47344790452832025,
+      "ci95": [
+        0.36730128427887504,
+        0.5841979604330696
+      ],
+      "recall5": 0.27624819624819624,
+      "precision5": 0.5
+    },
+    {
+      "assessment": "original_two_lawyer_mean_same_FIRs",
+      "method": "D",
+      "firs": 10,
+      "ndcg5": 0.6461752931075637,
+      "ci95": [
+        0.5671044448708621,
+        0.7377013007121098
+      ],
+      "recall5": 0.39776334776334776,
+      "precision5": 0.74
+    },
+    {
+      "assessment": "original_two_lawyer_mean_same_FIRs",
+      "method": "AH",
+      "firs": 10,
+      "ndcg5": 0.43323736427091103,
+      "ci95": [
+        0.26670592988550595,
+        0.5842101675394812
+      ],
+      "recall5": 0.2451803751803752,
+      "precision5": 0.54
+    },
+    {
+      "assessment": "original_two_lawyer_mean_same_FIRs",
+      "method": "BH",
+      "firs": 10,
+      "ndcg5": 0.47344790452832025,
+      "ci95": [
+        0.36730128427887504,
+        0.5841979604330696
+      ],
+      "recall5": 0.27624819624819624,
+      "precision5": 0.5
+    },
+    {
+      "assessment": "original_two_lawyer_mean_same_FIRs",
+      "method": "DH",
+      "firs": 10,
+      "ndcg5": 0.579650435265769,
+      "ci95": [
+        0.49462639120026397,
+        0.674715521243835
+      ],
+      "recall5": 0.3380808080808081,
+      "precision5": 0.66
+    },
+    {
+      "assessment": "supplied_Rating_only",
+      "method": "A",
+      "firs": 10,
+      "ndcg5": 0.623174254951314,
+      "ci95": [
+        0.47722186385898147,
+        0.7575365696107649
+      ],
+      "recall5": 0.3672619047619048,
+      "precision5": 0.52
+    },
+    {
+      "assessment": "supplied_Rating_only",
+      "method": "B",
+      "firs": 10,
+      "ndcg5": 0.40492926834026094,
+      "ci95": [
+        0.28766855869156405,
+        0.528467271757295
+      ],
+      "recall5": 0.18,
+      "precision5": 0.24000000000000002
+    },
+    {
+      "assessment": "supplied_Rating_only",
+      "method": "D",
+      "firs": 10,
+      "ndcg5": 0.5454044696794532,
+      "ci95": [
+        0.44678954435539614,
+        0.6394814406277933
+      ],
+      "recall5": 0.39595238095238094,
+      "precision5": 0.4
+    },
+    {
+      "assessment": "supplied_Rating_only",
+      "method": "AH",
+      "firs": 10,
+      "ndcg5": 0.4398555349685183,
+      "ci95": [
+        0.24570796925005406,
+        0.6225099808036848
+      ],
+      "recall5": 0.3097619047619048,
+      "precision5": 0.42000000000000004
+    },
+    {
+      "assessment": "supplied_Rating_only",
+      "method": "BH",
+      "firs": 10,
+      "ndcg5": 0.40492926834026094,
+      "ci95": [
+        0.28766855869156405,
+        0.528467271757295
+      ],
+      "recall5": 0.18,
+      "precision5": 0.24000000000000002
+    },
+    {
+      "assessment": "supplied_Rating_only",
+      "method": "DH",
+      "firs": 10,
+      "ndcg5": 0.52597764769283,
+      "ci95": [
+        0.4020374630299766,
+        0.6447302565023292
+      ],
+      "recall5": 0.38666666666666666,
+      "precision5": 0.4
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "assessment": "original_two_lawyer_mean_same_FIRs",
+      "comparison": "D - B",
+      "delta": 0.17272738857924355,
+      "ci95": [
+        0.10421197920959965,
+        0.23470478011027154
+      ]
+    },
+    {
+      "assessment": "original_two_lawyer_mean_same_FIRs",
+      "comparison": "D - A",
+      "delta": -0.023065288141617412,
+      "ci95": [
+        -0.16932727855861918,
+        0.14625280331539817
+      ]
+    },
+    {
+      "assessment": "original_two_lawyer_mean_same_FIRs",
+      "comparison": "DH - BH",
+      "delta": 0.1062025307374488,
+      "ci95": [
+        0.028026137130622138,
+        0.17656676971306892
+      ]
+    },
+    {
+      "assessment": "original_two_lawyer_mean_same_FIRs",
+      "comparison": "DH - AH",
+      "delta": 0.146413070994858,
+      "ci95": [
+        -0.01161922727462098,
+        0.31826842026980884
+      ]
+    },
+    {
+      "assessment": "supplied_Rating_only",
+      "comparison": "D - B",
+      "delta": 0.14047520133919222,
+      "ci95": [
+        0.05469701853567857,
+        0.2296361061712793
+      ]
+    },
+    {
+      "assessment": "supplied_Rating_only",
+      "comparison": "D - A",
+      "delta": -0.07776978527186074,
+      "ci95": [
+        -0.278527182989768,
+        0.1360032681037394
+      ]
+    },
+    {
+      "assessment": "supplied_Rating_only",
+      "comparison": "DH - BH",
+      "delta": 0.12104837935256903,
+      "ci95": [
+        0.033210112901065715,
+        0.2137295694221586
+      ]
+    },
+    {
+      "assessment": "supplied_Rating_only",
+      "comparison": "DH - AH",
+      "delta": 0.08612211272431165,
+      "ci95": [
+        -0.15956827905654575,
+        0.322457246629153
+      ]
+    }
+  ],
+  "missing_rating_firs": [
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19",
+    "F20",
+    "F21",
+    "F22",
+    "F23",
+    "F24",
+    "F25",
+    "F26",
+    "F27",
+    "F28",
+    "F29",
+    "F30"
+  ]
+}

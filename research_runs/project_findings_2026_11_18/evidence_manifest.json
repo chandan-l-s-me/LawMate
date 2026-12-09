@@ -1,0 +1,57 @@
+[
+  {
+    "path": "integrated/backend/pipeline.py",
+    "sha256": "c8fd48d6e44e40416a64f318ad1f161bad3ed0c3b4f924e1b8ca2a11364dad17",
+    "bytes": 25844
+  },
+  {
+    "path": "integrated/backend/hybrid_retrieval.py",
+    "sha256": "efe311eccc4abc031a97994e41023118a511e5bfde22e4c70e91823d699b6003",
+    "bytes": 2987
+  },
+  {
+    "path": "integrated/backend/drafting.py",
+    "sha256": "d4941a208d36c503d633d0eefe68ff8a7f425fca1f7588d45a4a7407e43efefe",
+    "bytes": 17901
+  },
+  {
+    "path": "integrated/backend/drafting_model.py",
+    "sha256": "9cd5bf655ac064dc81b9dcf3771a4de4dd0f6095d47ff91a83e8ba23ec829700",
+    "bytes": 13453
+  },
+  {
+    "path": "integrated/backend/draft_api.py",
+    "sha256": "2073fe3fd774ae22a7206ac3a1384927ff5a89249cd455b794402c50eb2fd253",
+    "bytes": 9030
+  },
+  {
+    "path": "integrated/backend/single_source_ranker.py",
+    "sha256": "67b3a0d16e28795e26498eb25ae4000d2b583598456040bc95c95ed14e70ed13",
+    "bytes": 3592
+  },
+  {
+    "path": "integrated/evaluation/train_single_workbook.py",
+    "sha256": "ef6ea0f6c87df086010a1134c851a5ad312c8bf407e994cc170d0f9c58d3de2e",
+    "bytes": 9180
+  },
+  {
+    "path": "integrated/evaluation/single_workbook_evaluation.py",
+    "sha256": "5ed25035baa09b7f7d2b2587e036e9c65643c6dda77f5642cfeed1f603aa4e17",
+    "bytes": 6238
+  },
+  {
+    "path": "research_runs/single_workbook_grade_training/results.json",
+    "sha256": "6b1988274f4103f9106b733284c04b12a89c04772ae179e6227a82b06953ed23",
+    "bytes": 23986
+  },
+  {
+    "path": "research_runs/single_workbook_grade_training/selection.json",
+    "sha256": "f55369d6f699e051807272c5b4a6bc5e8207964977eb5c299753e377b79d0eb9",
+    "bytes": 28485
+  },
+  {
+    "path": "paper/lawmate_ieee.tex",
+    "sha256": "cb5e190aad6ccb253989a51e4967b5208f8c725e37e5e911668f1256bbc94f52",
+    "bytes": 46603
+  }
+]

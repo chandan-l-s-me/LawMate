@@ -1,0 +1,88 @@
+full fold 1 selected extra_trees cross False
+full fold 2 selected random_forest cross True
+full fold 3 selected gradient_boosting cross True
+full fold 4 selected gradient_boosting cross True
+full fold 5 selected gradient_boosting cross True
+masked fold 1 selected random_forest cross False
+masked fold 2 selected gradient_boosting cross True
+masked fold 3 selected logistic_1 cross False
+masked fold 4 selected logistic_0.1 cross True
+masked fold 5 selected random_forest cross False
+[
+  {
+    "condition": "full",
+    "metrics": {
+      "legacy": {
+        "precision5": 0.74,
+        "ndcg5": 0.6483830953659395,
+        "recall5": 0.42487329663800255
+      },
+      "precision_selected": {
+        "precision5": 0.7866666666666667,
+        "ndcg5": 0.7030444450210767,
+        "recall5": 0.4335885628532687
+      }
+    },
+    "paired": {
+      "precision5": {
+        "delta": 0.04666666666666666,
+        "ci95": [
+          -0.07333333333333333,
+          0.16016666666666426
+        ]
+      },
+      "ndcg5": {
+        "delta": 0.05466134965513725,
+        "ci95": [
+          -0.06342574283725722,
+          0.16308023329432683
+        ]
+      },
+      "recall5": {
+        "delta": 0.008715266215266219,
+        "ci95": [
+          -0.09279206904206906,
+          0.10477628390128389
+        ]
+      }
+    }
+  },
+  {
+    "condition": "masked",
+    "metrics": {
+      "legacy": {
+        "precision5": 0.7,
+        "ndcg5": 0.5992018243592694,
+        "recall5": 0.3996869089516148
+      },
+      "precision_selected": {
+        "precision5": 0.7333333333333333,
+        "ndcg5": 0.647423929254903,
+        "recall5": 0.42065168491639077
+      }
+    },
+    "paired": {
+      "precision5": {
+        "delta": 0.03333333333333333,
+        "ci95": [
+          -0.06666666666666664,
+          0.12666666666666665
+        ]
+      },
+      "ndcg5": {
+        "delta": 0.048222104895633736,
+        "ci95": [
+          -0.03965045879928363,
+          0.13911793293649016
+        ]
+      },
+      "recall5": {
+        "delta": 0.020964775964775962,
+        "ci95": [
+          -0.06436939911939912,
+          0.1055155723905724
+        ]
+      }
+    }
+  }
+]

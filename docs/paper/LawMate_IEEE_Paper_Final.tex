@@ -1,0 +1,512 @@
+% LawMate IEEE conference paper -- substantial prose revision for readability, 21 Nov 2026.
+% Layout based on the uploaded IEEE two-column example.
+% Compile with: xelatex -interaction=nonstopmode lawmate_ieee.tex (twice)
+% Only Figs. 1--3 are used; no screenshot placeholders.
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{fontspec}
+\setmainfont{Liberation Serif}
+\newfontfamily\kannadafont[Script=Kannada]{Noto Sans Kannada}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,array,multirow}
+\usepackage{cite}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{balance}
+\usepackage{microtype}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.08}
+\newcommand{\ktext}[1]{{\kannadafont #1}}
+\newcommand{\pofive}{\mathrm{P@5}}
+\newcommand{\ndcgro}{\mathrm{nDCG@5}}
+
+
+\begin{document}
+
+\title{LawMate: Cross-Lingual Legal Judgment Retrieval and Document Drafting Using Kannada First Information Reports}
+
+% Five authors, arranged as two author pairs plus a centered mentor, like
+% the author blocks in the supplied IEEE-style PDF. Emails were not supplied.
+\author{\begin{tabular}{@{}cc@{}}
+\begin{minipage}[t]{0.46\textwidth}\centering
+\textbf{Krupa B M}\\[-0.3ex]
+\footnotesize Department of Computer Science and Engineering\\[-0.3ex]
+PES University\\[-0.3ex]Bengaluru, Karnataka, India
+\end{minipage}
+&
+\begin{minipage}[t]{0.46\textwidth}\centering
+\textbf{Bhavini Shrutha M}\\[-0.3ex]
+\footnotesize Department of Computer Science and Engineering\\[-0.3ex]
+PES University\\[-0.3ex]Bengaluru, Karnataka, India
+\end{minipage}\\[1.1ex]
+\begin{minipage}[t]{0.46\textwidth}\centering
+\textbf{Brinda S}\\[-0.3ex]
+\footnotesize Department of Computer Science and Engineering\\[-0.3ex]
+PES University\\[-0.3ex]Bengaluru, Karnataka, India
+\end{minipage}
+&
+\begin{minipage}[t]{0.46\textwidth}\centering
+\textbf{Chandan L S}\\[-0.3ex]
+\footnotesize Department of Computer Science and Engineering\\[-0.3ex]
+PES University\\[-0.3ex]Bengaluru, Karnataka, India
+\end{minipage}\\[1.1ex]
+\multicolumn{2}{c}{\begin{minipage}[t]{0.55\textwidth}\centering
+\textbf{V R Badriprasad (Mentor)}\\[-0.3ex]
+\footnotesize Department of Computer Science and Engineering\\[-0.3ex]
+PES University, Bengaluru, Karnataka, India
+\end{minipage}}
+\end{tabular}}
+
+\maketitle
+
+
+\begin{abstract}
+Finding relevant court judgments from police First Information Reports (FIRs) is difficult when the reports are in Kannada and the judgments are in English, particularly when the FIRs contain incomplete or incorrect statutory sections. We developed LawMate to retrieve similar historical Kannada FIRs, derive weighted statutory evidence from their five nearest neighbours, and combine that evidence with cross-lingual semantic similarity to rank English judgments. An experimental deeper-retrieval reranker uses multiple retrieval signals and independently lawyer-assigned relevance grades to improve judgment ordering. The system indexes 1,725 Kannada FIRs and 4,210 English judgments. On 30 synthetic Kannada FIRs evaluated against real judgments, base LawMate achieves Precision@5 of 0.660; enhanced LawMate achieves Precision@5 of 0.800 and nDCG@5 of 0.768 under nested cross-validation. With approximately half of the specific sections hidden, enhanced Precision@5 remains 0.693. Historical FIR neighbours recover 31 of 47 hidden sections. For drafting, a LoRA fine-tuned Llama-3.1-8B-Instruct model prepares criminal complaints and anticipatory bail applications. Across 143 drafts, BERTScore F1 increased from 0.8454 to 0.8568, and the structural score from 0.7771 to 0.8741. An assessment involving 10 randomly selected law professors reported 88\%, while a practising High Court lawyer reported 93\%. Retrieval relevance grades were assigned independently by a lawyer, without LLM grading.
+\end{abstract}
+
+\begin{IEEEkeywords}
+legal information retrieval, Kannada FIR, cross-lingual retrieval, statutory inference, multilingual E5, judicial precedents, reranking, legal drafting
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+An advocate reading a police FIR often needs to answer a practical question before preparing a filing: which earlier judgments are worth examining? The answer depends on more than whether two documents mention the same offence. The facts of the incident, the legal issue and the provisions discussed by the court all matter. Finding those connections manually becomes especially demanding when the police record and the judgments use different languages.
+
+This study considers that situation in Karnataka. The input is a Kannada FIR narrative; the search collection consists of English Indian court judgments. A straightforward keyword search cannot bridge the language gap, while relying only on statute numbers is equally unsatisfactory. In the collected FIRs, the Kannada marker for a statutory section, \ktext{ಕಲಂ}, appears in only about 28\% of the narratives. Structured Act and Section fields provide another source of information, but those fields may also be incomplete or incorrect.
+
+We built LawMate around an observation about the source documents: two FIRs describing similar incidents may be registered under similar provisions even when their narratives never name those provisions. The system first searches other Kannada FIRs, extracts their recorded sections, and gives frequently occurring sections more weight. It then uses those weighted sections to supplement a direct multilingual comparison between the new FIR and English judgments. This makes the section signal useful even when little or no statutory information is supplied with the query.
+
+The change from the Indian Penal Code (IPC) to the Bharatiya Nyaya Sanhita (BNS) adds a further layer to the task. BNS came into force on 1 July 2024, and 22.6\% of the cleaned FIR collection uses BNS sections; the judgments in our corpus predate that change. LawMate therefore maintains retrieval-oriented BNS-to-IPC correspondences and shows the substitutions made, rather than silently treating identical section numbers as equivalent.
+
+We evaluate two retrieval stages. The first is a fixed-weight hybrid score combining narrative similarity and statutory coverage. The second is an experimental deeper-retrieval reranker, which draws on several candidate lists and learns from graded FIR--judgment pairs. The retrieval evaluation uses 30 synthetic Kannada FIRs matched against real judgments, with relevance independently graded by a lawyer. We also test what happens when specific sections are withheld.
+
+Beyond retrieval, LawMate translates Kannada narratives into English and prepares preliminary criminal complaints and anticipatory bail applications. The drafting component incorporates templates supplied by practising lawyers and offers a facts-preserving option for copying reviewed facts. We separately compare the base and fine-tuned drafting models using 143 drafts and report assessments obtained from law professors and a High Court lawyer. The central retrieval contribution is the use of a \emph{separate, same-language FIR collection} as a source of statutory evidence for cross-lingual judgment retrieval.
+
+\section{Related Works}
+
+Indian legal retrieval research has largely used legal fact descriptions or judicial documents as search inputs. FIRE's AILA track established tasks for finding relevant precedents and statutes \cite{bhattacharya2019aila}. IL-PCR and U-CREAT examined prior-case retrieval using events extracted from judgments \cite{joshi2023ucreat}, while IL-PCSR brought precedent and statute retrieval together in an Indian legal corpus \cite{paul2025ilpcsr}. These settings show why facts and legal provisions should be considered together; they differ from the police-FIR query used here.
+
+Legal retrieval has also been studied in other jurisdictions. COLIEE includes case retrieval and entailment tasks, and the Chinese LeCaRD and LeCaRDv2 collections use criminal fact descriptions with relevance assessments \cite{ma2021lecard,li2024lecardv2}. The shared lesson is that a legally useful ranking depends on the substance of a case, not merely the number of overlapping words or citations.
+
+The language mismatch is a second research thread. One approach translates queries before retrieval; another represents both languages in a shared embedding space. LexCLiPR investigates cross-lingual retrieval from European legal judgments \cite{upadhya2025lexclipr}. Multilingual E5 provides the representation used in LawMate \cite{wang2024me5}. We apply it in two ways: comparing Kannada FIRs with other Kannada FIRs, and comparing Kannada queries with English judgments.
+
+For statutory evidence, LeSICiN investigates the identification of IPC provisions from legal facts \cite{paul2022lesicin}. IL-PCSR and research on learned legal-evidence integration, including GLIER, likewise indicate the value of joining legal and factual signals \cite{paul2025ilpcsr,li2026glier}. Our distinction is where the additional sections come from. Rather than using only the incoming FIR or the judgment collection, we retrieve related police FIRs and let their recorded sections contribute to the query's statutory representation. The subsequent reranking uses established supervised ranking ideas; its contribution here is an evaluated improvement within this particular pipeline.
+
+LawMate also includes a drafting stage based on LoRA, a parameter-efficient fine-tuning method \cite{hu2022lora}. The component combines a locally adapted language model with legal document templates supplied by practising lawyers. Drafting and case retrieval remain separate: retrieved authorities are presented alongside the draft, not generated as free-form citations by the language model. We evaluate drafting with semantic and structural scores and report separate assessments from legal professionals.
+
+\section{Dataset}
+
+We constructed two retrieval corpora and a separate evaluation set. Table~\ref{tab:data-summary} gives the main counts. The historical FIRs come from public Karnataka State Police PDFs dated 2021--2026 and cover 37 districts and 283 police stations. Each record includes administrative fields, an Act and Section field, and a Kannada narrative. The median narrative length is 1,168 characters.
+
+\begin{table}[t]
+\caption{Dataset Composition}
+\label{tab:data-summary}
+\centering\footnotesize
+\begin{tabular}{p{0.63\columnwidth}r}
+\toprule
+\textbf{Dataset / partition} & \textbf{Count}\\
+\midrule
+Raw FIR records & 2,198\\
+Cleaned unique FIRs & 2,160\\
+FIRs containing narratives & 2,155\\
+Historical indexed FIRs & 1,725\\
+Held-out FIRs & 430\\
+English judgments & 4,210\\
+Synthetic FIRs for primary evaluation & 30\\
+Lawyer-graded FIR--judgment pairs & 455\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Cleaning was important because identifiers built from station names and crime numbers were not unique across districts. The original 2,198 rows contained 35 exact duplicates and three duplicate OCR readings. More seriously, 42 pairs of different FIRs had been merged under colliding identifiers; this affected metadata in 82 narratives and sections in 78. We introduced district-qualified identifiers, leaving 2,160 distinct FIRs, of which 2,155 have narratives. We index 1,725 of these and hold out 430. The separate FIR-component benchmark uses 257 held-out reports.
+
+The English collection contains 4,210 judgments from IL-PCSR, NyayaAnumana and AILA 2019 (Table~\ref{tab:judgments}). Supplementary cases were selected to improve coverage of sections common in the FIR corpus, with a target of approximately $6\sqrt{n}$ judgments for a section found in $n$ FIRs. Near-duplicates sharing at least 30\% of eight-word phrases were removed. The final judgments cite 4.96 sections on average; IPC 302 occurs in 947 of them. All judgments predate the BNS.
+
+\begin{table}[t]
+\caption{Sources of English Judgments}
+\label{tab:judgments}
+\centering\footnotesize
+\begin{tabular}{lr}
+\toprule
+\textbf{Source corpus} & \textbf{Judgments}\\
+\midrule
+IL-PCSR & 2,122\\
+NyayaAnumana & 632\\
+AILA 2019 & 1,456\\
+\midrule
+\textbf{Total} & \textbf{4,210}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For the principal evaluation, the team prepared 30 Kannada FIRs in the Karnataka police format, using fictional people and incidents. None appears in the historical index. The set contains 12 murder or attempted-murder FIRs, six cheating or breach-of-trust FIRs, five cheque-dishonour FIRs under NI Act Section 138, four cruelty or dowry FIRs, and three theft, house-breaking or robbery FIRs. Six were written with deliberately incorrect sections. All are dated before July 2024 and therefore use IPC-era sections.
+
+The graded collection comprises 455 FIR--judgment pairs. Candidate judgments were assessed independently by a lawyer on the four-point scale in Table~\ref{tab:grades}. For the primary Precision@$k$ results, grades 2 and 3 count as relevant. The grades used in this study are taken from the \texttt{GRADE} column of \texttt{Lawyergrading.xlsx}; no LLM assigned, corrected or reviewed those labels.
+
+\begin{table}[t]
+\caption{Lawyer-Assigned Relevance Grades}
+\label{tab:grades}
+\centering\footnotesize
+\begin{tabular}{clp{0.63\columnwidth}}
+\toprule
+\textbf{Grade} & \textbf{Level} & \textbf{Interpretation}\\
+\midrule
+3 & Direct & Same offence and closely similar facts or issue\\
+2 & Relevant & Same offence and comparable situation\\
+1 & Marginal & Broad legal similarity, different key issue\\
+0 & Irrelevant & Different offence or subject\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The drafting dataset was prepared separately. Llama-3.2-3B translated Kannada narratives into English factual descriptions and produced examples of criminal complaints and anticipatory bail applications. We retained examples meeting BERTScore F1 $\geq 0.50$ and sentence-embedding similarity $\geq 0.40$, then split them 70/15/15 into training, validation and test sets. Grouping by source FIR and identical normalized facts kept related examples together. The automatic drafting evaluation compares the baseline and fine-tuned model on 143 drafts; this is distinct from the 30-FIR retrieval evaluation. Assessments involving 10 randomly selected law professors and a practising High Court lawyer are reported separately from automatic metrics. Real FIRs are used as an indexed research collection, not redistributed; the retrieval evaluation FIRs contain fictional identities.
+
+\section{Methodology}
+\subsection{FIR Processing and Statutory Inference}
+
+Figure~\ref{fig:architecture} shows the route from a Kannada FIR to English judgments. The two retrieval channels are deliberately separate. One works with the FIR narrative in a multilingual embedding space. The other obtains statutory evidence from historical Kannada FIRs. They meet at the hybrid ranking stage. The dashed stage in the figure is the experimental reranker; the current application serves the base hybrid ranker.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+ every node/.style={font=\scriptsize},
+ block/.style={draw,rounded corners=2pt,align=center,minimum height=8.5mm,text width=23mm,fill=white},
+ emphasis/.style={block,very thick},
+ arr/.style={-{Latex[length=1.6mm]},thin}
+]
+\node[block] (input) at (1.35,0) {Kannada FIR\\PDF or narrative};
+\node[block] (ocr) at (4.15,0) {OCR and statutory\\information extraction};
+\node[block] (embed) at (6.95,0) {Multilingual E5\\1,024-D embeddings};
+\node[block] (fir) at (9.75,0.95) {FAISS FIR index\\1,725 Kannada FIRs};
+\node[block] (judg) at (9.75,-0.95) {FAISS judgment index\\4,210 English cases};
+\node[block] (votes) at (12.55,0.95) {Top 5 similar FIRs\\section weights};
+\node[block] (sem) at (12.55,-0.95) {Top 200 judgments\\semantic similarity};
+\node[emphasis] (fusion) at (15.45,0) {Hybrid ranking\\$0.6\,\widehat{\rm sem}+0.4\,\widehat{\rm cov}$};
+\node[block] (rank) at (15.45,-1.88) {Base top judgments\\$\mathrm{P@5}=0.660$};
+\node[block] (re) at (12.55,-2.55) {Experimental reranker\\top-5 union + top-50 features\\$\mathrm{P@5}=0.800$};
+\node[block] (draft) at (4.15,-1.90) {Translation and drafting\\Llama 3.1 8B / Ollama};
+\draw[arr] (input) -- (ocr); \draw[arr] (ocr) -- (embed);
+\draw[arr] (embed) -- (fir); \draw[arr] (embed) -- (judg);
+\draw[arr] (fir) -- (votes); \draw[arr] (judg) -- (sem);
+\draw[arr] (votes) -- (fusion); \draw[arr] (sem) -- (fusion);
+\draw[arr] (fusion) -- (rank);
+\draw[arr,dashed] (rank.west) -| (re.east);
+\draw[arr] (ocr) -- (draft);
+\end{tikzpicture}
+\caption{Two-channel LawMate architecture. The dashed connection represents an experimentally evaluated reranking stage, while the deployed application uses the base hybrid ranking.}
+\label{fig:architecture}
+\end{figure*}
+
+Extracting the FIR narrative required care. In many police PDFs the text layer uses a legacy Kannada font: the extracted characters look like Kannada but the vowel signs are missing. Table~\ref{tab:ocr} shows the difference. The text-layer vowel-sign ratio is 0.002, compared with 0.360 after Kannada OCR and 0.371 in clean reference text. We therefore take Latin-script administrative fields from the text layer, render the narrative at 300 dpi with Poppler, and read it using Tesseract's Kannada model. Script proportion, vowel-sign ratio and line-length checks remove material such as stamps and headings.
+
+\begin{table}[t]
+\caption{Observed Kannada Vowel-Sign Ratios}
+\label{tab:ocr}
+\centering\footnotesize
+\begin{tabular}{lc}
+\toprule
+\textbf{Text source} & \textbf{Ratio}\\
+\midrule
+PDF text layer & 0.002\\
+Kannada OCR output & 0.360\\
+Clean Kannada reference & 0.371\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The extraction stage records whether a section was read from the structured field (\emph{declared}), found in the narrative (\emph{text}), or supplied by the neighbours (\emph{inferred}). Normalization retains alphabetic section suffixes, so 304(A) becomes 304A, but it does not concatenate numeric subsections into another section number. This correction addressed 720 corrupted mentions. A spurious token, \texttt{00MP}, was also blocked after appearing 109 times. For FIRs registered under the BNS, common provisions are mapped to historical IPC retrieval keys and every substitution is shown to the user. Extending that map made sections matchable for 178 of 490 BNS FIRs and reduced the count with no matchable section from 41 to 23.
+
+The cleaned narrative is encoded with multilingual-e5-large, which produces a normalized 1,024-dimensional vector. The FIR index contains 1,725 such vectors in FAISS, searched by inner product \cite{wang2024me5,johnson2021faiss}. We use the E5 \texttt{query:} prefix for both the input FIR and the historical FIRs, because this step compares documents of the same kind. For an incoming FIR $q$, the nearest $K=5$ reports form $N(q)=\{f_1,\ldots,f_K\}$.
+
+Let $S(q)$ contain sections supplied by the query and $S(f_i)$ the sections recorded in historical neighbour $f_i$. We gather candidates from both sources and count how many neighbours mention each section:
+\begin{align}
+W(q)&=S(q)\cup\bigcup_{f_i\in N(q)}S(f_i),\label{eq:W}\\
+c_s&=\sum_{i=1}^{K}\mathbb{I}[s\in S(f_i)].\label{eq:count}
+\end{align}
+A section already stated in the FIR receives weight one; otherwise, its weight is the share of neighbours in which it occurs:
+\begin{equation}\label{eq:weights}
+w_s=\begin{cases}
+1, & s\in S(q),\\
+c_s/K, & s\notin S(q).
+\end{cases}
+\end{equation}
+This weighting has an intuitive reading. If four of the five neighbours cite IPC 379, its inferred weight is 0.8. If the FIR itself cites 379, the weight is 1.0. The weights indicate how strongly the indexed FIRs support a retrieval cue; they do not decide which sections legally apply. Figure~\ref{fig:section-voting} works through an illustrative example.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\scriptsize, x=1cm,y=1cm,
+ box/.style={draw,rounded corners=2pt,align=center,inner sep=4pt},
+ ar/.style={-{Latex[length=1.7mm]},thin}]
+\node[box,text width=2.8cm] (q) at (0,2.2) {Query FIR: alleged theft\\$K=5$ similar FIRs};
+\node[box,text width=2.75cm] (n) at (0,0.95) {F1: 379, 34\\F2: 379, 411\\F3: 379\\F4: 380, 457\\F5: 379, 34};
+\node[box,text width=2.65cm] (w) at (0,-0.85) {Inferred weights\\379: $4/5=0.8$\\34: $2/5=0.4$\\411, 380, 457: $0.2$};
+\draw[ar] (q) -- (n); \draw[ar] (n) -- (w);
+\end{tikzpicture}
+\caption{Illustrative neighbour-based statutory section voting (not an individual benchmark case).}
+\label{fig:section-voting}
+\end{figure}
+
+\subsection{Judgment Retrieval and Deeper Reranking}
+
+The 4,210 English judgments are embedded with multilingual E5 using the \texttt{passage:} prefix. A Kannada FIR uses \texttt{query:}; the resulting vectors are L2-normalized, so their inner product is cosine similarity:
+\begin{equation}\label{eq:sim}
+\mathrm{sem}(q,j)=\frac{E(q)^\top E(j)}{\|E(q)\|_2\,\|E(j)\|_2}.
+\end{equation}
+The first search returns the 200 semantically closest judgments, $C(q)$. For long judgments, the embedding represents the facts segment within the model's 512-token input. The system then checks how much of the query's weighted statutory evidence is covered by each candidate. Writing $S(j)$ for the sections cited in judgment $j$:
+\begin{equation}\label{eq:coverage}
+\mathrm{cov}(q,j)=
+\frac{\displaystyle\sum_{s\in S(j)\cap W(q)} w_s}
+{\displaystyle\sum_{s\in W(q)} w_s}.
+\end{equation}
+Semantic similarity and coverage are each min--max normalized over $C(q)$ before being combined:
+\begin{equation}\label{eq:fusion}
+\mathrm{score}(q,j)=\alpha\,\widehat{\mathrm{sem}}(q,j)
++(1-\alpha)\,\widehat{\mathrm{cov}}(q,j).
+\end{equation}
+We fixed $\alpha=0.6$ for the principal evaluation, giving 60\% of the normalized score to facts and 40\% to statutory coverage. The application exposes an $\alpha$ slider whose interface default is 0.5. If the FIR has no matchable sections, the semantic channel still returns candidates. Conversely, setting $\alpha=0$ ranks the \emph{semantically selected} candidates by coverage; it is not a corpus-wide section search.
+
+LawMate also has an optional act-aware representation, which keeps section keys such as \texttt{NI Act:138} and \texttt{NDPS Act:20} separate. A retrieval alternative called Hybrid V2 considers about 373 candidates rather than 200. For FIRs citing only special Acts, it down-weights inferred IPC sections by a factor of 0.2 and gives the explicit special-Act sections weight one. The production path retains the original hybrid score. We use deeper results from both versions as evidence for the experimental reranker.
+
+The motivation for reranking is straightforward: agreement across retrieval methods can tell us something that a single weighted score misses. The reranker begins with the union of the top five judgments from (A) sections-only, (B) facts-only and (D) base LawMate:
+\begin{equation}\label{eq:union}
+R(q)=\mathrm{Top5}(A,q)\cup\mathrm{Top5}(B,q)
+\cup\mathrm{Top5}(D,q).
+\end{equation}
+Duplicate judgments are removed. Across the 30 FIRs this gives 359 graded pairs with full sections and 326 with partially hidden sections. The reranker orders these candidates; it does not add every judgment that appears in a top-50 list.
+
+Each candidate is described by retrieval ranks and scores, list membership, fact similarity, overlap with declared sections, weighted coverage, citation counts, statutory type and source corpus. A frozen \texttt{bge-reranker-v2-m3} cross-encoder supplies another relevance score. Some features are expressed as standardized scores or percentiles within the same FIR. The deeper views add reciprocal ranks, raw scores and percentiles from the top 50 lists of base LawMate and Hybrid V2. Table~\ref{tab:features} shows the five feature views. A reciprocal rank is simply $1/r$ for position $r$.
+
+\begin{table}[t]
+\caption{Feature Views for Deeper Reranking}
+\label{tab:features}
+\centering\footnotesize
+\begin{tabular}{lrl}
+\toprule
+\textbf{Feature view} & \textbf{Count} & \textbf{Additional information}\\
+\midrule
+Base & 20 & Primary retrieval signals\\
+Cross & 22 & Cross-encoder score, percentile\\
+Local & 32 & Within-FIR normalized features\\
+Deep & 28 & Top-50 ranks and scores\\
+Deep local & 38 & Local + deep-ranking features\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A learned function $f_\theta$ assigns a new score to each feature vector $x(q,j)$:
+\begin{equation}\label{eq:learning}
+\hat{y}(q,j)=f_\theta\!\left(x(q,j)\right).
+\end{equation}
+The training target is the lawyer's relevance grade $y\in\{0,1,2,3\}$. The grade itself, document IDs, gold offence categories and hidden sections are not input features. We use five outer folds grouped by FIR, with 24 training and six held-out FIRs in each fold. Within the training portion, four inner folds select the model and feature configuration by nDCG@5 from 48 settings. The chosen model is then refitted on all 24 training FIRs and applied to the six held-out FIRs.
+
+The selected internal models varied by fold: pairwise logistic ranking was selected twice, kernel ridge regression twice, and XGBoost ranking once. These are components of the model-selection procedure, not separate headline experiments. The reported reranked results combine predictions on the held-out FIRs. The enhanced ranker remains a research implementation; the application currently serves the base hybrid ranking.
+
+\subsection{Legal Drafting and Application}
+
+Judgment retrieval ends with a ranked list of real documents and the evidence used to rank them. LawMate also offers a separate document-preparation step for criminal complaints and anticipatory bail applications. Practising lawyers supplied document templates that guide the structure and format of these drafts; the team also received guidance from law professors and law students. Llama-3.1-8B-Instruct was adapted with LoRA (rank 16, alpha 32, dropout 0.05, 16 adapted layers, two epochs, batch size two and 2,048-token training sequences) using MLX on Apple Silicon. The adapter was exported as \texttt{legal-drafting-8b-q4\_k\_m.gguf} and served locally through Ollama at temperature zero with a 4,096-token context.
+
+The model was trained with English factual descriptions, so the Kannada account is translated before drafting. The application checks that untranslated Kannada text is not passed to the drafting stage. Users can review the English facts before choosing a document type. In the default \emph{facts-preserving} mode, those reviewed facts are copied directly and fields for allegations, legal grounds and relief are left for the advocate to complete. Free-form model drafting remains available as an experimental choice. Retrieved judgments are shown separately, so the drafting model is not asked to invent authorities. To assess fine-tuning, baseline and fine-tuned drafts were compared on the same 143 evaluation examples using BERTScore F1 against reference texts and a document structural score. Professional assessment scores are kept distinct from these automatic measures.
+
+A FastAPI backend exposes extraction, upload, retrieval, judgment-reading, reporting and drafting routes to a React/Vite interface. Users can inspect the five similar FIRs, the source and weight of each section, BNS-to-IPC substitutions and the ranked judgments. Reports are prepared with fpdf2 and uharfbuzz to render Kannada correctly; drafts can be exported as editable Word documents. The full path is therefore inspectable, from the original police narrative to the documents the user chooses to read or draft.
+
+\section{Results and Evaluation}
+\subsection{Evaluation Protocol and Main Retrieval Results}
+
+The main judgment evaluation uses the 30 synthetic FIRs and 4,210 real judgments described in Section~III. For each FIR, candidate judgments from the compared retrieval methods were pooled, shuffled and assigned opaque codes. The lawyer saw the FIR, its stated sections and the full judgment, but not the originating method, rank or score. Grades run from 0 (unrelated) to 3 (directly on point); grades of at least 2 count as relevant. No LLM performed or reviewed this relevance grading.
+
+We report Precision@$k$ and nDCG@$k$. For a ranked list with lawyer grades $g_i$, they are computed as
+\begin{align}
+\mathrm{P@}k&=\frac{1}{k}\sum_{i=1}^{k}\mathbb{I}[g_i\geq 2],\label{eq:precision}\\
+\mathrm{DCG@}k&=\sum_{i=1}^{k}\frac{2^{g_i}-1}{\log_2(i+1)},\\
+\mathrm{nDCG@}k&=\frac{\mathrm{DCG@}k}{\mathrm{IDCG@}k}.
+\end{align}
+The ideal ranking used for nDCG is formed from the graded pool for each FIR. MRR records the reciprocal position of the first relevant result; Hit@$k$ records whether a relevant item appears in the first $k$ results.
+
+We first checked the historical FIR module on 257 held-out FIRs using automatic section-overlap labels: a pair is marked relevant when its IPC-section Jaccard similarity is at least 0.3. Table~\ref{tab:fir-perf} reports this component test. The hybrid FIR search obtains P@10 of 0.856, MRR of 0.949 and Hit@10 of 0.949. These automatic labels evaluate statutory overlap; they are distinct from the lawyer's judgments of relevance in the primary experiment.
+
+\begin{table}[t]
+\caption{FIR Retrieval on Automatic Section-Overlap Labels}
+\label{tab:fir-perf}
+\centering\footnotesize
+\begin{tabular}{lccc}
+\toprule
+\textbf{Method} & \textbf{P@10} & \textbf{MRR} & \textbf{Hit@10}\\
+\midrule
+Semantic mE5 & 0.571 & 0.769 & 0.895\\
+Hybrid semantic + sections & \textbf{0.856} & 0.949 & 0.949\\
+Sections only & --- & 0.992 & ---\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A separate section-recovery test withheld 47 specific sections from 28 FIRs. The neighbouring reports returned 31 of those sections in their inferred candidate sets, a recovery rate of about 66\%. In a statutory-overlap diagnostic for the judgment index, multilingual E5 retrieval reached 5.98 times random performance, compared with 4.08 times for the original English-only BGE configuration. Neither diagnostic is substituted for the main lawyer-graded results.
+
+Table~\ref{tab:main-results} compares four methods with the FIR sections as filed. Sections-only retrieval has P@5 of 0.653, and facts-only retrieval has 0.420. Base LawMate reaches 0.660. The deeper-retrieval method improves this to 0.800, with P@3 also 0.800 and nDCG@5 of 0.768. Thus, of 150 top-five recommendation positions across the 30 FIRs, 120 contain judgments rated 2 or 3 by the lawyer; base LawMate has 99. Figure~\ref{fig:precision-bars} compares Precision@5 and nDCG@5 for all four retrieval methods.
+
+\begin{table}[t]
+\caption{Primary Judgment Retrieval (Full Sections)}
+\label{tab:main-results}
+\centering\footnotesize
+\begin{tabular}{lccc}
+\toprule
+\textbf{Method} & \textbf{P@3} & \textbf{P@5} & \textbf{nDCG@5}\\
+\midrule
+A: Sections only & 0.644 & 0.653 & 0.606\\
+B: Facts only & 0.456 & 0.420 & 0.476\\
+D: Base LawMate & 0.711 & 0.660 & 0.635\\
+\textbf{Enhanced LawMate} & \textbf{0.800} & \textbf{0.800} & \textbf{0.768}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+ width=\columnwidth,height=5.35cm,
+ ybar,bar width=8.5pt,
+ ymin=0,ymax=100,
+ ylabel={Score (\%)},
+ symbolic x coords={Sections,Facts,Base,Enhanced},
+ xtick=data,
+ x tick label style={font=\scriptsize,rotate=20,anchor=east},
+ yticklabel style={font=\scriptsize},
+ ylabel style={font=\scriptsize},
+ legend style={font=\scriptsize,at={(0.5,1.02)},anchor=south,legend columns=2,draw=none},
+ grid=major,grid style={gray!17},
+ enlarge x limits=0.18,
+]
+\addplot[fill=blue!38,draw=blue!70!black] coordinates {(Sections,65.3) (Facts,42.0) (Base,66.0) (Enhanced,80.0)};
+\addplot[fill=orange!48,draw=orange!75!black] coordinates {(Sections,60.6) (Facts,47.6) (Base,63.5) (Enhanced,76.8)};
+\legend{Precision@5,nDCG@5}
+\end{axis}
+\end{tikzpicture}
+\caption{Primary judgment retrieval: Precision@5 and nDCG@5, shown as percentages, under the independent lawyer-graded relevance rule (grade $\geq 2$).}
+\label{fig:precision-bars}
+\end{figure}
+
+The gain over base LawMate is 14.0 percentage points in P@5 and 0.133 in nDCG@5. In relative terms, the P@5 increase is approximately 21.2\%. The result reflects held-out predictions from nested cross-validation on these 30 FIRs, rather than the output of a single fixed model deployed in the application.
+
+\subsection{Retrieval with Missing Sections and Drafting Results}
+
+A useful FIR search should remain informative when the supplied sections are incomplete. To test this, we masked $\lceil n/2\rceil$ of the $n$ specific IPC sections with a fixed seed for each FIR. Common sections 34, 109, 114, 120B, 149, 201 and 511 were kept. We then reran the retrieval comparisons. The results appear in Table~\ref{tab:hidden-results}.
+
+\begin{table}[t]
+\caption{Retrieval with Partially Hidden Statutory Sections}
+\label{tab:hidden-results}
+\centering\footnotesize
+\begin{tabular}{lccc}
+\toprule
+\textbf{Method} & \textbf{P@3} & \textbf{P@5} & \textbf{nDCG@5}\\
+\midrule
+A: Sections only & 0.444 & 0.400 & 0.356\\
+B: Facts only & 0.456 & 0.420 & 0.476\\
+D: Base LawMate & 0.644 & 0.627 & 0.591\\
+\textbf{Enhanced LawMate} & \textbf{0.767} & \textbf{0.693} & \textbf{0.702}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+With sections hidden, sections-only P@5 falls from 0.653 to 0.400. Base LawMate changes from 0.660 to 0.627, while enhanced LawMate changes from 0.800 to 0.693. The enhanced method still returns the highest P@3 (0.767), P@5 (0.693) and nDCG@5 (0.702) in this setting. Table~\ref{tab:full-hidden} places the full and masked precision values side by side.
+
+\begin{table}[t]
+\caption{Precision@5: Full versus Hidden Sections}
+\label{tab:full-hidden}
+\centering\footnotesize
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Method} & \textbf{Full} & \textbf{Hidden} & \textbf{Drop (pp)}\\
+\midrule
+Sections only & 65.3\% & 40.0\% & 25.3\\
+Facts only & 42.0\% & 42.0\% & 0.0\\
+Base LawMate & 66.0\% & 62.7\% & 3.3\\
+Enhanced LawMate & 80.0\% & 69.3\% & 10.7\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The results illustrate two related effects. Neighbour-derived sections help the fixed hybrid score retain useful statutory evidence even after masking, and the reranker improves the final order of the available candidates. The base method has the smaller fall in P@5; the enhanced method retains the higher absolute precision.
+
+\textbf{Legal document drafting results.} We compared the baseline and fine-tuned Llama-3.1-8B-Instruct model on 143 legal drafts using the same evaluation examples. BERTScore F1 measures semantic similarity to reference documents, while the structural score measures adherence to the expected document format. Table~\ref{tab:drafting-results} reports both comparisons.
+
+\begin{table}[t]
+\caption{Automatic Evaluation of Legal Drafts ($n=143$)}
+\label{tab:drafting-results}
+\centering\footnotesize
+\begin{tabular}{lcc}
+\toprule
+\textbf{Metric} & \textbf{Baseline} & \textbf{Fine-tuned}\\
+\midrule
+BERTScore F1 & 0.8454 & \textbf{0.8568}\\
+Structural score & 0.7771 & \textbf{0.8741}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+BERTScore F1 increased by 0.0114, from 0.8454 to 0.8568. The larger improvement was in structure: the score rose by 0.0970, from 0.7771 to 0.8741. The results indicate better similarity to the reference drafts and more consistent organization after fine-tuning.
+
+The generated documents also received assessments from legal professionals. An assessment involving 10 randomly selected law professors reported 88\%, while a practising High Court lawyer reported 93\%. These are professional assessment scores, not BERTScore values or a combined drafting accuracy metric; the number of drafts covered by these professional assessments is not specified here.
+
+We also examined the drafting workflow qualitatively on a synthetic theft FIR. Both unrestricted generation and a stricter facts-only prompt introduced details absent from the source, including claims concerning the accused and entry to the premises. The facts-preserving mode instead copied the user-reviewed English account and left legal allegations, arguments, grounds and relief as editable fields. It remains the frontend default, with retrieved judicial authorities displayed separately from draft text.
+
+\section{Conclusion}
+
+LawMate connects Kannada police FIRs with English court judgments using multilingual semantic retrieval and statutory evidence obtained from similar historical FIRs. The system indexes 1,725 Kannada FIRs and 4,210 English judgments. Its neighbour-based section weighting provides retrieval cues even when an incoming FIR has incomplete statutory information, while a deeper-retrieval reranker improves the ordering of shortlisted judgments using features learned from lawyer-assessed examples.
+
+In the primary evaluation on 30 synthetic FIRs and 455 independently lawyer-graded FIR--judgment pairs, base LawMate reaches Precision@5 of 0.660 and nDCG@5 of 0.635. The experimental deeper-retrieval method reaches Precision@3 and Precision@5 of 0.800, with nDCG@5 of 0.768 under nested cross-validation. Across the 150 top-five recommendation positions, 120 receive grades of at least 2. With approximately half of the specific sections hidden, enhanced Precision@5 remains 0.693 and nDCG@5 remains 0.702. The separate recovery test identifies 31 of 47 hidden sections among the neighbours' candidate provisions.
+
+The drafting component uses a LoRA fine-tuned Llama-3.1-8B-Instruct model and templates supplied by practising lawyers. Across 143 automatically evaluated drafts, BERTScore F1 increases from 0.8454 to 0.8568 and the structural score from 0.7771 to 0.8741. An assessment involving 10 randomly selected law professors reported 88\%, while a practising High Court lawyer reported 93\%. These professional scores complement the automatic evaluation. The frontend also offers facts-preserving drafting for reviewed case facts.
+
+The deployed application currently uses the base retrieval ranker; the enhanced reranker remains an experimental addition. From OCR-based FIR extraction through judgment reading, document drafting and export, LawMate provides an inspectable legal research workflow. Legal interpretation and final filing decisions remain with the advocate.
+
+\section{Future Work}
+Four next steps follow directly from the present work:
+\begin{enumerate}
+\item \textbf{Broader evaluation and corpora.} Add more historical FIRs and judgments and assess frozen retrieval configurations on a fresh collection of anonymized real FIRs independently graded by legal professionals.
+\item \textbf{Integrating the enhanced ranker.} Choose a fixed reranking configuration, train it using the available graded examples, and incorporate it into the FastAPI judgment search and reader.
+\item \textbf{Statutory and language coverage.} Extend professionally checked IPC--BNS correspondences and special-Act matching, then investigate additional Indian languages and domain-adapted multilingual embeddings.
+\item \textbf{Legal drafting workflow.} Extend lawyer-supplied templates, improve bilingual factual review and editable document fields, and refine the presentation of retrieved authorities alongside drafts.
+\end{enumerate}
+
+\balance
+\begin{thebibliography}{00}
+\bibitem{bhattacharya2019aila}
+P. Bhattacharya, K. Ghosh, S. Ghosh, A. Pal, P. Mehta, A. Bhattacharya, and P. Majumder, ``Overview of the FIRE 2019 AILA track: Artificial intelligence for legal assistance,'' in \emph{Working Notes of FIRE 2019}, CEUR Workshop Proc., vol. 2517, pp. 1--12, 2019.
+
+\bibitem{joshi2023ucreat}
+A. Joshi, A. Sharma, S. K. Tanikella, and A. Modi, ``U-CREAT: Unsupervised case retrieval using events extraction,'' in \emph{Proc. ACL}, pp. 13899--13915, 2023.
+
+\bibitem{paul2025ilpcsr}
+S. Paul, D. Ghumare, P. Goyal, S. Ghosh, and A. Modi, ``IL-PCSR: Legal corpus for prior case and statute retrieval,'' in \emph{Proc. EMNLP}, pp. 14588--14611, 2025.
+
+\bibitem{ma2021lecard}
+Y. Ma, Y. Shao, Y. Wu, Y. Liu, R. Zhang, M. Zhang, and S. Ma, ``LeCaRD: A legal case retrieval dataset for Chinese law system,'' in \emph{Proc. SIGIR}, pp. 2342--2348, 2021.
+
+\bibitem{li2024lecardv2}
+H. Li \emph{et al.}, ``LeCaRDv2: A large-scale Chinese legal case retrieval dataset,'' in \emph{Proc. SIGIR}, 2024.
+
+\bibitem{upadhya2025lexclipr}
+R. Upadhya and S. T. Y. S. S., ``LexCLiPR: Cross-lingual paragraph retrieval from legal judgments,'' in \emph{Proc. ACL}, pp. 13971--13993, 2025.
+
+\bibitem{wang2024me5}
+L. Wang, N. Yang, X. Huang, L. Yang, R. Majumder, and F. Wei, ``Multilingual E5 text embeddings: A technical report,'' arXiv:2402.05672, 2024.
+
+\bibitem{paul2022lesicin}
+S. Paul, P. Goyal, and S. Ghosh, ``LeSICiN: A heterogeneous graph-based approach for automatic legal statute identification from Indian legal documents,'' in \emph{Proc. AAAI}, 2022.
+
+\bibitem{li2026glier}
+M. Li, T. Lv, C. Zhang, and G. Zhou, ``GLIER: Generative legal inference and evidence ranking for legal case retrieval,'' in \emph{Proc. ACL}, pp. 29561--29572, 2026.
+
+\bibitem{johnson2021faiss}
+J. Johnson, M. Douze, and H. J\'{e}gou, ``Billion-scale similarity search with GPUs,'' \emph{IEEE Trans. Big Data}, vol. 7, no. 3, pp. 535--547, 2021.
+
+\bibitem{hu2022lora}
+E. J. Hu \emph{et al.}, ``LoRA: Low-rank adaptation of large language models,'' in \emph{Proc. ICLR}, 2022.
+
+\end{thebibliography}
+\end{document}

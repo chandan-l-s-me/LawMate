@@ -1,0 +1,62 @@
+[
+  {
+    "fold": 1,
+    "arm": "train_original_eligible",
+    "model": "extra_trees",
+    "training_rows": 286
+  },
+  {
+    "fold": 1,
+    "arm": "train_expanded_eligible",
+    "model": "extra_trees",
+    "training_rows": 376
+  },
+  {
+    "fold": 2,
+    "arm": "train_original_eligible",
+    "model": "random_forest",
+    "training_rows": 286
+  },
+  {
+    "fold": 2,
+    "arm": "train_expanded_eligible",
+    "model": "extra_trees",
+    "training_rows": 376
+  },
+  {
+    "fold": 3,
+    "arm": "train_original_eligible",
+    "model": "random_forest",
+    "training_rows": 287
+  },
+  {
+    "fold": 3,
+    "arm": "train_expanded_eligible",
+    "model": "logistic_1",
+    "training_rows": 376
+  },
+  {
+    "fold": 4,
+    "arm": "train_original_eligible",
+    "model": "extra_trees",
+    "training_rows": 288
+  },
+  {
+    "fold": 4,
+    "arm": "train_expanded_eligible",
+    "model": "logistic_0.1",
+    "training_rows": 377
+  },
+  {
+    "fold": 5,
+    "arm": "train_original_eligible",
+    "model": "gradient_boosting",
+    "training_rows": 289
+  },
+  {
+    "fold": 5,
+    "arm": "train_expanded_eligible",
+    "model": "gradient_boosting",
+    "training_rows": 379
+  }
+]

@@ -1,0 +1,456 @@
+pair_id,fir_code,fir_id,category,fir_sections,judgment_code,doc_id,rank_A,rank_B,rank_D,rank_AH,rank_BH,rank_DH,found_by
+F01-J-236,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-236,train_634,2,,,,,,A
+F01-J-319,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-319,train_732,,3,4,,3,,B|D|BH
+F01-J-153,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-153,aila_C2128,,,3,,,3,D|DH
+F01-J-170,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-170,train_730,4,,,,,,A
+F01-J-228,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-228,aila_C2520,,2,2,,2,2,B|D|BH|DH
+F01-J-175,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-175,train_486,1,,,,,,A
+F01-J-079,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-079,aila_C1286,,1,1,,1,1,B|D|BH|DH
+F01-J-272,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-272,train_647,3,,,,,,A
+F01-J-161,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-161,train_881,5,,,,,,A
+F01-J-263,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-263,aila_C2354,,4,,,4,4,B|BH|DH
+F01-J-059,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-059,train_1201,,5,5,,5,,B|D|BH
+F01-J-211,F01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,302,J-211,aila_C744,,,,,,5,DH
+F02-J-286,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-286,aila_C2479,,,,,,5,DH
+F02-J-053,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-053,aila_C1538,,,2,,,2,D|DH
+F02-J-106,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-106,aila_C617,,5,,,5,,B|BH
+F02-J-020,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-020,train_1369,4,,,,,,A
+F02-J-050,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-050,aila_C966,,,,2,,,AH
+F02-J-220,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-220,train_370,,,,5,,,AH
+F02-J-325,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-325,aila_C220,,4,5,,4,,B|D|BH
+F02-J-184,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-184,aila_C282,,,,3,,,AH
+F02-J-028,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-028,aila_C1909,2,,,,,,A
+F02-J-091,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-091,aila_C280,5,,,1,,,A|AH
+F02-J-248,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-248,aila_C767,1,,,,,,A
+F02-J-295,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-295,train_931,,,,4,,,AH
+F02-J-294,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-294,aila_C1744,,1,1,,1,1,B|D|BH|DH
+F02-J-046,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-046,aila_C1268,,,3,,,4,D|DH
+F02-J-288,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-288,train_731,,3,,,3,,B|BH
+F02-J-006,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-006,aila_C1595,3,,,,,,A
+F02-J-093,F02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,302 34 504 506,J-093,aila_C1464,,2,4,,2,3,B|D|BH|DH
+F03-J-149,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-149,aila_C891,,1,3,,1,2,B|D|BH|DH
+F03-J-081,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-081,aila_C983,,,,2,,,AH
+F03-J-210,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-210,aila_C892,3,,,,,,A
+F03-J-022,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-022,aila_C1148,1,,,5,,,A|AH
+F03-J-256,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-256,aila_C726,,,,4,,,AH
+F03-J-240,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-240,aila_C2562,4,,,,,,A
+F03-J-011,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-011,cjpe_Gujarati_HC_2016_844,,,,3,,,AH
+F03-J-035,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-035,aila_C2901,2,,1,,,1,A|D|DH
+F03-J-242,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-242,aila_C325,,5,2,,5,3,B|D|BH|DH
+F03-J-053,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-053,aila_C1538,,,,,,4,DH
+F03-J-301,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-301,aila_C434,,4,5,,4,,B|D|BH
+F03-J-198,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-198,aila_C587,,2,4,,2,5,B|D|BH|DH
+F03-J-045,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-045,cjpe_karnataka_HC_2014_2030,5,,,,,,A
+F03-J-094,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-094,aila_C2632,,3,,,3,,B|BH
+F03-J-311,F03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,143 147 148 149 302 307 324 504 506,J-311,aila_C786,,,,1,,,AH
+F04-J-043,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-043,train_421,,,,3,,,AH
+F04-J-309,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-309,aila_C1802,,3,3,,3,3,B|D|BH|DH
+F04-J-230,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-230,aila_C529,3,,,,,,A
+F04-J-140,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-140,aila_C2909,,,5,,,5,D|DH
+F04-J-031,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-031,train_1626,,1,2,,1,1,B|D|BH|DH
+F04-J-253,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-253,aila_C1563,,,4,,,4,D|DH
+F04-J-137,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-137,train_318,,,,1,,,AH
+F04-J-179,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-179,train_574,,,,2,,,AH
+F04-J-325,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-325,aila_C220,,2,,,2,,B|BH
+F04-J-027,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-027,aila_C2695,2,,,,,,A
+F04-J-055,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-055,train_1819,,5,,,5,,B|BH
+F04-J-172,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-172,aila_C1461,,,1,,,2,D|DH
+F04-J-042,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-042,train_1362,,,,4,,,AH
+F04-J-185,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-185,train_1331,,4,,,4,,B|BH
+F04-J-182,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-182,aila_C1948,4,,,,,,A
+F04-J-213,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-213,cjpe_karnataka_HC_2014_588,5,,,,,,A
+F04-J-048,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-048,cjpe_Bangalore_District_Court_2015_2020_2017_4063,1,,,,,,A
+F04-J-071,F04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,324 341 504,J-071,aila_C1173,,,,5,,,AH
+F05-J-294,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-294,aila_C1744,,4,,,4,,B|BH
+F05-J-149,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-149,aila_C891,,5,4,,5,4,B|D|BH|DH
+F05-J-175,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-175,train_486,1,,,,,,A
+F05-J-035,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-035,aila_C2901,,,,,,3,DH
+F05-J-161,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-161,train_881,5,,,,,,A
+F05-J-286,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-286,aila_C2479,,,5,,,2,D|DH
+F05-J-236,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-236,train_634,2,,,,,,A
+F05-J-134,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-134,aila_C1536,,1,2,,1,5,B|D|BH|DH
+F05-J-170,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-170,train_730,4,,,,,,A
+F05-J-053,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-053,aila_C1538,,3,1,,3,1,B|D|BH|DH
+F05-J-272,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-272,train_647,3,,,,,,A
+F05-J-253,F05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,302,J-253,aila_C1563,,2,3,,2,,B|D|BH
+F06-J-025,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-025,train_1228,,,,4,,,AH
+F06-J-202,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-202,aila_C2519,,4,3,,4,4,B|D|BH|DH
+F06-J-053,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-053,aila_C1538,,2,1,,2,1,B|D|BH|DH
+F06-J-054,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-054,train_1548,4,,,,,,A
+F06-J-267,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-267,train_566,2,,,,,,A
+F06-J-172,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-172,aila_C1461,,,4,,,5,D|DH
+F06-J-124,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-124,train_744,,,,3,,,AH
+F06-J-260,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-260,train_1495,3,,,,,,A
+F06-J-253,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-253,aila_C1563,,5,,,5,,B|BH
+F06-J-049,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-049,train_22,,,5,,,3,D|DH
+F06-J-010,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-010,train_1776,5,,,,,,A
+F06-J-158,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-158,train_504,,,,2,,,AH
+F06-J-263,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-263,aila_C2354,,1,,,1,,B|BH
+F06-J-255,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-255,train_35,,,,1,,,AH
+F06-J-251,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-251,cjpe_karnataka_HC_2018_1515,,,,5,,,AH
+F06-J-066,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-066,train_27,1,,,,,,A
+F06-J-173,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-173,train_1821,,3,,,3,,B|BH
+F06-J-286,F06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,323 504 506,J-286,aila_C2479,,,2,,,2,D|DH
+F07-J-114,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-114,aila_C2577,4,,,5,,,A|AH
+F07-J-299,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-299,aila_C848,2,,,3,,,A|AH
+F07-J-113,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-113,aila_C363,,5,,,5,,B|BH
+F07-J-172,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-172,aila_C1461,,2,1,,2,1,B|D|BH|DH
+F07-J-016,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-016,aila_C2454,,,,1,,,AH
+F07-J-183,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-183,aila_C1515,3,,,4,,,A|AH
+F07-J-087,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-087,train_247,,1,,,1,4,B|BH|DH
+F07-J-216,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-216,aila_C2774,5,,,,,,A
+F07-J-029,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-029,aila_C2904,,4,2,,4,2,B|D|BH|DH
+F07-J-153,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-153,aila_C2128,,,4,,,3,D|DH
+F07-J-312,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-312,train_1573,1,,,2,,,A|AH
+F07-J-178,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-178,aila_C1053,,3,3,,3,5,B|D|BH|DH
+F07-J-253,F07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,201 302 34,J-253,aila_C1563,,,5,,,,D
+F08-J-314,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-314,train_1870,4,,,,,,A
+F08-J-286,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-286,aila_C2479,,,4,,,,D
+F08-J-093,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-093,aila_C1464,,,,,,5,DH
+F08-J-053,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-053,aila_C1538,,,3,,,2,D|DH
+F08-J-303,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-303,train_827,,,,4,,,AH
+F08-J-047,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-047,train_1360,3,,,,,,A
+F08-J-123,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-123,aila_C2737,,1,,,1,,B|BH
+F08-J-134,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-134,aila_C1536,,2,,,2,,B|BH
+F08-J-120,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-120,aila_C791,2,,,,,,A
+F08-J-176,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-176,aila_C1011,,5,,,5,,B|BH
+F08-J-214,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-214,train_218,,,,1,,,AH
+F08-J-278,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-278,train_1308,,,,,,4,DH
+F08-J-049,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-049,train_22,,,5,,,,D
+F08-J-122,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-122,aila_C992,,3,1,,3,3,B|D|BH|DH
+F08-J-038,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-038,train_918,,,,5,,,AH
+F08-J-320,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-320,aila_C618,5,,,,,,A
+F08-J-265,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-265,train_428,,,,2,,,AH
+F08-J-132,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-132,aila_C1305,1,,,,,,A
+F08-J-186,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-186,train_768,,,,3,,,AH
+F08-J-309,F08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,307 34,J-309,aila_C1802,,4,2,,4,1,B|D|BH|DH
+F09-J-102,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-102,aila_C1545,2,,,2,,,A|AH
+F09-J-208,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-208,aila_C83,4,,,4,,,A|AH
+F09-J-029,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-029,aila_C2904,,,5,,,5,D|DH
+F09-J-250,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-250,aila_C685,,,2,,,2,D|DH
+F09-J-325,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-325,aila_C220,,5,,,5,,B|BH
+F09-J-229,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-229,aila_C1996,,3,,,3,1,B|BH|DH
+F09-J-130,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-130,aila_C2746,3,,,3,,,A|AH
+F09-J-014,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-014,train_955,,2,,,2,,B|BH
+F09-J-103,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-103,aila_C2538,,4,4,,4,,B|D|BH
+F09-J-146,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-146,aila_C410,5,,,5,,,A|AH
+F09-J-090,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-090,aila_C2433,1,,,1,,,A|AH
+F09-J-094,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-094,aila_C2632,,1,1,,1,4,B|D|BH|DH
+F09-J-195,F09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,120B 201 302 34,J-195,aila_C897,,,3,,,3,D|DH
+F10-J-224,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-224,aila_C1135,,,3,,,5,D|DH
+F10-J-057,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-057,train_880,,,,2,,,AH
+F10-J-293,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-293,cjpe_karnataka_HC_2013_922,,,,5,,,AH
+F10-J-035,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-035,aila_C2901,4,,1,,,2,A|D|DH
+F10-J-298,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-298,cjpe_karnataka_HC_2015_1228,2,,,,,,A
+F10-J-168,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-168,aila_C1553,,,,1,,,AH
+F10-J-142,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-142,cjpe_karnataka_HC_2013_875,5,,,,,,A
+F10-J-240,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-240,aila_C2562,1,,,,,,A
+F10-J-225,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-225,aila_C1052,,,,3,,,AH
+F10-J-123,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-123,aila_C2737,,2,,,2,,B|BH
+F10-J-197,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-197,cjpe_karnataka_HC_2014_2888,3,,,,,,A
+F10-J-094,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-094,aila_C2632,,4,,,4,,B|BH
+F10-J-149,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-149,aila_C891,,1,2,,1,1,B|D|BH|DH
+F10-J-166,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-166,aila_C1236,,,,4,,,AH
+F10-J-053,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-053,aila_C1538,,5,5,,5,3,B|D|BH|DH
+F10-J-140,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-140,aila_C2909,,,4,,,4,D|DH
+F10-J-031,F10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,143 147 148 149 307 326 504 506,J-031,train_1626,,3,,,3,,B|BH
+F11-J-248,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-248,aila_C767,1,,,,,,A
+F11-J-220,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-220,train_370,,,,5,,,AH
+F11-J-030,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-030,aila_C2687,,,2,,,2,D|DH
+F11-J-122,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-122,aila_C992,,4,,,4,,B|BH
+F11-J-050,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-050,aila_C966,,,,2,,,AH
+F11-J-006,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-006,aila_C1595,3,,,,,,A
+F11-J-028,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-028,aila_C1909,2,,,,,,A
+F11-J-134,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-134,aila_C1536,,3,,,3,,B|BH
+F11-J-151,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-151,cjpe_Gujarati_HC_2016_1273,,5,,,5,,B|BH
+F11-J-176,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-176,aila_C1011,,1,1,,1,1,B|D|BH|DH
+F11-J-118,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-118,aila_C1274,,,5,,,5,D|DH
+F11-J-295,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-295,train_931,,,,4,,,AH
+F11-J-053,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-053,aila_C1538,,,3,,,3,D|DH
+F11-J-020,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-020,train_1369,4,,,,,,A
+F11-J-091,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-091,aila_C280,5,,,1,,,A|AH
+F11-J-218,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-218,aila_C946,,,4,,,,D
+F11-J-184,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-184,aila_C282,,,,3,,,AH
+F11-J-093,F11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,302 34 504 506,J-093,aila_C1464,,2,,,2,4,B|BH|DH
+F12-J-251,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-251,cjpe_karnataka_HC_2018_1515,,,,5,,,AH
+F12-J-021,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-021,aila_C1803,,2,5,,2,3,B|D|BH|DH
+F12-J-245,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-245,cjpe_Allahabad_HC_2016_2010,2,,,,,,A
+F12-J-319,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-319,train_732,,3,,,3,,B|BH
+F12-J-094,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-094,aila_C2632,,4,,,4,,B|BH
+F12-J-310,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-310,aila_C1039,1,,,,,,A
+F12-J-080,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-080,train_1113,3,,,,,,A
+F12-J-229,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-229,aila_C1996,,5,,,5,,B|BH
+F12-J-190,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-190,train_42,4,,,,,,A
+F12-J-158,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-158,train_504,5,,,2,,,A|AH
+F12-J-263,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-263,aila_C2354,,1,2,,1,1,B|D|BH|DH
+F12-J-034,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-034,aila_C167,,,1,,,2,D|DH
+F12-J-255,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-255,train_35,,,,1,,,AH
+F12-J-150,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-150,aila_C1597,,,4,,,,D
+F12-J-018,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-018,aila_C284,,,3,,,5,D|DH
+F12-J-153,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-153,aila_C2128,,,,,,4,DH
+F12-J-124,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-124,train_744,,,,3,,,AH
+F12-J-025,F12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,302 498A 504,J-025,train_1228,,,,4,,,AH
+F13-J-192,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-192,train_397,,,,2,,,AH
+F13-J-305,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-305,train_1646,4,,4,,,3,A|D|DH
+F13-J-302,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-302,cjpe_Punjab_Harayana_HC_2008_1596,,,,4,,2,AH|DH
+F13-J-156,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-156,train_411,,,2,,,5,D|DH
+F13-J-157,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-157,train_50,3,,,5,,,A|AH
+F13-J-315,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-315,train_419,,1,1,,1,1,B|D|BH|DH
+F13-J-087,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-087,train_247,,2,,,2,4,B|BH|DH
+F13-J-284,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-284,aila_C1242,,,3,,,,D
+F13-J-148,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-148,train_1273,,3,,,3,,B|BH
+F13-J-139,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-139,train_1550,1,,,1,,,A|AH
+F13-J-209,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-209,train_1209,5,,,,,,A
+F13-J-097,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-097,train_1422,,4,,,4,,B|BH
+F13-J-125,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-125,train_993,2,,,3,,,A|AH
+F13-J-003,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-003,train_1865,,5,,,5,,B|BH
+F13-J-300,F13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,120B 34 406 420 467 468 471,J-300,train_1302,,,5,,,,D
+F14-J-007,F14,Haveri_RanebennurTownPS9014/2023,Cheating / breach of trust,379,J-007,train_1227,2,,,,,,A
+F14-J-044,F14,Haveri_RanebennurTownPS9014/2023,Cheating / breach of trust,379,J-044,cjpe_Punjab_Harayana_HC_2013_1828,,,3,,,,D
+F14-J-111,F14,Haveri_RanebennurTownPS9014/2023,Cheating / breach of trust,379,J-111,aila_C1380,,2,,,2,,B|BH
+F14-J-246,F14,Haveri_RanebennurTownPS9014/2023,Cheating / breach of trust,379,J-246,train_1765,3,,,,,,A
+F14-J-154,F14,Haveri_RanebennurTownPS9014/2023,Cheating / breach of trust,379,J-154,cjpe_Punjab_Harayana_HC_2018_383,,5,,,5,,B|BH
+F14-J-109,F14,Haveri_RanebennurTownPS9014/2023,Cheating / breach of trust,379,J-109,train_1197,5,,,,,,A
+F14-J-069,F14,Haveri_RanebennurTownPS9014/2023,Cheating / breach of trust,379,J-069,train_32,,1,2,,1,3,B|D|BH|DH
+F14-J-281,F14,Haveri_RanebennurTownPS9014/2023,Cheating / breach of trust,379,J-281,train_1737,,,4,,,2,D|DH
+F14-J-234,F14,Haveri_RanebennurTownPS9014/2023,Cheating / breach of trust,379,J-234,train_750,4,,,,,,A
+F14-J-064,F14,Haveri_RanebennurTownPS9014/2023,Cheating / breach of trust,379,J-064,train_563,1,,,,,,A
+F14-J-117,F14,Haveri_RanebennurTownPS9014/2023,Cheating / breach of trust,379,J-117,cjpe_SupremeCourt_2016_721,,,,,,5,DH
+F14-J-004,F14,Haveri_RanebennurTownPS9014/2023,Cheating / breach of trust,379,J-004,aila_C2277,,,,,,4,DH
+F14-J-096,F14,Haveri_RanebennurTownPS9014/2023,Cheating / breach of trust,379,J-096,aila_C1058,,3,5,,3,,B|D|BH
+F14-J-287,F14,Haveri_RanebennurTownPS9014/2023,Cheating / breach of trust,379,J-287,train_1718,,,1,,,1,D|DH
+F14-J-199,F14,Haveri_RanebennurTownPS9014/2023,Cheating / breach of trust,379,J-199,train_2041,,4,,,4,,B|BH
+F15-J-244,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-244,aila_C2328,,,,5,,,AH
+F15-J-008,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-008,train_210,4,,,,,,A
+F15-J-193,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-193,aila_C678,1,,,,,,A
+F15-J-017,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-017,aila_C829,,,,2,,,AH
+F15-J-147,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-147,train_1983,,1,1,,1,1,B|D|BH|DH
+F15-J-112,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-112,cjpe_Delhi_District_Court_2007_2020_2015_3621,3,,,,,,A
+F15-J-304,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-304,aila_C1092,5,,,,,,A
+F15-J-252,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-252,train_660,,4,,,4,,B|BH
+F15-J-199,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-199,train_2041,,2,3,,2,3,B|D|BH|DH
+F15-J-215,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-215,train_1615,,5,,,5,,B|BH
+F15-J-041,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-041,train_1471,2,,,,,,A
+F15-J-201,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-201,aila_C2611,,,2,4,,2,D|AH|DH
+F15-J-204,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-204,cjpe_Tripura_HC_2017_406,,,4,,,5,D|DH
+F15-J-101,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-101,aila_C2700,,,,3,,,AH
+F15-J-058,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-058,aila_C307,,,,1,,,AH
+F15-J-257,F15,Gadag_RonPS9015/2023,Cheating / breach of trust,409 420 467 468 471 477A,J-257,train_1832,,3,5,,3,4,B|D|BH|DH
+F16-J-131,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-131,aila_C1253,1,,,,,,A
+F16-J-252,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-252,train_660,,5,,,5,,B|BH
+F16-J-004,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-004,aila_C2277,,,4,,,4,D|DH
+F16-J-105,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-105,aila_C182,,,5,,,5,D|DH
+F16-J-313,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-313,train_658,,1,2,,1,2,B|D|BH|DH
+F16-J-206,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-206,aila_C585,3,,,,,,A
+F16-J-087,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-087,train_247,,2,3,,2,3,B|D|BH|DH
+F16-J-203,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-203,train_1554,5,,,,,,A
+F16-J-235,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-235,train_631,4,,,,,,A
+F16-J-033,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-033,train_1152,,,,2,,,AH
+F16-J-191,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-191,aila_C456,,,,4,,,AH
+F16-J-223,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-223,aila_C1710,,,,3,,,AH
+F16-J-139,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-139,train_1550,2,,,,,,A
+F16-J-129,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-129,aila_C2751,,,,5,,,AH
+F16-J-097,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-097,train_1422,,4,,,4,,B|BH
+F16-J-095,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-095,train_1225,,,,1,,,AH
+F16-J-147,F16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,120B 34 420,J-147,train_1983,,3,1,,3,1,B|D|BH|DH
+F17-J-177,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-177,aila_C1483,,,,4,,,AH
+F17-J-089,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-089,train_1011,,,,2,,,AH
+F17-J-266,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-266,train_2116,,5,,,5,,B|BH
+F17-J-194,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-194,train_139,,,,5,,,AH
+F17-J-207,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-207,train_1689,,4,3,,4,4,B|D|BH|DH
+F17-J-139,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-139,train_1550,4,,,,,,A
+F17-J-068,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-068,train_70,,,,,,5,DH
+F17-J-290,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-290,train_364,1,,,,,,A
+F17-J-065,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-065,cjpe_Madras_HC_1800_290,,,1,,,1,D|DH
+F17-J-100,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-100,train_1730,,,2,,,2,D|DH
+F17-J-117,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-117,cjpe_SupremeCourt_2016_721,,,5,,,,D
+F17-J-097,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-097,train_1422,,1,4,,1,3,B|D|BH|DH
+F17-J-069,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-069,train_32,,3,,,3,,B|BH
+F17-J-013,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-013,aila_C2681,,,,3,,,AH
+F17-J-138,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-138,train_1939,3,,,,,,A
+F17-J-316,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-316,train_565,,,,1,,,AH
+F17-J-136,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-136,aila_C2853,,2,,,2,,B|BH
+F17-J-165,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-165,train_1838,2,,,,,,A
+F17-J-060,F17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,406 420 468 471,J-060,train_789,5,,,,,,A
+F18-J-157,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-157,train_50,5,,,,,,A
+F18-J-203,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-203,train_1554,,,,5,,,AH
+F18-J-131,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-131,aila_C1253,,,,1,,,AH
+F18-J-004,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-004,aila_C2277,,,4,,,5,D|DH
+F18-J-147,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-147,train_1983,,4,1,,4,1,B|D|BH|DH
+F18-J-196,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-196,train_10,,3,,,3,,B|BH
+F18-J-271,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-271,train_241,,,2,,,2,D|DH
+F18-J-121,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-121,train_1530,,2,5,,2,4,B|D|BH|DH
+F18-J-135,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-135,train_1683,,1,3,,1,3,B|D|BH|DH
+F18-J-235,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-235,train_631,,,,4,,,AH
+F18-J-125,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-125,train_993,3,,,,,,A
+F18-J-139,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-139,train_1550,1,,,2,,,A|AH
+F18-J-302,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-302,cjpe_Punjab_Harayana_HC_2008_1596,4,,,,,,A
+F18-J-206,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-206,aila_C585,,,,3,,,AH
+F18-J-097,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-097,train_1422,,5,,,5,,B|BH
+F18-J-192,F18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,120B 34 406 420,J-192,train_397,2,,,,,,A
+F19-J-147,F19,Koppal_GangavathiTownPS9019/2023,Cheque dishonour (NI Act s.138),,J-147,train_1983,,,1,,,1,D|DH
+F19-J-110,F19,Koppal_GangavathiTownPS9019/2023,Cheque dishonour (NI Act s.138),,J-110,train_1592,,5,,,5,,B|BH
+F19-J-196,F19,Koppal_GangavathiTownPS9019/2023,Cheque dishonour (NI Act s.138),,J-196,train_10,,1,2,,1,2,B|D|BH|DH
+F19-J-172,F19,Koppal_GangavathiTownPS9019/2023,Cheque dishonour (NI Act s.138),,J-172,aila_C1461,,,3,,,3,D|DH
+F19-J-232,F19,Koppal_GangavathiTownPS9019/2023,Cheque dishonour (NI Act s.138),,J-232,train_1935,,4,,,4,,B|BH
+F19-J-271,F19,Koppal_GangavathiTownPS9019/2023,Cheque dishonour (NI Act s.138),,J-271,train_241,,,4,,,4,D|DH
+F19-J-121,F19,Koppal_GangavathiTownPS9019/2023,Cheque dishonour (NI Act s.138),,J-121,train_1530,,3,,,3,,B|BH
+F19-J-219,F19,Koppal_GangavathiTownPS9019/2023,Cheque dishonour (NI Act s.138),,J-219,train_1320,,2,5,,2,5,B|D|BH|DH
+F20-J-264,F20,Bidar_BasavakalyanTownPS9020/2022,Cheque dishonour (NI Act s.138),420,J-264,train_920,2,,,,,,A
+F20-J-147,F20,Bidar_BasavakalyanTownPS9020/2022,Cheque dishonour (NI Act s.138),420,J-147,train_1983,,2,1,,2,1,B|D|BH|DH
+F20-J-231,F20,Bidar_BasavakalyanTownPS9020/2022,Cheque dishonour (NI Act s.138),420,J-231,train_1815,,3,4,,3,3,B|D|BH|DH
+F20-J-172,F20,Bidar_BasavakalyanTownPS9020/2022,Cheque dishonour (NI Act s.138),420,J-172,aila_C1461,,,,,,4,DH
+F20-J-087,F20,Bidar_BasavakalyanTownPS9020/2022,Cheque dishonour (NI Act s.138),420,J-087,train_247,,5,,,5,,B|BH
+F20-J-127,F20,Bidar_BasavakalyanTownPS9020/2022,Cheque dishonour (NI Act s.138),420,J-127,aila_C958,,4,,,4,,B|BH
+F20-J-238,F20,Bidar_BasavakalyanTownPS9020/2022,Cheque dishonour (NI Act s.138),420,J-238,train_374,1,,,,,,A
+F20-J-280,F20,Bidar_BasavakalyanTownPS9020/2022,Cheque dishonour (NI Act s.138),420,J-280,train_1432,4,,,,,,A
+F20-J-315,F20,Bidar_BasavakalyanTownPS9020/2022,Cheque dishonour (NI Act s.138),420,J-315,train_419,,,3,,,5,D|DH
+F20-J-271,F20,Bidar_BasavakalyanTownPS9020/2022,Cheque dishonour (NI Act s.138),420,J-271,train_241,,,5,,,,D
+F20-J-099,F20,Bidar_BasavakalyanTownPS9020/2022,Cheque dishonour (NI Act s.138),420,J-099,train_1290,3,,,,,,A
+F20-J-275,F20,Bidar_BasavakalyanTownPS9020/2022,Cheque dishonour (NI Act s.138),420,J-275,train_1469,5,,,,,,A
+F20-J-274,F20,Bidar_BasavakalyanTownPS9020/2022,Cheque dishonour (NI Act s.138),420,J-274,train_1999,,1,2,,1,2,B|D|BH|DH
+F21-J-147,F21,BengaluruCity_PeenyaPS9021/2023,Cheque dishonour (NI Act s.138),,J-147,train_1983,,,1,,,1,D|DH
+F21-J-026,F21,BengaluruCity_PeenyaPS9021/2023,Cheque dishonour (NI Act s.138),,J-026,train_1213,,5,,,5,,B|BH
+F21-J-073,F21,BengaluruCity_PeenyaPS9021/2023,Cheque dishonour (NI Act s.138),,J-073,train_99,,4,,,4,,B|BH
+F21-J-077,F21,BengaluruCity_PeenyaPS9021/2023,Cheque dishonour (NI Act s.138),,J-077,train_1344,,2,,,2,,B|BH
+F21-J-086,F21,BengaluruCity_PeenyaPS9021/2023,Cheque dishonour (NI Act s.138),,J-086,train_1965,,1,3,,1,3,B|D|BH|DH
+F21-J-285,F21,BengaluruCity_PeenyaPS9021/2023,Cheque dishonour (NI Act s.138),,J-285,cjpe_Madras_HC_2009_3168,,,5,,,5,D|DH
+F21-J-227,F21,BengaluruCity_PeenyaPS9021/2023,Cheque dishonour (NI Act s.138),,J-227,train_138,,3,,,3,,B|BH
+F21-J-156,F21,BengaluruCity_PeenyaPS9021/2023,Cheque dishonour (NI Act s.138),,J-156,train_411,,,4,,,4,D|DH
+F21-J-315,F21,BengaluruCity_PeenyaPS9021/2023,Cheque dishonour (NI Act s.138),,J-315,train_419,,,2,,,2,D|DH
+F22-J-005,F22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),447 504 506,J-005,cjpe_Bombay_HC_2011_668,4,,,,,,A
+F22-J-251,F22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),447 504 506,J-251,cjpe_karnataka_HC_2018_1515,,,,5,,,AH
+F22-J-124,F22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),447 504 506,J-124,train_744,,,,3,,,AH
+F22-J-172,F22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),447 504 506,J-172,aila_C1461,,,3,,,1,D|DH
+F22-J-221,F22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),447 504 506,J-221,cjpe_Gujarati_HC_2017_2052,3,,,,,,A
+F22-J-205,F22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),447 504 506,J-205,cjpe_Bangalore_District_Court_2015_2020_2019_1750,1,,,,,,A
+F22-J-158,F22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),447 504 506,J-158,train_504,,,,2,,,AH
+F22-J-243,F22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),447 504 506,J-243,cjpe_Bombay_HC_1971_128,5,,,,,,A
+F22-J-025,F22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),447 504 506,J-025,train_1228,,,,4,,,AH
+F22-J-026,F22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),447 504 506,J-026,train_1213,,4,5,,4,5,B|D|BH|DH
+F22-J-252,F22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),447 504 506,J-252,train_660,,2,2,,2,3,B|D|BH|DH
+F22-J-083,F22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),447 504 506,J-083,train_1045,,5,,,5,,B|BH
+F22-J-247,F22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),447 504 506,J-247,train_623,,1,1,,1,2,B|D|BH|DH
+F22-J-269,F22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),447 504 506,J-269,train_897,,3,4,,3,4,B|D|BH|DH
+F22-J-048,F22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),447 504 506,J-048,cjpe_Bangalore_District_Court_2015_2020_2017_4063,2,,,,,,A
+F22-J-255,F22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),447 504 506,J-255,train_35,,,,1,,,AH
+F23-J-264,F23,KGF_BangarpetPS9023/2024,Cheque dishonour (NI Act s.138),420,J-264,train_920,2,,,,,,A
+F23-J-315,F23,KGF_BangarpetPS9023/2024,Cheque dishonour (NI Act s.138),420,J-315,train_419,,5,1,,5,1,B|D|BH|DH
+F23-J-026,F23,KGF_BangarpetPS9023/2024,Cheque dishonour (NI Act s.138),420,J-026,train_1213,,1,5,,1,4,B|D|BH|DH
+F23-J-280,F23,KGF_BangarpetPS9023/2024,Cheque dishonour (NI Act s.138),420,J-280,train_1432,4,,,,,,A
+F23-J-277,F23,KGF_BangarpetPS9023/2024,Cheque dishonour (NI Act s.138),420,J-277,train_1944,,2,,,2,5,B|BH|DH
+F23-J-271,F23,KGF_BangarpetPS9023/2024,Cheque dishonour (NI Act s.138),420,J-271,train_241,,,2,,,2,D|DH
+F23-J-156,F23,KGF_BangarpetPS9023/2024,Cheque dishonour (NI Act s.138),420,J-156,train_411,,,3,,,3,D|DH
+F23-J-232,F23,KGF_BangarpetPS9023/2024,Cheque dishonour (NI Act s.138),420,J-232,train_1935,,3,,,3,,B|BH
+F23-J-099,F23,KGF_BangarpetPS9023/2024,Cheque dishonour (NI Act s.138),420,J-099,train_1290,3,,,,,,A
+F23-J-252,F23,KGF_BangarpetPS9023/2024,Cheque dishonour (NI Act s.138),420,J-252,train_660,,4,,,4,,B|BH
+F23-J-238,F23,KGF_BangarpetPS9023/2024,Cheque dishonour (NI Act s.138),420,J-238,train_374,1,,,,,,A
+F23-J-275,F23,KGF_BangarpetPS9023/2024,Cheque dishonour (NI Act s.138),420,J-275,train_1469,5,,,,,,A
+F23-J-052,F23,KGF_BangarpetPS9023/2024,Cheque dishonour (NI Act s.138),420,J-052,aila_C1114,,,4,,,,D
+F24-J-211,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-211,aila_C744,,5,4,,5,4,B|D|BH|DH
+F24-J-163,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-163,cjpe_Punjab_Harayana_HC_2018_2689,,,,2,,,AH
+F24-J-324,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-324,cjpe_Punjab_Harayana_HC_2018_273,,,,3,,,AH
+F24-J-098,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-098,aila_C2445,4,,,,,,A
+F24-J-012,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-012,train_554,3,,,,,,A
+F24-J-010,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-010,train_1776,5,,,,,,A
+F24-J-288,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-288,train_731,,1,,,1,,B|BH
+F24-J-062,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-062,aila_C2747,,3,,,3,,B|BH
+F24-J-103,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-103,aila_C2538,,4,3,,4,3,B|D|BH|DH
+F24-J-153,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-153,aila_C2128,,,5,,,5,D|DH
+F24-J-295,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-295,train_931,,,,5,,,AH
+F24-J-228,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-228,aila_C2520,,2,2,,2,2,B|D|BH|DH
+F24-J-273,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-273,train_673,,,,4,,,AH
+F24-J-167,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-167,train_900,,,,1,,,AH
+F24-J-292,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-292,aila_C1882,2,,1,,,1,A|D|DH
+F24-J-119,F24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,323 34 498A 504 506,J-119,train_1842,1,,,,,,A
+F25-J-023,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-023,train_1207,3,,,,,,A
+F25-J-307,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-307,cjpe_Delhi_District_Court_2007_2020_2018_430,,,,1,,,AH
+F25-J-076,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-076,cjpe_karnataka_HC_2019_2103,5,,,,,,A
+F25-J-174,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-174,cjpe_Delhi_HC_Orders_2018_2020_2017_4575,,,,3,,,AH
+F25-J-319,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-319,train_732,,2,,,2,,B|BH
+F25-J-228,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-228,aila_C2520,,1,1,,1,1,B|D|BH|DH
+F25-J-036,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-036,cjpe_MP_HC_2014_1771,,,,5,,,AH
+F25-J-070,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-070,aila_C498,,,5,,,4,D|DH
+F25-J-263,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-263,aila_C2354,,3,3,,3,3,B|D|BH|DH
+F25-J-103,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-103,aila_C2538,,4,2,,4,2,B|D|BH|DH
+F25-J-261,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-261,train_928,2,,,,,,A
+F25-J-229,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-229,aila_C1996,,5,,,5,,B|BH
+F25-J-292,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-292,aila_C1882,,,,,,5,DH
+F25-J-141,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-141,cjpe_karnataka_HC_2018_737,4,,,,,,A
+F25-J-002,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-002,cjpe_Chattisgarh_HC_ChattisHC_2015_1893,,,,4,,,AH
+F25-J-018,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-018,aila_C284,,,4,,,,D
+F25-J-074,F25,Ballari_KampliPS9025/2023,Cruelty / dowry,354 509,J-074,aila_C2062,1,,,2,,,A|AH
+F26-J-145,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-145,aila_C1766,,5,,,5,3,B|BH|DH
+F26-J-104,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-104,aila_C2169,2,,,2,,,A|AH
+F26-J-085,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-085,aila_C2274,3,,,3,,,A|AH
+F26-J-308,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-308,aila_C2102,,,,4,,,AH
+F26-J-263,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-263,aila_C2354,4,1,1,5,1,1,A|B|D|AH|BH|DH
+F26-J-126,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-126,aila_C233,5,,,,,,A
+F26-J-118,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-118,aila_C1274,,4,,,4,,B|BH
+F26-J-279,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-279,aila_C1904,1,,,1,,,A|AH
+F26-J-018,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-018,aila_C284,,2,2,,2,2,B|D|BH|DH
+F26-J-094,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-094,aila_C2632,,3,4,,3,5,B|D|BH|DH
+F26-J-228,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-228,aila_C2520,,,3,,,4,D|DH
+F26-J-113,F26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,306 34 498A,J-113,aila_C363,,,5,,,,D
+F27-J-093,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-093,aila_C1464,,5,,,5,,B|BH
+F27-J-114,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-114,aila_C2577,,,,4,,,AH
+F27-J-183,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-183,aila_C1515,,,,3,,,AH
+F27-J-299,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-299,aila_C848,,,,2,,,AH
+F27-J-107,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-107,aila_C2072,2,,,,,,A
+F27-J-263,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-263,aila_C2354,,2,4,,2,,B|D|BH
+F27-J-228,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-228,aila_C2520,,,2,,,2,D|DH
+F27-J-216,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-216,aila_C2774,,,,5,,,AH
+F27-J-001,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-001,aila_C2910,3,,,,,,A
+F27-J-211,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-211,aila_C744,,,3,,,,D
+F27-J-056,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-056,aila_C255,,1,1,,1,1,B|D|BH|DH
+F27-J-152,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-152,aila_C780,4,,,,,,A
+F27-J-181,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-181,aila_C403,5,,,,,,A
+F27-J-032,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-032,aila_C960,1,,,,,,A
+F27-J-195,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-195,aila_C897,,,,,,3,DH
+F27-J-094,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-094,aila_C2632,,4,,,4,5,B|BH|DH
+F27-J-312,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-312,train_1573,,,,1,,,AH
+F27-J-319,F27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,201 302 304B 34 498A,J-319,train_732,,3,5,,3,4,B|D|BH|DH
+F28-J-099,F28,BelagaviCity_MalmarutiPS9028/2023,Theft / house-breaking / robbery,420,J-099,train_1290,3,,,,,,A
+F28-J-239,F28,BelagaviCity_MalmarutiPS9028/2023,Theft / house-breaking / robbery,420,J-239,cjpe_Bangalore_District_Court_2015_2020_2017_1026,,,2,,,2,D|DH
+F28-J-087,F28,BelagaviCity_MalmarutiPS9028/2023,Theft / house-breaking / robbery,420,J-087,train_247,,4,,,4,,B|BH
+F28-J-275,F28,BelagaviCity_MalmarutiPS9028/2023,Theft / house-breaking / robbery,420,J-275,train_1469,5,,,,,,A
+F28-J-280,F28,BelagaviCity_MalmarutiPS9028/2023,Theft / house-breaking / robbery,420,J-280,train_1432,4,,,,,,A
+F28-J-268,F28,BelagaviCity_MalmarutiPS9028/2023,Theft / house-breaking / robbery,420,J-268,train_1824,,2,3,,2,4,B|D|BH|DH
+F28-J-297,F28,BelagaviCity_MalmarutiPS9028/2023,Theft / house-breaking / robbery,420,J-297,cjpe_karnataka_HC_2019_2447,,1,1,,1,1,B|D|BH|DH
+F28-J-264,F28,BelagaviCity_MalmarutiPS9028/2023,Theft / house-breaking / robbery,420,J-264,train_920,2,,,,,,A
+F28-J-222,F28,BelagaviCity_MalmarutiPS9028/2023,Theft / house-breaking / robbery,420,J-222,cjpe_SupremeCourt_2003_608,,,4,,,3,D|DH
+F28-J-189,F28,BelagaviCity_MalmarutiPS9028/2023,Theft / house-breaking / robbery,420,J-189,train_1715,,5,,,5,,B|BH
+F28-J-238,F28,BelagaviCity_MalmarutiPS9028/2023,Theft / house-breaking / robbery,420,J-238,train_374,1,,,,,,A
+F28-J-172,F28,BelagaviCity_MalmarutiPS9028/2023,Theft / house-breaking / robbery,420,J-172,aila_C1461,,3,5,,3,5,B|D|BH|DH
+F29-J-029,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-029,aila_C2904,,,5,,,4,D|DH
+F29-J-031,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-031,train_1626,,1,1,,1,1,B|D|BH|DH
+F29-J-254,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-254,train_1577,1,,,,,,A
+F29-J-321,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-321,aila_C2025,4,,,,,,A
+F29-J-303,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-303,train_827,,,,4,,,AH
+F29-J-133,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-133,cjpe_Himachal_HC_2018_4476,,4,,,4,,B|BH
+F29-J-214,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-214,train_218,,,,1,,,AH
+F29-J-115,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-115,aila_C2505,2,,,,,,A
+F29-J-063,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-063,train_1921,,5,,,5,,B|BH
+F29-J-038,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-038,train_918,,,,5,,,AH
+F29-J-108,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-108,aila_C1526,3,,,,,,A
+F29-J-212,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-212,aila_C801,,,4,,,,D
+F29-J-172,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-172,aila_C1461,,,,,,5,DH
+F29-J-265,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-265,train_428,,,,2,,,AH
+F29-J-082,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-082,aila_C2423,5,,,,,,A
+F29-J-084,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-084,train_1571,,2,3,,2,3,B|D|BH|DH
+F29-J-075,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-075,train_1816,,3,,,3,,B|BH
+F29-J-186,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-186,train_768,,,,3,,,AH
+F29-J-233,F29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,34 392,J-233,train_1330,,,2,,,2,D|DH
+F30-J-200,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-200,train_348,,,2,,,2,D|DH
+F30-J-133,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-133,cjpe_Himachal_HC_2018_4476,,3,,,3,,B|BH
+F30-J-234,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-234,train_750,4,,,,,,A
+F30-J-007,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-007,train_1227,2,,,,,,A
+F30-J-246,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-246,train_1765,3,,,,,,A
+F30-J-087,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-087,train_247,,2,5,,2,5,B|D|BH|DH
+F30-J-323,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-323,train_1977,,,3,,,3,D|DH
+F30-J-318,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-318,train_447,,4,,,4,,B|BH
+F30-J-019,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-019,train_1091,,1,1,,1,1,B|D|BH|DH
+F30-J-109,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-109,train_1197,5,,,,,,A
+F30-J-160,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-160,train_745,,,4,,,4,D|DH
+F30-J-088,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-088,train_1834,,5,,,5,,B|BH
+F30-J-064,F30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,379,J-064,train_563,1,,,,,,A

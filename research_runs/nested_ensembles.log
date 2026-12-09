@@ -1,0 +1,46 @@
+full fold 1 completed; selected lgb4 original_plus_cross_encoder
+full fold 2 completed; selected xgb2 original_plus_cross_encoder
+full fold 3 completed; selected rank_ensemble original_plus_cross_encoder
+full fold 4 completed; selected random_forest original_20
+full fold 5 completed; selected lgb8 original_plus_cross_encoder
+masked fold 1 completed; selected lgb8 original_plus_cross_encoder
+masked fold 2 completed; selected lgb8 original_20
+masked fold 3 completed; selected random_forest original_plus_cross_encoder
+masked fold 4 completed; selected xgb2 original_plus_cross_encoder
+masked fold 5 completed; selected lgb4 original_20
+[
+  {
+    "condition": "full",
+    "n": 30,
+    "ndcg5": {
+      "legacy": 0.6483830953659394,
+      "nested_selected": 0.6673170169452597
+    },
+    "recall5": {
+      "legacy": 0.42487329663800255,
+      "nested_selected": 0.414880419145125
+    },
+    "paired_delta": 0.018933921579320185,
+    "paired_ci95": [
+      -0.09326709658562202,
+      0.1239400840094352
+    ]
+  },
+  {
+    "condition": "masked",
+    "n": 30,
+    "ndcg5": {
+      "legacy": 0.5992018243592694,
+      "nested_selected": 0.6542349046980757
+    },
+    "recall5": {
+      "legacy": 0.3996869089516148,
+      "nested_selected": 0.41751639428110016
+    },
+    "paired_delta": 0.05503308033880627,
+    "paired_ci95": [
+      -0.023626377344365342,
+      0.13461645946472095
+    ]
+  }
+]

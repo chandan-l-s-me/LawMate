@@ -1,0 +1,33 @@
+Ollama : http://127.0.0.1:11435
+Model  : legal-drafter
+Status : ready
+
+[1/2] translating Kannada -> English ...
+      (17s)
+On the date of 02/01/2021, at approximately 09:30 hours in the night, my house was found to be missing a motor cycle with registration number KA-01-AB-1234. Upon inspection at 06:00 hours in the morning, it was discovered that the motor cycle was not present.
+
+[2/2] drafting a criminal complaint ...
+      (26s)
+1. That the complainant submits that on 02 January 2021, at approximately 09:30 hours in the night, his house was found to be missing a motor cycle with registration number KA-01-AB-1234.
+
+2. That thereafter, upon inspection at 06:00 hours in the morning of the same day, it was discovered that the motor cycle was not present in its usual place within the premises of the complainant's residence.
+
+3. That the complainant had parked the motor cycle in front of his house and had locked it properly before going to bed, but when he woke up in the morning, he found that the motor cycle was missing.
+
+4. That the complainant has no knowledge or information about any person who may have taken possession of the motor cycle, nor does he know anyone who may have been involved in the theft of the motor cycle.
+
+5. That the complainant is of the opinion that the motor cycle was stolen from his residence, as there were no signs of forced entry or exit from the premises, and the motor cycle was not found anywhere else.
+
+6. That the complainant is of the opinion that the accused, who is known to him, may be responsible for the theft of the motor cycle, as they are aware of the complainant's whereabouts on the date of the incident.
+
+7. That the complainant is of the opinion that the accused committed the offence under Section 379 of the Indian Penal Code (IPC), which deals with "Theft".
+
+8. That the complainant is of the opinion that the accused committed the offence under Section 379 of the IPC, as they took away the property belonging to the complainant without permission.
+
+9. That the complainant is of the opinion that the accused committed the offence under Section 379 of the IPC, as they caused loss to the complainant by taking away his property.
+
+10. That the complainant prays that this Honourable Court take cognizance of the complaint and direct the police to investigate the matter further, and if necessary, arrest the accused and bring them to trial.
+
+────────────────────────────────────────────────────────────
+SELFTEST PASSED
+No repetition: the draft ended on its own.

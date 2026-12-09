@@ -1,0 +1,48 @@
+full fold 1 completed; inner winner {'family': 'pairwise', 'c': '1'} cross
+full fold 2 completed; inner winner {'family': 'xgb', 'size': 2, 'trees': 100} local
+full fold 3 completed; inner winner {'family': 'xgb', 'size': 2, 'trees': 300} cross
+full fold 4 completed; inner winner {'family': 'xgb', 'size': 1, 'trees': 300} cross
+full fold 5 completed; inner winner {'family': 'pairwise', 'c': '1'} local
+masked fold 1 completed; inner winner {'family': 'pairwise', 'c': '1'} local
+masked fold 2 completed; inner winner {'family': 'pairwise', 'c': '0.01'} cross
+masked fold 3 completed; inner winner {'family': 'xgb', 'size': 2, 'trees': 300} local
+masked fold 4 completed; inner winner {'family': 'xgb', 'size': 3, 'trees': 300} local
+masked fold 5 completed; inner winner {'family': 'xgb', 'size': 3, 'trees': 300} local
+                            precision      ndcg    recall
+condition method         k                               
+full      A              3   0.644444  0.567174  0.198054
+                         5   0.653333  0.606259  0.349999
+          B              3   0.455556  0.467927  0.190721
+                         5   0.420000  0.475647  0.285303
+          D              3   0.711111  0.610652  0.266384
+                         5   0.660000  0.634634  0.436989
+          bagged_boost_8 3   0.800000  0.718474  0.283991
+                         5   0.760000  0.743924  0.482261
+          best_ndcg      3   0.766667  0.691791  0.270102
+                         5   0.780000  0.748788  0.496680
+          best_precision 3   0.800000  0.710790  0.290062
+                         5   0.780000  0.754453  0.503888
+          boost_only     3   0.788889  0.707289  0.277602
+                         5   0.766667  0.745855  0.476680
+          family_fusion  3   0.788889  0.692587  0.284454
+                         5   0.786667  0.741897  0.507235
+          top3_equal     3   0.788889  0.696876  0.284454
+                         5   0.793333  0.751648  0.513902
+masked    AH             3   0.444444  0.357273  0.123925
+                         5   0.400000  0.356134  0.185873
+          BH             3   0.455556  0.467927  0.190721
+                         5   0.420000  0.475647  0.285303
+          DH             3   0.644444  0.571691  0.231650
+                         5   0.626667  0.591061  0.415650
+          bagged_boost_8 3   0.711111  0.671566  0.284866
+                         5   0.673333  0.655037  0.440279
+          best_ndcg      3   0.688889  0.667687  0.281771
+                         5   0.673333  0.672795  0.442224
+          best_precision 3   0.711111  0.672282  0.289097
+                         5   0.660000  0.661906  0.434258
+          boost_only     3   0.688889  0.671663  0.277605
+                         5   0.686667  0.681337  0.447779
+          family_fusion  3   0.688889  0.664023  0.281468
+                         5   0.660000  0.664407  0.437160
+          top3_equal     3   0.677778  0.662612  0.269335
+                         5   0.646667  0.653503  0.427993

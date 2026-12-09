@@ -1,0 +1,103 @@
+{
+  "status": "Exploratory development; no independent >=0.800 claim",
+  "validation": [
+    {
+      "condition": "full",
+      "weight": 1.0,
+      "validation_firs": 10,
+      "ndcg5": {
+        "cross_encoder_only": 0.6146102171944932,
+        "legacy": 0.644017258427846,
+        "selected_cross_encoder_fusion": 0.6146102171944932
+      },
+      "recall5": {
+        "cross_encoder_only": 0.3570254745254745,
+        "legacy": 0.4072202797202797,
+        "selected_cross_encoder_fusion": 0.3570254745254745
+      },
+      "paired_delta": -0.029407041233352898,
+      "paired_ci95": [
+        -0.11569694103161555,
+        0.06826267290860401
+      ]
+    },
+    {
+      "condition": "masked",
+      "weight": 0.75,
+      "validation_firs": 10,
+      "ndcg5": {
+        "cross_encoder_only": 0.49512130024507117,
+        "legacy": 0.5966832999594974,
+        "selected_cross_encoder_fusion": 0.5371237420763189
+      },
+      "recall5": {
+        "cross_encoder_only": 0.27222277722277727,
+        "legacy": 0.38952547452547454,
+        "selected_cross_encoder_fusion": 0.3286488511488511
+      },
+      "paired_delta": -0.059559557883178536,
+      "paired_ci95": [
+        -0.1064717318021542,
+        -0.0006774973762787425
+      ]
+    }
+  ],
+  "training_selection": [
+    {
+      "condition": "full",
+      "weight": 0.0,
+      "training_ndcg5": 0.6505660138349861
+    },
+    {
+      "condition": "full",
+      "weight": 0.25,
+      "training_ndcg5": 0.6683337915066314
+    },
+    {
+      "condition": "full",
+      "weight": 0.5,
+      "training_ndcg5": 0.7022789112153672
+    },
+    {
+      "condition": "full",
+      "weight": 0.75,
+      "training_ndcg5": 0.7325209627056307
+    },
+    {
+      "condition": "full",
+      "weight": 1.0,
+      "training_ndcg5": 0.7391404946925684
+    },
+    {
+      "condition": "masked",
+      "weight": 0.0,
+      "training_ndcg5": 0.6004610865591553
+    },
+    {
+      "condition": "masked",
+      "weight": 0.25,
+      "training_ndcg5": 0.6269218329503279
+    },
+    {
+      "condition": "masked",
+      "weight": 0.5,
+      "training_ndcg5": 0.6438736548746841
+    },
+    {
+      "condition": "masked",
+      "weight": 0.75,
+      "training_ndcg5": 0.6826485992814387
+    },
+    {
+      "condition": "masked",
+      "weight": 1.0,
+      "training_ndcg5": 0.6718764153913475
+    }
+  ],
+  "query_truncation_pairs": 323,
+  "pairs": 455,
+  "model": {
+    "repo": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+  }
+}

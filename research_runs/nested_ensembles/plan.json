@@ -1,0 +1,33 @@
+{
+  "status": "Retrospective development, never independent confirmation",
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "configurations": [
+    "lgb4",
+    "lgb8",
+    "xgb2",
+    "xgb3",
+    "extra_trees",
+    "random_forest",
+    "bagged_lgb",
+    "rank_ensemble"
+  ],
+  "feature_sets": [
+    "original_20",
+    "original_plus_cross_encoder"
+  ],
+  "bootstrap": "8 resamples of whole training FIR groups; no copies in held-out groups",
+  "metric": "nDCG@5; gain=2**mean(original grades)-1; unchanged original union IDCG",
+  "lightgbm_label_gain": [
+    0.0,
+    0.41421356237309515,
+    1.0,
+    1.8284271247461903,
+    3.0,
+    4.656854249492381,
+    7.0
+  ],
+  "xgboost_gain": "exponential targets, linear internal gain",
+  "source_feature_sha256": "ebae9e5c70029f5baab5c94610843cd4f2605fe5ea426deec67bda2c66a77b4f",
+  "selection": "Choose config and features on inner folds only, then predict excluded outer FIRs"
+}

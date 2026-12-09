@@ -1,0 +1,301 @@
+fir,offence_type,system,semantic_weight,nDCG@5_lower,P@5_lower,P@5_upper,ungraded
+F01,Murder / attempt to murder,LawMate as graded,0.4,0.7712041837384227,1.0,1.0,0
+F01,Murder / attempt to murder,LawMate as graded,0.45,0.8119740823406825,1.0,1.0,0
+F01,Murder / attempt to murder,LawMate as graded,0.5,0.8334476986491034,1.0,1.0,0
+F01,Murder / attempt to murder,LawMate as graded,0.55,0.8334476986491034,1.0,1.0,0
+F01,Murder / attempt to murder,LawMate as graded,0.6,0.8334476986491034,1.0,1.0,0
+F01,Murder / attempt to murder,LawMate act-aware,0.4,0.7712041837384227,1.0,1.0,0
+F01,Murder / attempt to murder,LawMate act-aware,0.45,0.8119740823406825,1.0,1.0,0
+F01,Murder / attempt to murder,LawMate act-aware,0.5,0.8334476986491034,1.0,1.0,0
+F01,Murder / attempt to murder,LawMate act-aware,0.55,0.8334476986491034,1.0,1.0,0
+F01,Murder / attempt to murder,LawMate act-aware,0.6,0.8334476986491034,1.0,1.0,0
+F02,Murder / attempt to murder,LawMate as graded,0.4,0.7925715118249294,1.0,1.0,0
+F02,Murder / attempt to murder,LawMate as graded,0.45,0.7743618471385431,1.0,1.0,0
+F02,Murder / attempt to murder,LawMate as graded,0.5,0.7743618471385431,1.0,1.0,0
+F02,Murder / attempt to murder,LawMate as graded,0.55,0.780212185568071,1.0,1.0,0
+F02,Murder / attempt to murder,LawMate as graded,0.6,0.686200567688269,1.0,1.0,0
+F02,Murder / attempt to murder,LawMate act-aware,0.4,0.7925715118249294,1.0,1.0,0
+F02,Murder / attempt to murder,LawMate act-aware,0.45,0.7743618471385431,1.0,1.0,0
+F02,Murder / attempt to murder,LawMate act-aware,0.5,0.7743618471385431,1.0,1.0,0
+F02,Murder / attempt to murder,LawMate act-aware,0.55,0.780212185568071,1.0,1.0,0
+F02,Murder / attempt to murder,LawMate act-aware,0.6,0.686200567688269,1.0,1.0,0
+F03,Murder / attempt to murder,LawMate as graded,0.4,0.8061632813563381,1.0,1.0,0
+F03,Murder / attempt to murder,LawMate as graded,0.45,0.8171109391387152,1.0,1.0,0
+F03,Murder / attempt to murder,LawMate as graded,0.5,0.8171109391387152,1.0,1.0,0
+F03,Murder / attempt to murder,LawMate as graded,0.55,0.8920852691457677,1.0,1.0,0
+F03,Murder / attempt to murder,LawMate as graded,0.6,0.8920852691457677,1.0,1.0,0
+F03,Murder / attempt to murder,LawMate act-aware,0.4,0.8061632813563381,1.0,1.0,0
+F03,Murder / attempt to murder,LawMate act-aware,0.45,0.8171109391387152,1.0,1.0,0
+F03,Murder / attempt to murder,LawMate act-aware,0.5,0.8171109391387152,1.0,1.0,0
+F03,Murder / attempt to murder,LawMate act-aware,0.55,0.8920852691457677,1.0,1.0,0
+F03,Murder / attempt to murder,LawMate act-aware,0.6,0.8920852691457677,1.0,1.0,0
+F04,Murder / attempt to murder,LawMate as graded,0.4,0.7159097120872823,0.6,0.6,0
+F04,Murder / attempt to murder,LawMate as graded,0.45,0.8190542656249111,0.8,0.8,0
+F04,Murder / attempt to murder,LawMate as graded,0.5,0.8061037202073038,0.8,0.8,0
+F04,Murder / attempt to murder,LawMate as graded,0.55,0.6137976137852984,0.4,0.4,0
+F04,Murder / attempt to murder,LawMate as graded,0.6,0.6051267712839963,0.4,0.4,0
+F04,Murder / attempt to murder,LawMate act-aware,0.4,0.7159097120872823,0.6,0.6,0
+F04,Murder / attempt to murder,LawMate act-aware,0.45,0.8190542656249111,0.8,0.8,0
+F04,Murder / attempt to murder,LawMate act-aware,0.5,0.8061037202073038,0.8,0.8,0
+F04,Murder / attempt to murder,LawMate act-aware,0.55,0.6137976137852984,0.4,0.4,0
+F04,Murder / attempt to murder,LawMate act-aware,0.6,0.6051267712839963,0.4,0.4,0
+F05,Murder / attempt to murder,LawMate as graded,0.4,0.4430459249037499,0.6,0.6,0
+F05,Murder / attempt to murder,LawMate as graded,0.45,0.41253056675737004,0.4,0.4,0
+F05,Murder / attempt to murder,LawMate as graded,0.5,0.4041849593698373,0.4,0.4,0
+F05,Murder / attempt to murder,LawMate as graded,0.55,0.47085340836571454,0.6,0.6,0
+F05,Murder / attempt to murder,LawMate as graded,0.6,0.47085340836571454,0.6,0.6,0
+F05,Murder / attempt to murder,LawMate act-aware,0.4,0.4430459249037499,0.6,0.6,0
+F05,Murder / attempt to murder,LawMate act-aware,0.45,0.41253056675737004,0.4,0.4,0
+F05,Murder / attempt to murder,LawMate act-aware,0.5,0.4041849593698373,0.4,0.4,0
+F05,Murder / attempt to murder,LawMate act-aware,0.55,0.47085340836571454,0.6,0.6,0
+F05,Murder / attempt to murder,LawMate act-aware,0.6,0.47085340836571454,0.6,0.6,0
+F06,Murder / attempt to murder,LawMate as graded,0.4,0.6667350764463292,0.8,0.8,0
+F06,Murder / attempt to murder,LawMate as graded,0.45,0.6667350764463292,0.8,0.8,0
+F06,Murder / attempt to murder,LawMate as graded,0.5,0.6228445908167596,0.6,0.6,0
+F06,Murder / attempt to murder,LawMate as graded,0.55,0.617872555793474,0.6,0.6,0
+F06,Murder / attempt to murder,LawMate as graded,0.6,0.5242440004924078,0.4,0.4,0
+F06,Murder / attempt to murder,LawMate act-aware,0.4,0.6667350764463292,0.8,0.8,0
+F06,Murder / attempt to murder,LawMate act-aware,0.45,0.6667350764463292,0.8,0.8,0
+F06,Murder / attempt to murder,LawMate act-aware,0.5,0.6228445908167596,0.6,0.6,0
+F06,Murder / attempt to murder,LawMate act-aware,0.55,0.617872555793474,0.6,0.6,0
+F06,Murder / attempt to murder,LawMate act-aware,0.6,0.5242440004924078,0.4,0.4,0
+F07,Murder / attempt to murder,LawMate as graded,0.4,0.5688189784009587,0.8,0.8,0
+F07,Murder / attempt to murder,LawMate as graded,0.45,0.4657885163012946,0.6,0.6,0
+F07,Murder / attempt to murder,LawMate as graded,0.5,0.48158770915412524,0.6,0.6,0
+F07,Murder / attempt to murder,LawMate as graded,0.55,0.47894361996831797,0.6,0.6,0
+F07,Murder / attempt to murder,LawMate as graded,0.6,0.4688459224521613,0.6,0.6,0
+F07,Murder / attempt to murder,LawMate act-aware,0.4,0.5688189784009587,0.8,0.8,0
+F07,Murder / attempt to murder,LawMate act-aware,0.45,0.4657885163012946,0.6,0.6,0
+F07,Murder / attempt to murder,LawMate act-aware,0.5,0.48158770915412524,0.6,0.6,0
+F07,Murder / attempt to murder,LawMate act-aware,0.55,0.47894361996831797,0.6,0.6,0
+F07,Murder / attempt to murder,LawMate act-aware,0.6,0.4688459224521613,0.6,0.6,0
+F08,Murder / attempt to murder,LawMate as graded,0.4,0.5247202848750693,0.6,0.6,0
+F08,Murder / attempt to murder,LawMate as graded,0.45,0.5211474015348746,0.6,0.6,0
+F08,Murder / attempt to murder,LawMate as graded,0.5,0.4367091112849799,0.4,0.4,0
+F08,Murder / attempt to murder,LawMate as graded,0.55,0.4308775814476486,0.4,0.4,0
+F08,Murder / attempt to murder,LawMate as graded,0.6,0.49895062283219643,0.4,0.4,0
+F08,Murder / attempt to murder,LawMate act-aware,0.4,0.5253147097262877,0.6,1.0,2
+F08,Murder / attempt to murder,LawMate act-aware,0.45,0.5152090695733269,0.6,1.0,2
+F08,Murder / attempt to murder,LawMate act-aware,0.5,0.42664814078683705,0.6,0.8,1
+F08,Murder / attempt to murder,LawMate act-aware,0.55,0.5335748223257832,0.6,0.8,1
+F08,Murder / attempt to murder,LawMate act-aware,0.6,0.5132860592344456,0.6,0.8,1
+F09,Murder / attempt to murder,LawMate as graded,0.4,0.48983701201199914,1.0,1.0,0
+F09,Murder / attempt to murder,LawMate as graded,0.45,0.4969281478499092,1.0,1.0,0
+F09,Murder / attempt to murder,LawMate as graded,0.5,0.5464862149477183,1.0,1.0,0
+F09,Murder / attempt to murder,LawMate as graded,0.55,0.543316426813847,1.0,1.0,0
+F09,Murder / attempt to murder,LawMate as graded,0.6,0.46577715284864635,1.0,1.0,0
+F09,Murder / attempt to murder,LawMate act-aware,0.4,0.48983701201199914,1.0,1.0,0
+F09,Murder / attempt to murder,LawMate act-aware,0.45,0.4969281478499092,1.0,1.0,0
+F09,Murder / attempt to murder,LawMate act-aware,0.5,0.5464862149477183,1.0,1.0,0
+F09,Murder / attempt to murder,LawMate act-aware,0.55,0.543316426813847,1.0,1.0,0
+F09,Murder / attempt to murder,LawMate act-aware,0.6,0.46577715284864635,1.0,1.0,0
+F10,Murder / attempt to murder,LawMate as graded,0.4,0.6000264594936983,1.0,1.0,0
+F10,Murder / attempt to murder,LawMate as graded,0.45,0.6000264594936983,1.0,1.0,0
+F10,Murder / attempt to murder,LawMate as graded,0.5,0.551149535612372,1.0,1.0,0
+F10,Murder / attempt to murder,LawMate as graded,0.55,0.5446056369747586,1.0,1.0,0
+F10,Murder / attempt to murder,LawMate as graded,0.6,0.5446056369747586,1.0,1.0,0
+F10,Murder / attempt to murder,LawMate act-aware,0.4,0.6000264594936983,1.0,1.0,0
+F10,Murder / attempt to murder,LawMate act-aware,0.45,0.6000264594936983,1.0,1.0,0
+F10,Murder / attempt to murder,LawMate act-aware,0.5,0.551149535612372,1.0,1.0,0
+F10,Murder / attempt to murder,LawMate act-aware,0.55,0.5446056369747586,1.0,1.0,0
+F10,Murder / attempt to murder,LawMate act-aware,0.6,0.5446056369747586,1.0,1.0,0
+F11,Murder / attempt to murder,LawMate as graded,0.4,0.580738641802151,1.0,1.0,0
+F11,Murder / attempt to murder,LawMate as graded,0.45,0.580738641802151,1.0,1.0,0
+F11,Murder / attempt to murder,LawMate as graded,0.5,0.5745339026841639,1.0,1.0,0
+F11,Murder / attempt to murder,LawMate as graded,0.55,0.5477053051463527,1.0,1.0,0
+F11,Murder / attempt to murder,LawMate as graded,0.6,0.5960147656338043,1.0,1.0,0
+F11,Murder / attempt to murder,LawMate act-aware,0.4,0.580738641802151,1.0,1.0,0
+F11,Murder / attempt to murder,LawMate act-aware,0.45,0.580738641802151,1.0,1.0,0
+F11,Murder / attempt to murder,LawMate act-aware,0.5,0.5745339026841639,1.0,1.0,0
+F11,Murder / attempt to murder,LawMate act-aware,0.55,0.5477053051463527,1.0,1.0,0
+F11,Murder / attempt to murder,LawMate act-aware,0.6,0.5960147656338043,1.0,1.0,0
+F12,Murder / attempt to murder,LawMate as graded,0.4,0.611203134948004,1.0,1.0,0
+F12,Murder / attempt to murder,LawMate as graded,0.45,0.5306048975983991,0.8,0.8,0
+F12,Murder / attempt to murder,LawMate as graded,0.5,0.5496351802745013,0.8,0.8,0
+F12,Murder / attempt to murder,LawMate as graded,0.55,0.5190848781632855,0.8,0.8,0
+F12,Murder / attempt to murder,LawMate as graded,0.6,0.5008260793510516,0.6,0.6,0
+F12,Murder / attempt to murder,LawMate act-aware,0.4,0.611203134948004,1.0,1.0,0
+F12,Murder / attempt to murder,LawMate act-aware,0.45,0.5306048975983991,0.8,0.8,0
+F12,Murder / attempt to murder,LawMate act-aware,0.5,0.5496351802745013,0.8,0.8,0
+F12,Murder / attempt to murder,LawMate act-aware,0.55,0.5190848781632855,0.8,0.8,0
+F12,Murder / attempt to murder,LawMate act-aware,0.6,0.5008260793510516,0.6,0.6,0
+F13,Cheating / breach of trust,LawMate as graded,0.4,0.8535622149631715,1.0,1.0,0
+F13,Cheating / breach of trust,LawMate as graded,0.45,0.922963636691062,1.0,1.0,0
+F13,Cheating / breach of trust,LawMate as graded,0.5,0.9260684927438128,1.0,1.0,0
+F13,Cheating / breach of trust,LawMate as graded,0.55,0.8767987290986141,1.0,1.0,0
+F13,Cheating / breach of trust,LawMate as graded,0.6,0.8469606760275128,1.0,1.0,0
+F13,Cheating / breach of trust,LawMate act-aware,0.4,0.8535622149631715,1.0,1.0,0
+F13,Cheating / breach of trust,LawMate act-aware,0.45,0.8606241981536911,1.0,1.0,0
+F13,Cheating / breach of trust,LawMate act-aware,0.5,0.8767987290986141,1.0,1.0,0
+F13,Cheating / breach of trust,LawMate act-aware,0.55,0.8469606760275128,1.0,1.0,0
+F13,Cheating / breach of trust,LawMate act-aware,0.6,0.8411103375979847,1.0,1.0,0
+F14,Cheating / breach of trust,LawMate as graded,0.4,0.7708011714560199,1.0,1.0,0
+F14,Cheating / breach of trust,LawMate as graded,0.45,0.7917304808638735,1.0,1.0,0
+F14,Cheating / breach of trust,LawMate as graded,0.5,0.6097937519206507,0.8,0.8,0
+F14,Cheating / breach of trust,LawMate as graded,0.55,0.6559476227726577,0.8,0.8,0
+F14,Cheating / breach of trust,LawMate as graded,0.6,0.5859729184500548,0.6,0.6,0
+F14,Cheating / breach of trust,LawMate act-aware,0.4,0.8148858891984717,1.0,1.0,0
+F14,Cheating / breach of trust,LawMate act-aware,0.45,0.8049612267014802,1.0,1.0,0
+F14,Cheating / breach of trust,LawMate act-aware,0.5,0.753647114439121,0.8,0.8,0
+F14,Cheating / breach of trust,LawMate act-aware,0.55,0.7998009852911282,0.8,0.8,0
+F14,Cheating / breach of trust,LawMate act-aware,0.6,0.7611639189159664,0.8,0.8,0
+F15,Cheating / breach of trust,LawMate as graded,0.4,0.6679271375972402,1.0,1.0,0
+F15,Cheating / breach of trust,LawMate as graded,0.45,0.7505719974107314,1.0,1.0,0
+F15,Cheating / breach of trust,LawMate as graded,0.5,0.6679271375972402,1.0,1.0,0
+F15,Cheating / breach of trust,LawMate as graded,0.55,0.7818579523740675,1.0,1.0,0
+F15,Cheating / breach of trust,LawMate as graded,0.6,0.6372294477004578,0.8,0.8,0
+F15,Cheating / breach of trust,LawMate act-aware,0.4,0.6679271375972402,1.0,1.0,0
+F15,Cheating / breach of trust,LawMate act-aware,0.45,0.7505719974107314,1.0,1.0,0
+F15,Cheating / breach of trust,LawMate act-aware,0.5,0.6679271375972402,1.0,1.0,0
+F15,Cheating / breach of trust,LawMate act-aware,0.55,0.7818579523740675,1.0,1.0,0
+F15,Cheating / breach of trust,LawMate act-aware,0.6,0.7818579523740675,1.0,1.0,0
+F16,Cheating / breach of trust,LawMate as graded,0.4,0.7510933523997746,0.8,0.8,0
+F16,Cheating / breach of trust,LawMate as graded,0.45,0.7510933523997746,0.8,0.8,0
+F16,Cheating / breach of trust,LawMate as graded,0.5,0.6142923663627787,0.6,0.6,0
+F16,Cheating / breach of trust,LawMate as graded,0.55,0.6968651734647429,0.8,0.8,0
+F16,Cheating / breach of trust,LawMate as graded,0.6,0.686623359982525,0.8,0.8,0
+F16,Cheating / breach of trust,LawMate act-aware,0.4,0.7510933523997746,0.8,0.8,0
+F16,Cheating / breach of trust,LawMate act-aware,0.45,0.7510933523997746,0.8,0.8,0
+F16,Cheating / breach of trust,LawMate act-aware,0.5,0.6142923663627787,0.6,0.6,0
+F16,Cheating / breach of trust,LawMate act-aware,0.55,0.6968651734647429,0.8,0.8,0
+F16,Cheating / breach of trust,LawMate act-aware,0.6,0.686623359982525,0.8,0.8,0
+F17,Cheating / breach of trust,LawMate as graded,0.4,0.712194098160719,1.0,1.0,0
+F17,Cheating / breach of trust,LawMate as graded,0.45,0.7649066610800092,1.0,1.0,0
+F17,Cheating / breach of trust,LawMate as graded,0.5,0.7792378566173691,0.8,0.8,0
+F17,Cheating / breach of trust,LawMate as graded,0.55,0.7554444456051069,0.8,0.8,0
+F17,Cheating / breach of trust,LawMate as graded,0.6,0.784489736418389,0.8,0.8,0
+F17,Cheating / breach of trust,LawMate act-aware,0.4,0.712194098160719,1.0,1.0,0
+F17,Cheating / breach of trust,LawMate act-aware,0.45,0.8041868596633316,1.0,1.0,0
+F17,Cheating / breach of trust,LawMate act-aware,0.5,0.8394700781386194,1.0,1.0,0
+F17,Cheating / breach of trust,LawMate act-aware,0.55,0.8497897579950169,1.0,1.0,0
+F17,Cheating / breach of trust,LawMate act-aware,0.6,0.7539536337505628,0.8,0.8,0
+F18,Cheating / breach of trust,LawMate as graded,0.4,0.4758654048803407,0.8,0.8,0
+F18,Cheating / breach of trust,LawMate as graded,0.45,0.447683433122411,0.8,0.8,0
+F18,Cheating / breach of trust,LawMate as graded,0.5,0.4157917833898659,0.6,0.6,0
+F18,Cheating / breach of trust,LawMate as graded,0.55,0.3577365580028496,0.4,0.4,0
+F18,Cheating / breach of trust,LawMate as graded,0.6,0.3520216222783755,0.4,0.4,0
+F18,Cheating / breach of trust,LawMate act-aware,0.4,0.40547712849241413,0.6,0.8,1
+F18,Cheating / breach of trust,LawMate act-aware,0.45,0.37729515673448444,0.6,0.8,1
+F18,Cheating / breach of trust,LawMate act-aware,0.5,0.4157917833898659,0.6,0.6,0
+F18,Cheating / breach of trust,LawMate act-aware,0.55,0.3577365580028496,0.4,0.4,0
+F18,Cheating / breach of trust,LawMate act-aware,0.6,0.3520216222783755,0.4,0.4,0
+F19,Cheque dishonour (NI Act s.138),LawMate as graded,0.4,0.2705141364683041,0.4,0.4,0
+F19,Cheque dishonour (NI Act s.138),LawMate as graded,0.45,0.30111854484888745,0.4,0.4,0
+F19,Cheque dishonour (NI Act s.138),LawMate as graded,0.5,0.25934004483599843,0.4,0.4,0
+F19,Cheque dishonour (NI Act s.138),LawMate as graded,0.55,0.4669227809692241,0.6,0.6,0
+F19,Cheque dishonour (NI Act s.138),LawMate as graded,0.6,0.5113289430669437,0.6,0.6,0
+F19,Cheque dishonour (NI Act s.138),LawMate act-aware,0.4,0.8687949224876581,0.8,1.0,1
+F19,Cheque dishonour (NI Act s.138),LawMate act-aware,0.45,1.0,1.0,1.0,0
+F19,Cheque dishonour (NI Act s.138),LawMate act-aware,0.5,1.0,1.0,1.0,0
+F19,Cheque dishonour (NI Act s.138),LawMate act-aware,0.55,1.0,1.0,1.0,0
+F19,Cheque dishonour (NI Act s.138),LawMate act-aware,0.6,1.0,1.0,1.0,0
+F20,Cheque dishonour (NI Act s.138),LawMate as graded,0.4,0.3707375043227184,0.4,0.4,0
+F20,Cheque dishonour (NI Act s.138),LawMate as graded,0.45,0.4017705102912303,0.4,0.4,0
+F20,Cheque dishonour (NI Act s.138),LawMate as graded,0.5,0.5636203500532361,0.6,0.6,0
+F20,Cheque dishonour (NI Act s.138),LawMate as graded,0.55,0.5562931884597943,0.6,0.6,0
+F20,Cheque dishonour (NI Act s.138),LawMate as graded,0.6,0.5691222098631735,0.6,0.6,0
+F20,Cheque dishonour (NI Act s.138),LawMate act-aware,0.4,0.8887293072733679,0.8,0.8,0
+F20,Cheque dishonour (NI Act s.138),LawMate act-aware,0.45,0.8232529522549521,0.6,0.8,1
+F20,Cheque dishonour (NI Act s.138),LawMate act-aware,0.5,0.8232529522549521,0.6,0.8,1
+F20,Cheque dishonour (NI Act s.138),LawMate act-aware,0.55,0.6582029059785884,0.4,0.8,2
+F20,Cheque dishonour (NI Act s.138),LawMate act-aware,0.6,0.6582029059785884,0.4,0.8,2
+F21,Cheque dishonour (NI Act s.138),LawMate as graded,0.4,0.13994030913690145,0.2,0.2,0
+F21,Cheque dishonour (NI Act s.138),LawMate as graded,0.45,0.13994030913690145,0.2,0.2,0
+F21,Cheque dishonour (NI Act s.138),LawMate as graded,0.5,0.1300522958636127,0.2,0.2,0
+F21,Cheque dishonour (NI Act s.138),LawMate as graded,0.55,0.04276616403956614,0.0,0.2,1
+F21,Cheque dishonour (NI Act s.138),LawMate as graded,0.6,0.21095499712173416,0.2,0.2,0
+F21,Cheque dishonour (NI Act s.138),LawMate act-aware,0.4,0.3391602052736161,0.2,1.0,4
+F21,Cheque dishonour (NI Act s.138),LawMate act-aware,0.45,0.4703652827859579,0.4,1.0,3
+F21,Cheque dishonour (NI Act s.138),LawMate act-aware,0.5,0.5531464700081437,0.4,1.0,3
+F21,Cheque dishonour (NI Act s.138),LawMate act-aware,0.55,0.6843515475204854,0.6,1.0,2
+F21,Cheque dishonour (NI Act s.138),LawMate act-aware,0.6,0.8539316501572934,0.8,1.0,1
+F22,Cheque dishonour (NI Act s.138),LawMate as graded,0.4,0.04913874056461538,0.0,0.0,0
+F22,Cheque dishonour (NI Act s.138),LawMate as graded,0.45,0.04651107847978489,0.0,0.0,0
+F22,Cheque dishonour (NI Act s.138),LawMate as graded,0.5,0.17652910898459406,0.2,0.2,0
+F22,Cheque dishonour (NI Act s.138),LawMate as graded,0.55,0.5234148008177213,0.6,0.6,0
+F22,Cheque dishonour (NI Act s.138),LawMate as graded,0.6,0.830419897363192,0.8,0.8,0
+F22,Cheque dishonour (NI Act s.138),LawMate act-aware,0.4,0.04913874056461538,0.0,0.0,0
+F22,Cheque dishonour (NI Act s.138),LawMate act-aware,0.45,0.04651107847978489,0.0,0.0,0
+F22,Cheque dishonour (NI Act s.138),LawMate act-aware,0.5,0.17652910898459406,0.2,0.2,0
+F22,Cheque dishonour (NI Act s.138),LawMate act-aware,0.55,0.5234148008177213,0.6,0.6,0
+F22,Cheque dishonour (NI Act s.138),LawMate act-aware,0.6,0.830419897363192,0.8,0.8,0
+F23,Cheque dishonour (NI Act s.138),LawMate as graded,0.4,0.6448372671570348,1.0,1.0,0
+F23,Cheque dishonour (NI Act s.138),LawMate as graded,0.45,0.6448372671570348,1.0,1.0,0
+F23,Cheque dishonour (NI Act s.138),LawMate as graded,0.5,0.7005897395865601,1.0,1.0,0
+F23,Cheque dishonour (NI Act s.138),LawMate as graded,0.55,0.736753293435704,1.0,1.0,0
+F23,Cheque dishonour (NI Act s.138),LawMate as graded,0.6,0.736753293435704,1.0,1.0,0
+F23,Cheque dishonour (NI Act s.138),LawMate act-aware,0.4,0.6867238872126971,0.8,1.0,1
+F23,Cheque dishonour (NI Act s.138),LawMate act-aware,0.45,0.7934122884335166,1.0,1.0,0
+F23,Cheque dishonour (NI Act s.138),LawMate act-aware,0.5,0.8000323898479353,1.0,1.0,0
+F23,Cheque dishonour (NI Act s.138),LawMate act-aware,0.55,0.8418245264518366,1.0,1.0,0
+F23,Cheque dishonour (NI Act s.138),LawMate act-aware,0.6,0.8418245264518366,1.0,1.0,0
+F24,Cruelty / dowry,LawMate as graded,0.4,0.5922937116938157,0.8,0.8,0
+F24,Cruelty / dowry,LawMate as graded,0.45,0.5392788545309108,0.8,0.8,0
+F24,Cruelty / dowry,LawMate as graded,0.5,0.5519663294159736,0.8,0.8,0
+F24,Cruelty / dowry,LawMate as graded,0.55,0.5586839730714313,0.8,0.8,0
+F24,Cruelty / dowry,LawMate as graded,0.6,0.5604429927801403,0.8,0.8,0
+F24,Cruelty / dowry,LawMate act-aware,0.4,0.7227265726449517,0.6,1.0,2
+F24,Cruelty / dowry,LawMate act-aware,0.45,0.778957320150241,0.8,1.0,1
+F24,Cruelty / dowry,LawMate act-aware,0.5,0.6820544043577793,0.8,1.0,1
+F24,Cruelty / dowry,LawMate act-aware,0.55,0.6884243782136499,0.8,1.0,1
+F24,Cruelty / dowry,LawMate act-aware,0.6,0.6884243782136499,0.8,1.0,1
+F25,Cruelty / dowry,LawMate as graded,0.4,0.7416213902072086,1.0,1.0,0
+F25,Cruelty / dowry,LawMate as graded,0.45,0.7350774915695953,1.0,1.0,0
+F25,Cruelty / dowry,LawMate as graded,0.5,0.7925715118249294,1.0,1.0,0
+F25,Cruelty / dowry,LawMate as graded,0.55,0.780212185568071,1.0,1.0,0
+F25,Cruelty / dowry,LawMate as graded,0.6,0.7894666557721787,1.0,1.0,0
+F25,Cruelty / dowry,LawMate act-aware,0.4,0.7416213902072086,1.0,1.0,0
+F25,Cruelty / dowry,LawMate act-aware,0.45,0.7350774915695953,1.0,1.0,0
+F25,Cruelty / dowry,LawMate act-aware,0.5,0.7925715118249294,1.0,1.0,0
+F25,Cruelty / dowry,LawMate act-aware,0.55,0.780212185568071,1.0,1.0,0
+F25,Cruelty / dowry,LawMate act-aware,0.6,0.7894666557721787,1.0,1.0,0
+F26,Cruelty / dowry,LawMate as graded,0.4,0.6899246233545477,1.0,1.0,0
+F26,Cruelty / dowry,LawMate as graded,0.45,0.6267008960296472,1.0,1.0,0
+F26,Cruelty / dowry,LawMate as graded,0.5,0.6267008960296472,1.0,1.0,0
+F26,Cruelty / dowry,LawMate as graded,0.55,0.6267008960296472,1.0,1.0,0
+F26,Cruelty / dowry,LawMate as graded,0.6,0.6023385465102203,0.8,0.8,0
+F26,Cruelty / dowry,LawMate act-aware,0.4,0.6899246233545477,1.0,1.0,0
+F26,Cruelty / dowry,LawMate act-aware,0.45,0.6267008960296472,1.0,1.0,0
+F26,Cruelty / dowry,LawMate act-aware,0.5,0.6267008960296472,1.0,1.0,0
+F26,Cruelty / dowry,LawMate act-aware,0.55,0.6267008960296472,1.0,1.0,0
+F26,Cruelty / dowry,LawMate act-aware,0.6,0.6023385465102203,0.8,0.8,0
+F27,Cruelty / dowry,LawMate as graded,0.4,0.7770387749113914,1.0,1.0,0
+F27,Cruelty / dowry,LawMate as graded,0.45,0.8314683689390088,1.0,1.0,0
+F27,Cruelty / dowry,LawMate as graded,0.5,0.8449036562499238,1.0,1.0,0
+F27,Cruelty / dowry,LawMate as graded,0.55,0.7035821114632632,1.0,1.0,0
+F27,Cruelty / dowry,LawMate as graded,0.6,0.6816226386191157,1.0,1.0,0
+F27,Cruelty / dowry,LawMate act-aware,0.4,0.5436842932446384,0.6,1.0,2
+F27,Cruelty / dowry,LawMate act-aware,0.45,0.6854000190963022,0.8,1.0,1
+F27,Cruelty / dowry,LawMate act-aware,0.5,0.6654284924747889,0.8,1.0,1
+F27,Cruelty / dowry,LawMate act-aware,0.55,0.6473513639579739,0.8,1.0,1
+F27,Cruelty / dowry,LawMate act-aware,0.6,0.6473513639579739,0.8,1.0,1
+F28,Theft / house-breaking / robbery,LawMate as graded,0.4,0.8836393626148986,0.8,0.8,0
+F28,Theft / house-breaking / robbery,LawMate as graded,0.45,0.9614463167339812,1.0,1.0,0
+F28,Theft / house-breaking / robbery,LawMate as graded,0.5,0.9965578462819825,1.0,1.0,0
+F28,Theft / house-breaking / robbery,LawMate as graded,0.55,0.9911128093144512,1.0,1.0,0
+F28,Theft / house-breaking / robbery,LawMate as graded,0.6,0.9187508921629,0.8,0.8,0
+F28,Theft / house-breaking / robbery,LawMate act-aware,0.4,0.8836393626148986,0.8,0.8,0
+F28,Theft / house-breaking / robbery,LawMate act-aware,0.45,0.9614463167339812,1.0,1.0,0
+F28,Theft / house-breaking / robbery,LawMate act-aware,0.5,0.9965578462819825,1.0,1.0,0
+F28,Theft / house-breaking / robbery,LawMate act-aware,0.55,0.9911128093144512,1.0,1.0,0
+F28,Theft / house-breaking / robbery,LawMate act-aware,0.6,0.9187508921629,0.8,0.8,0
+F29,Theft / house-breaking / robbery,LawMate as graded,0.4,0.6046102302847125,0.6,0.6,0
+F29,Theft / house-breaking / robbery,LawMate as graded,0.45,0.4537559336668648,0.6,0.6,0
+F29,Theft / house-breaking / robbery,LawMate as graded,0.5,0.41085600932280697,0.4,0.4,0
+F29,Theft / house-breaking / robbery,LawMate as graded,0.55,0.36339936827503405,0.6,0.6,0
+F29,Theft / house-breaking / robbery,LawMate as graded,0.6,0.35110150315359884,0.6,0.6,0
+F29,Theft / house-breaking / robbery,LawMate act-aware,0.4,0.6046102302847125,0.6,0.6,0
+F29,Theft / house-breaking / robbery,LawMate act-aware,0.45,0.4537559336668648,0.6,0.6,0
+F29,Theft / house-breaking / robbery,LawMate act-aware,0.5,0.41085600932280697,0.4,0.4,0
+F29,Theft / house-breaking / robbery,LawMate act-aware,0.55,0.36339936827503405,0.6,0.6,0
+F29,Theft / house-breaking / robbery,LawMate act-aware,0.6,0.35110150315359884,0.6,0.6,0
+F30,Theft / house-breaking / robbery,LawMate as graded,0.4,0.9098794036419109,0.8,0.8,0
+F30,Theft / house-breaking / robbery,LawMate as graded,0.45,0.9098794036419109,0.8,0.8,0
+F30,Theft / house-breaking / robbery,LawMate as graded,0.5,0.9098794036419109,0.8,0.8,0
+F30,Theft / house-breaking / robbery,LawMate as graded,0.55,0.9098794036419109,0.8,0.8,0
+F30,Theft / house-breaking / robbery,LawMate as graded,0.6,0.8343669340930033,0.6,0.6,0
+F30,Theft / house-breaking / robbery,LawMate act-aware,0.4,0.9098794036419109,0.8,0.8,0
+F30,Theft / house-breaking / robbery,LawMate act-aware,0.45,0.9098794036419109,0.8,0.8,0
+F30,Theft / house-breaking / robbery,LawMate act-aware,0.5,0.9098794036419109,0.8,0.8,0
+F30,Theft / house-breaking / robbery,LawMate act-aware,0.55,0.9098794036419109,0.8,0.8,0
+F30,Theft / house-breaking / robbery,LawMate act-aware,0.6,0.8343669340930033,0.6,0.6,0

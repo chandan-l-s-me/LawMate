@@ -1,0 +1,137 @@
+{
+  "status": "retrospective development validation; not independent test",
+  "plan": {
+    "training": [
+      "F12",
+      "F09",
+      "F21",
+      "F05",
+      "F16",
+      "F26",
+      "F04",
+      "F23",
+      "F13",
+      "F19",
+      "F18",
+      "F03",
+      "F15",
+      "F22",
+      "F07",
+      "F27",
+      "F30",
+      "F14",
+      "F01",
+      "F25"
+    ],
+    "validation": [
+      "F28",
+      "F17",
+      "F29",
+      "F24",
+      "F10",
+      "F20",
+      "F11",
+      "F08",
+      "F06",
+      "F02"
+    ],
+    "independent_test": [],
+    "status": "Retrospective development only; no new independent test",
+    "candidate_policy": "Union of original top-five systems in the exact condition; never cross-condition",
+    "feature_names": [
+      "reciprocal_sections",
+      "reciprocal_facts",
+      "reciprocal_legacy",
+      "vote_sections",
+      "vote_facts",
+      "vote_legacy",
+      "present_sections",
+      "present_facts",
+      "present_legacy",
+      "source_count",
+      "semantic",
+      "own_coverage",
+      "weighted_coverage",
+      "citation_count",
+      "ipc",
+      "crpc",
+      "ni",
+      "source_train",
+      "source_aila",
+      "source_cjpe"
+    ],
+    "planned_models": [
+      "rank_extra_trees",
+      "rich_extra_trees",
+      "rich_ridge"
+    ],
+    "selection": "Five-fold FIR-grouped training CV; select once then evaluate the ten validation FIRs",
+    "feature_sha256": "ebae9e5c70029f5baab5c94610843cd4f2605fe5ea426deec67bda2c66a77b4f"
+  },
+  "training_cv": [
+    {
+      "condition": "full",
+      "method": "rank_extra_trees",
+      "ndcg5": 0.5727273427904007
+    },
+    {
+      "condition": "full",
+      "method": "rich_extra_trees",
+      "ndcg5": 0.6762207248990825
+    },
+    {
+      "condition": "full",
+      "method": "rich_ridge",
+      "ndcg5": 0.7013723627914663
+    },
+    {
+      "condition": "masked",
+      "method": "rank_extra_trees",
+      "ndcg5": 0.5800892133120552
+    },
+    {
+      "condition": "masked",
+      "method": "rich_extra_trees",
+      "ndcg5": 0.6203737810455284
+    },
+    {
+      "condition": "masked",
+      "method": "rich_ridge",
+      "ndcg5": 0.6563055136691489
+    }
+  ],
+  "validation": [
+    {
+      "condition": "full",
+      "selected_model": "rich_ridge",
+      "validation_firs": 10,
+      "legacy_ndcg5": 0.644017258427846,
+      "ranker_ndcg5": 0.629552456044113,
+      "paired_delta": -0.01446480238373291,
+      "paired_ci95": [
+        -0.2637890379106864,
+        0.1608463594075548
+      ]
+    },
+    {
+      "condition": "masked",
+      "selected_model": "rich_ridge",
+      "validation_firs": 10,
+      "legacy_ndcg5": 0.5966832999594974,
+      "ranker_ndcg5": 0.6094263834820454,
+      "paired_delta": 0.012743083522547983,
+      "paired_ci95": [
+        -0.02861258369565697,
+        0.055247476080493504
+      ]
+    }
+  ],
+  "supervised_candidate_counts": {
+    "full": 359,
+    "masked": 326
+  },
+  "grade_hashes": {
+    "integrated/evaluation/corpus4210/graded/part1/Lawyer2.xlsx": "df07a774eeb1487e67482fca8af297a3e7645f17184545889678cac1f3f4cb63",
+    "integrated/evaluation/corpus4210/graded/part1/Lawyer1.xlsx": "b04c464dcf34bd6607af9acf3ec24ead894db77f377291268c3c6e24a95f24f1"
+  }
+}

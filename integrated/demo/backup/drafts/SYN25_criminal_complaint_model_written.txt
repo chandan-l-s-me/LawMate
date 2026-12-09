@@ -1,0 +1,30 @@
+1. That the complainant submits that on 18th February 2021, he gave his daughter Kavya, aged 23 years, in marriage to Vinod, who is now known as Accused No. 1.
+
+2. That thereafter, at the time of the marriage, the complainant gave Rs. 3,00,000/- in cash, 10 tola of gold, and a motorcycle as dowry to the accused.
+
+3. That after the marriage, the accused subjected the complainant's daughter to physical and mental harassment, demanding further dowry from the parental home to buy a car.
+
+4. That the deceased told the complainant over phone several times about this harassment, despite elders advising the accused to change their behavior.
+
+5. That on 26th July 2023, at approximately 8:00 a.m., Accused No. 2 telephoned the complainant and stated that his daughter had hanged herself at home and died.
+
+6. That when the complainant arrived and saw the body, it was found hanging from the fan in a room of the house by a saree, with marks of injuries from beating on her body.
+
+7. That within seven years of the marriage, the accused, with common intention, harassed the complainant's daughter for more dowry and caused her unnatural death.
+
+8. That the accused, namely Vinod (Accused No. 1), Gangamma (Accused No. 2), and Arun (Accused No. 3), are responsible for the harassment and unnatural death of the complainant's daughter.
+
+9. That the above facts constitute an offence under Section 304B of the Indian Penal Code, 1860, read with Sections 34 and 498A thereof.
+
+LIST OF AUTHORITIES
+(retrieved by the pipeline, not generated — verify before filing)
+1. Shanti and another v State of Haryana (Supreme Court of India, 2005)  [aila_C498]
+   sections matched: 302, 304B, 34, 498A   ·  score 0.890  (semantic 0.832, section coverage 0.667)
+2. Naval Kishore v State of Maharashtra (Supreme Court of India, 2015)  [aila_C2520]
+   sections matched: 302, 34, 498A   ·  score 0.875  (semantic 0.836, section coverage 0.458)
+3. Rakesh And Another v State Of Haryana (Supreme Court of India, 2013)  [aila_C2538]
+   sections matched: 302, 34, 498A   ·  score 0.824  (semantic 0.834, section coverage 0.458)
+4. State v. Arvind Sharma & Ors, 2020  [train_2065]
+   sections matched: 304B, 34, 498A   ·  score 0.807  (semantic 0.829, section coverage 0.625)
+5. Ashok Vishnu Davare v State of Maharashtra (Supreme Court of India, 2004)  [aila_C2354]
+   sections matched: 34, 498A   ·  score 0.799  (semantic 0.834, section coverage 0.417)

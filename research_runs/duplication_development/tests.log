@@ -1,0 +1,30 @@
+test_duplicate_group_cannot_cross_split (test_training_resampling.ResamplingTests.test_duplicate_group_cannot_cross_split) ... ok
+test_exact_replication (test_training_resampling.ResamplingTests.test_exact_replication) ... ok
+test_negative_oversampling_preserves_positive_rows (test_training_resampling.ResamplingTests.test_negative_oversampling_preserves_positive_rows) ... ok
+test_rejects_leak_before_fitting (test_training_resampling.ResamplingTests.test_rejects_leak_before_fitting) ... ok
+test_unknown_mode_rejected (test_training_resampling.ResamplingTests.test_unknown_mode_rejected) ... ok
+test_cross_ranks_use_only_current_candidates (test_precision_reranker.PrecisionTests.test_cross_ranks_use_only_current_candidates) ... ok
+test_fewer_results_cannot_inflate_precision (test_precision_reranker.PrecisionTests.test_fewer_results_cannot_inflate_precision) ... ok
+test_invalid_source_rank_rejected (test_precision_reranker.PrecisionTests.test_invalid_source_rank_rejected) ... ok
+test_training_query_rejected (test_precision_reranker.PrecisionTests.test_training_query_rejected) ... ok
+test_ungraded_not_zero (test_precision_reranker.PrecisionTests.test_ungraded_not_zero) ... ok
+test_wrong_condition_rejected (test_precision_reranker.PrecisionTests.test_wrong_condition_rejected) ... ok
+test_duplicate (test_evaluation_integrity.IntegrityTests.test_duplicate) ... ok
+test_missing_grade (test_evaluation_integrity.IntegrityTests.test_missing_grade) ... ok
+test_original_grades_unchanged (test_evaluation_integrity.IntegrityTests.test_original_grades_unchanged) ... ok
+test_perfect (test_evaluation_integrity.IntegrityTests.test_perfect) ... ok
+test_unjudged (test_evaluation_integrity.IntegrityTests.test_unjudged) ... ok
+test_act_namespace (test_learned_reranker.LearnedTests.test_act_namespace) ... ok
+test_condition_cannot_cross (test_learned_reranker.LearnedTests.test_condition_cannot_cross) ... ok
+test_invisible_candidate_rejected (test_learned_reranker.LearnedTests.test_invisible_candidate_rejected) ... ok
+test_training_query_rejected_before_model (test_learned_reranker.LearnedTests.test_training_query_rejected_before_model) ... ok
+test_invalid_overlap (test_paragraph_reranker.ParagraphTests.test_invalid_overlap) ... ok
+test_late_reasoning_reachable (test_paragraph_reranker.ParagraphTests.test_late_reasoning_reachable) ... ok
+test_only_supplied_candidates (test_paragraph_reranker.ParagraphTests.test_only_supplied_candidates) ... ok
+test_empty (test_reasoning_reranker.ReasoningTests.test_empty) ... ok
+test_late_reasoning (test_reasoning_reranker.ReasoningTests.test_late_reasoning) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.012s
+
+OK

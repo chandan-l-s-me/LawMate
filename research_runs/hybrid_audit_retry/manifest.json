@@ -1,0 +1,21 @@
+{
+  "status": "retrospective development; NOT independent test",
+  "alpha": 0.6,
+  "fir_count": 1725,
+  "judgment_count": 4210,
+  "citation_coverage": 2078,
+  "hashes": {
+    "integrated/evaluation/corpus4210/queries_input.csv": "abb75ac475d1216afe580bc93048845da0e97ace103cddb268a9f35b75df8824",
+    "integrated/backend/report_pdf.py": "336f530ee986d822c1d1131eff60cc358d202b40cbfb45fedd457b4fb0177a18",
+    "integrated/backend/hybrid_retrieval.py": "67c0827108dd55480ab465f305e5f8f549f459a931d187803f22ebb4aab63f21",
+    "integrated/backend/draft_api.py": "2073fe3fd774ae22a7206ac3a1384927ff5a89249cd455b794402c50eb2fd253",
+    "integrated/backend/fir_pdf.py": "a57e6e99166d3bb22e8a5654b38c58793cc34f5f2fc305c1c8aae81bd002599b",
+    "integrated/backend/pipeline.py": "250bc003d3c48fa24441f861d013bfdbd3030ec7a3d1a6f77902f90f7bcd871b",
+    "integrated/backend/test_drafting.py": "46ef67b73604bf05de84127bb39924bb515cce4ae2781d0009609ca3007ce07c",
+    "integrated/backend/docx_export.py": "990d1ff5caf94da77caa3e4ec22e39af817ef637eac47634c9cad17a33199f92",
+    "integrated/backend/app.py": "e2801e90c18544c74b7da6590e1a9a9c7d9b9c5c42e3bb5682631c816af5bbd8",
+    "integrated/backend/judgment_text.py": "b3a0b51ab24040d3de9572ec3c79af39edfaf45a8fd983d1fc21f29f2f93c887",
+    "integrated/backend/drafting_model.py": "9cd5bf655ac064dc81b9dcf3771a4de4dd0f6095d47ff91a83e8ba23ec829700",
+    "integrated/backend/drafting.py": "d4941a208d36c503d633d0eefe68ff8a7f425fca1f7588d45a4a7407e43efefe"
+  }
+}

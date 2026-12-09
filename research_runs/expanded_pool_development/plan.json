@@ -1,0 +1,39 @@
+{
+  "status": "Retrospective full-section development; not independent test",
+  "sources": [
+    "sections",
+    "facts",
+    "legacy",
+    "ratio00",
+    "ratio20",
+    "ratio40",
+    "ratio50",
+    "ratio80"
+  ],
+  "independent_FIRs": 30,
+  "graded_union_pairs": 558,
+  "eligible_candidates": 471,
+  "original_eligible_candidates": 359,
+  "comparison": "Same expanded full-section candidate pool and common 558-pair union ideal for every method",
+  "arms": [
+    "train_original_eligible",
+    "train_expanded_eligible"
+  ],
+  "configs": [
+    "logistic_0.1",
+    "logistic_1",
+    "extra_trees",
+    "random_forest",
+    "gradient_boosting"
+  ],
+  "selection": "Four FIR-grouped inner folds; Precision@5 primary, nDCG@5 tie-breaker",
+  "outer_folds": "Same five full-condition folds as precision experiment",
+  "new_partial_Rating_column": "Not accessed",
+  "masked": "Not evaluated; full-only ratio candidates must not enter masked runs",
+  "source_grade_sha256": {
+    "integrated/evaluation/corpus4210/graded/part1/Lawyer2.xlsx": "df07a774eeb1487e67482fca8af297a3e7645f17184545889678cac1f3f4cb63",
+    "integrated/evaluation/corpus4210/graded/part1/Lawyer1.xlsx": "b04c464dcf34bd6607af9acf3ec24ead894db77f377291268c3c6e24a95f24f1",
+    "integrated/evaluation/corpus4210/graded/part2/Lawyer2.xlsx": "2a023044cbf59b0143b2410c0215e321a8f13e41b1c24509b347827480af05c3",
+    "integrated/evaluation/corpus4210/graded/part2/Lawyer1.xlsx": "6eef399052c0667bb402137d1eb4fa2bb5273d6ca9c8f67522b27cffdfdaafc2"
+  }
+}

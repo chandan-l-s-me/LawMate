@@ -1,0 +1,4 @@
+Method,auto nDCG,LLM nDCG,nDCG shift,auto P@10,LLM P@10,P@10 shift
+Section-only,0.932,0.733,-0.199,0.921,0.24,-0.681
+Semantic-only,0.392,0.709,0.317,0.307,0.17,-0.137
+Hybrid,0.934,0.798,-0.136,0.921,0.24,-0.681

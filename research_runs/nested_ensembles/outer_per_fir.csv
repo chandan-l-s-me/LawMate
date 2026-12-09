@@ -1,0 +1,121 @@
+fir_code,condition,method,split,ndcg5,recall5,candidate_recall,offence_type,section_status
+F05,full,nested_selected,outer_cv,0.3896989488987626,0.4,1.0,Murder / attempt to murder,CORRECT
+F08,full,nested_selected,outer_cv,0.5728805266391973,0.2727272727272727,0.7272727272727273,Murder / attempt to murder,CORRECT
+F11,full,nested_selected,outer_cv,0.801263029023051,0.35714285714285715,0.8571428571428571,Murder / attempt to murder,CORRECT
+F16,full,nested_selected,outer_cv,0.7311088170229014,0.5555555555555556,0.8888888888888888,Cheating / breach of trust,CORRECT
+F25,full,nested_selected,outer_cv,0.38161435650122655,0.375,0.875,Cruelty / dowry,WRONG
+F26,full,nested_selected,outer_cv,0.765514726539312,0.5,0.9,Cruelty / dowry,CORRECT
+F05,full,legacy,outer_cv,0.5181040924640368,0.6,0.6,Murder / attempt to murder,CORRECT
+F08,full,legacy,outer_cv,0.6126991265415122,0.18181818181818182,0.18181818181818182,Murder / attempt to murder,CORRECT
+F11,full,legacy,outer_cv,0.6303793937308004,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F16,full,legacy,outer_cv,0.7358818982234507,0.4444444444444444,0.4444444444444444,Cheating / breach of trust,CORRECT
+F25,full,legacy,outer_cv,0.7894666557721787,0.625,0.625,Cruelty / dowry,WRONG
+F26,full,legacy,outer_cv,0.6023385465102203,0.4,0.4,Cruelty / dowry,CORRECT
+F01,full,nested_selected,outer_cv,0.7546362235843808,0.5714285714285714,1.0,Murder / attempt to murder,CORRECT
+F06,full,nested_selected,outer_cv,0.5524813419186423,0.4,0.8,Murder / attempt to murder,WRONG
+F14,full,nested_selected,outer_cv,0.544321972678305,0.6,0.6,Cheating / breach of trust,WRONG
+F15,full,nested_selected,outer_cv,0.6543826690689241,0.38461538461538464,0.6923076923076923,Cheating / breach of trust,CORRECT
+F24,full,nested_selected,outer_cv,0.8487741061888342,0.38461538461538464,0.6923076923076923,Cruelty / dowry,CORRECT
+F30,full,nested_selected,outer_cv,0.8962787638482308,0.5,1.0,Theft / house-breaking / robbery,CORRECT
+F01,full,legacy,outer_cv,0.8932394530932912,0.7142857142857143,0.7142857142857143,Murder / attempt to murder,CORRECT
+F06,full,legacy,outer_cv,0.5832922225400339,0.4,0.4,Murder / attempt to murder,WRONG
+F14,full,legacy,outer_cv,0.5859729184500548,0.6,0.6,Cheating / breach of trust,WRONG
+F15,full,legacy,outer_cv,0.679763551410767,0.3076923076923077,0.3076923076923077,Cheating / breach of trust,CORRECT
+F24,full,legacy,outer_cv,0.5861877403099579,0.3076923076923077,0.3076923076923077,Cruelty / dowry,CORRECT
+F30,full,legacy,outer_cv,0.8597195952836254,0.5,0.5,Theft / house-breaking / robbery,CORRECT
+F03,full,nested_selected,outer_cv,1.0,0.35714285714285715,0.6428571428571429,Murder / attempt to murder,CORRECT
+F04,full,nested_selected,outer_cv,0.5890442449142237,0.2222222222222222,0.7777777777777778,Murder / attempt to murder,WRONG
+F10,full,nested_selected,outer_cv,0.639310815062646,0.35714285714285715,0.6428571428571429,Murder / attempt to murder,CORRECT
+F13,full,nested_selected,outer_cv,0.7765517701934124,0.45454545454545453,0.8181818181818182,Cheating / breach of trust,CORRECT
+F22,full,nested_selected,outer_cv,0.0,0.0,1.0,Cheque dishonour (NI Act s.138),WRONG
+F29,full,nested_selected,outer_cv,0.6558289668200491,0.5,1.0,Theft / house-breaking / robbery,CORRECT
+F03,full,legacy,outer_cv,0.8920852691457677,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F04,full,legacy,outer_cv,0.6051267712839963,0.2222222222222222,0.2222222222222222,Murder / attempt to murder,WRONG
+F10,full,legacy,outer_cv,0.5446056369747586,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F13,full,legacy,outer_cv,0.8469606760275128,0.45454545454545453,0.45454545454545453,Cheating / breach of trust,CORRECT
+F22,full,legacy,outer_cv,0.830419897363192,0.8,0.8,Cheque dishonour (NI Act s.138),WRONG
+F29,full,legacy,outer_cv,0.36656898481361166,0.375,0.375,Theft / house-breaking / robbery,CORRECT
+F07,full,nested_selected,outer_cv,0.5132716141866006,0.3333333333333333,0.8888888888888888,Murder / attempt to murder,CORRECT
+F12,full,nested_selected,outer_cv,0.6262041006839001,0.4166666666666667,0.8333333333333334,Murder / attempt to murder,CORRECT
+F20,full,nested_selected,outer_cv,0.9266882738296994,0.5714285714285714,1.0,Cheque dishonour (NI Act s.138),CORRECT
+F21,full,nested_selected,outer_cv,1.0,1.0,1.0,Cheque dishonour (NI Act s.138),CORRECT
+F23,full,nested_selected,outer_cv,0.8559841983601887,0.4166666666666667,1.0,Cheque dishonour (NI Act s.138),CORRECT
+F28,full,nested_selected,outer_cv,0.19532089555154522,0.25,1.0,Theft / house-breaking / robbery,WRONG
+F07,full,legacy,outer_cv,0.5201600441928855,0.3333333333333333,0.3333333333333333,Murder / attempt to murder,CORRECT
+F12,full,legacy,outer_cv,0.5198082270275309,0.25,0.25,Murder / attempt to murder,CORRECT
+F20,full,legacy,outer_cv,0.5941944105353352,0.42857142857142855,0.42857142857142855,Cheque dishonour (NI Act s.138),CORRECT
+F21,full,legacy,outer_cv,0.21095499712173416,0.2,0.2,Cheque dishonour (NI Act s.138),CORRECT
+F23,full,legacy,outer_cv,0.736753293435704,0.4166666666666667,0.4166666666666667,Cheque dishonour (NI Act s.138),CORRECT
+F28,full,legacy,outer_cv,0.9884422051496702,1.0,1.0,Theft / house-breaking / robbery,WRONG
+F02,full,nested_selected,outer_cv,0.7493131272643909,0.35714285714285715,0.7857142857142857,Murder / attempt to murder,CORRECT
+F09,full,nested_selected,outer_cv,0.5485702790770085,0.36363636363636365,1.0,Murder / attempt to murder,CORRECT
+F17,full,nested_selected,outer_cv,0.8850729764703047,0.38461538461538464,0.6153846153846154,Cheating / breach of trust,CORRECT
+F18,full,nested_selected,outer_cv,0.44628276882845186,0.2,0.7,Cheating / breach of trust,CORRECT
+F19,full,nested_selected,outer_cv,0.8765587685673474,0.6666666666666666,1.0,Cheque dishonour (NI Act s.138),CORRECT
+F27,full,nested_selected,outer_cv,0.8425522266362525,0.29411764705882354,0.6470588235294118,Cruelty / dowry,CORRECT
+F02,full,legacy,outer_cv,0.7493131272643909,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F09,full,legacy,outer_cv,0.5431271875749647,0.45454545454545453,0.45454545454545453,Murder / attempt to murder,CORRECT
+F17,full,legacy,outer_cv,0.784489736418389,0.3076923076923077,0.3076923076923077,Cheating / breach of trust,CORRECT
+F18,full,legacy,outer_cv,0.44848562063275105,0.2,0.2,Cheating / breach of trust,CORRECT
+F19,full,legacy,outer_cv,0.5113289430669437,0.5,0.5,Cheque dishonour (NI Act s.138),CORRECT
+F27,full,legacy,outer_cv,0.6816226386191157,0.29411764705882354,0.29411764705882354,Cruelty / dowry,CORRECT
+F09,masked,nested_selected,outer_cv,0.867200977839994,0.36363636363636365,1.0,Murder / attempt to murder,CORRECT
+F13,masked,nested_selected,outer_cv,0.780212185568071,0.45454545454545453,0.7272727272727273,Cheating / breach of trust,CORRECT
+F27,masked,nested_selected,outer_cv,0.6093523730706957,0.29411764705882354,0.6470588235294118,Cruelty / dowry,CORRECT
+F28,masked,nested_selected,outer_cv,0.9731013572161932,1.0,1.0,Theft / house-breaking / robbery,WRONG
+F29,masked,nested_selected,outer_cv,0.39301651837087626,0.25,0.25,Theft / house-breaking / robbery,CORRECT
+F30,masked,nested_selected,outer_cv,0.963342819419625,0.6666666666666666,0.6666666666666666,Theft / house-breaking / robbery,CORRECT
+F09,masked,legacy,outer_cv,0.48348836607927675,0.36363636363636365,0.36363636363636365,Murder / attempt to murder,CORRECT
+F13,masked,legacy,outer_cv,0.6982409591505141,0.36363636363636365,0.36363636363636365,Cheating / breach of trust,CORRECT
+F27,masked,legacy,outer_cv,0.5563375159077908,0.29411764705882354,0.29411764705882354,Cruelty / dowry,CORRECT
+F28,masked,legacy,outer_cv,0.9825841380792397,1.0,1.0,Theft / house-breaking / robbery,WRONG
+F29,masked,legacy,outer_cv,0.30164168525693713,0.25,0.25,Theft / house-breaking / robbery,CORRECT
+F30,masked,legacy,outer_cv,0.8597195952836254,0.5,0.5,Theft / house-breaking / robbery,CORRECT
+F03,masked,nested_selected,outer_cv,0.8920852691457677,0.35714285714285715,0.7857142857142857,Murder / attempt to murder,CORRECT
+F08,masked,nested_selected,outer_cv,0.2239945709072719,0.09090909090909091,0.45454545454545453,Murder / attempt to murder,CORRECT
+F17,masked,nested_selected,outer_cv,0.6844188033760975,0.3076923076923077,0.6153846153846154,Cheating / breach of trust,CORRECT
+F19,masked,nested_selected,outer_cv,1.0,0.8333333333333334,1.0,Cheque dishonour (NI Act s.138),CORRECT
+F23,masked,nested_selected,outer_cv,0.8390620410526191,0.4166666666666667,0.5833333333333334,Cheque dishonour (NI Act s.138),CORRECT
+F25,masked,nested_selected,outer_cv,0.6309753589777595,0.5,0.75,Cruelty / dowry,WRONG
+F03,masked,legacy,outer_cv,0.8195985686672532,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F08,masked,legacy,outer_cv,0.41667856316884205,0.2727272727272727,0.2727272727272727,Murder / attempt to murder,CORRECT
+F17,masked,legacy,outer_cv,0.7330162325193456,0.3076923076923077,0.3076923076923077,Cheating / breach of trust,CORRECT
+F19,masked,legacy,outer_cv,0.5113289430669437,0.5,0.5,Cheque dishonour (NI Act s.138),CORRECT
+F23,masked,legacy,outer_cv,0.6783145526313726,0.4166666666666667,0.4166666666666667,Cheque dishonour (NI Act s.138),CORRECT
+F25,masked,legacy,outer_cv,0.7894666557721787,0.625,0.625,Cruelty / dowry,WRONG
+F01,masked,nested_selected,outer_cv,0.69532973636628,0.42857142857142855,0.7142857142857143,Murder / attempt to murder,CORRECT
+F06,masked,nested_selected,outer_cv,0.6408773085801429,0.6,1.0,Murder / attempt to murder,WRONG
+F12,masked,nested_selected,outer_cv,0.44599168108443094,0.25,0.5833333333333334,Murder / attempt to murder,CORRECT
+F22,masked,nested_selected,outer_cv,0.0,0.0,1.0,Cheque dishonour (NI Act s.138),WRONG
+F24,masked,nested_selected,outer_cv,0.6628037841948865,0.3076923076923077,0.6923076923076923,Cruelty / dowry,CORRECT
+F26,masked,nested_selected,outer_cv,0.7802512006993774,0.5,0.8,Cruelty / dowry,CORRECT
+F01,masked,legacy,outer_cv,0.6961405433605349,0.42857142857142855,0.42857142857142855,Murder / attempt to murder,CORRECT
+F06,masked,legacy,outer_cv,0.5777601623608901,0.4,0.4,Murder / attempt to murder,WRONG
+F12,masked,legacy,outer_cv,0.41553353474126786,0.25,0.25,Murder / attempt to murder,CORRECT
+F22,masked,legacy,outer_cv,0.6608397947263838,0.8,0.8,Cheque dishonour (NI Act s.138),WRONG
+F24,masked,legacy,outer_cv,0.5861877403099579,0.3076923076923077,0.3076923076923077,Cruelty / dowry,CORRECT
+F26,masked,legacy,outer_cv,0.5446123299394863,0.4,0.4,Cruelty / dowry,CORRECT
+F04,masked,nested_selected,outer_cv,0.44599697538422123,0.2222222222222222,0.5555555555555556,Murder / attempt to murder,WRONG
+F11,masked,nested_selected,outer_cv,0.523706281613875,0.35714285714285715,0.7142857142857143,Murder / attempt to murder,CORRECT
+F15,masked,nested_selected,outer_cv,0.7453457312588284,0.3076923076923077,0.6153846153846154,Cheating / breach of trust,CORRECT
+F18,masked,nested_selected,outer_cv,0.41816456780381067,0.2,0.6,Cheating / breach of trust,CORRECT
+F20,masked,nested_selected,outer_cv,0.39940113766188595,0.2857142857142857,0.2857142857142857,Cheque dishonour (NI Act s.138),CORRECT
+F21,masked,nested_selected,outer_cv,0.8765587685673474,0.8,1.0,Cheque dishonour (NI Act s.138),CORRECT
+F04,masked,legacy,outer_cv,0.497235745353899,0.2222222222222222,0.2222222222222222,Murder / attempt to murder,WRONG
+F11,masked,legacy,outer_cv,0.5727220501909089,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F15,masked,legacy,outer_cv,0.6622860347015207,0.3076923076923077,0.3076923076923077,Cheating / breach of trust,CORRECT
+F18,masked,legacy,outer_cv,0.4406281883057865,0.2,0.2,Cheating / breach of trust,CORRECT
+F20,masked,legacy,outer_cv,0.4060538451116901,0.2857142857142857,0.2857142857142857,Cheque dishonour (NI Act s.138),CORRECT
+F21,masked,legacy,outer_cv,0.21095499712173416,0.2,0.2,Cheque dishonour (NI Act s.138),CORRECT
+F02,masked,nested_selected,outer_cv,0.7259169269678546,0.2857142857142857,0.7142857142857143,Murder / attempt to murder,CORRECT
+F05,masked,nested_selected,outer_cv,0.47677952666275003,0.4,0.6,Murder / attempt to murder,CORRECT
+F07,masked,nested_selected,outer_cv,0.7135250706180821,0.3333333333333333,0.7777777777777778,Murder / attempt to murder,CORRECT
+F10,masked,nested_selected,outer_cv,0.6406808710939218,0.35714285714285715,0.7142857142857143,Murder / attempt to murder,CORRECT
+F14,masked,nested_selected,outer_cv,0.7727416230832654,0.8,0.8,Cheating / breach of trust,WRONG
+F16,masked,nested_selected,outer_cv,0.8062136743563374,0.5555555555555556,0.5555555555555556,Cheating / breach of trust,CORRECT
+F02,masked,legacy,outer_cv,0.8455829456224034,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F05,masked,legacy,outer_cv,0.44474538750555936,0.4,0.4,Murder / attempt to murder,CORRECT
+F07,masked,legacy,outer_cv,0.470668433564273,0.2222222222222222,0.2222222222222222,Murder / attempt to murder,CORRECT
+F10,masked,legacy,outer_cv,0.5446056369747586,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F14,masked,legacy,outer_cv,0.8331996870802554,0.8,0.8,Cheating / breach of trust,WRONG
+F16,masked,legacy,outer_cv,0.7358818982234507,0.4444444444444444,0.4444444444444444,Cheating / breach of trust,CORRECT

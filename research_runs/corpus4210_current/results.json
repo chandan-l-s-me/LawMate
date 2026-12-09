@@ -1,0 +1,188 @@
+{
+  "selected_evaluation": "corpus4210",
+  "status": "Original blind evaluation reproduction; new rankings are exploratory, not independent",
+  "original_grade_hashes": {
+    "integrated/evaluation/corpus4210/graded/part1/Lawyer1.xlsx": "b04c464dcf34bd6607af9acf3ec24ead894db77f377291268c3c6e24a95f24f1",
+    "integrated/evaluation/corpus4210/graded/part1/Lawyer2.xlsx": "df07a774eeb1487e67482fca8af297a3e7645f17184545889678cac1f3f4cb63"
+  },
+  "original_scores": [
+    {
+      "condition": "full",
+      "method": "A",
+      "n": 30,
+      "ndcg5": 0.5349007820863972,
+      "ndcg5_ci95": [
+        0.4206476149631726,
+        0.6454392764072318
+      ],
+      "recall5": 0.3208913526560586
+    },
+    {
+      "condition": "full",
+      "method": "B",
+      "n": 30,
+      "ndcg5": 0.48989627322176843,
+      "ndcg5_ci95": [
+        0.4042323062239417,
+        0.5786747101949554
+      ],
+      "recall5": 0.31426467867644337
+    },
+    {
+      "condition": "full",
+      "method": "D",
+      "n": 30,
+      "ndcg5": 0.6483830953659394,
+      "ndcg5_ci95": [
+        0.5871285216019885,
+        0.7075971494611031
+      ],
+      "recall5": 0.42487329663800255
+    },
+    {
+      "condition": "masked",
+      "method": "AH",
+      "n": 30,
+      "ndcg5": 0.32166760308055026,
+      "ndcg5_ci95": [
+        0.21390201063283312,
+        0.43387119699241716
+      ],
+      "recall5": 0.18641767818238406
+    },
+    {
+      "condition": "masked",
+      "method": "BH",
+      "n": 30,
+      "ndcg5": 0.48989627322176843,
+      "ndcg5_ci95": [
+        0.40428739472233416,
+        0.5780470124952951
+      ],
+      "recall5": 0.31426467867644337
+    },
+    {
+      "condition": "masked",
+      "method": "DH",
+      "n": 30,
+      "ndcg5": 0.5992018243592693,
+      "ndcg5_ci95": [
+        0.5365518188371698,
+        0.6611950831680838
+      ],
+      "recall5": 0.3996869089516149
+    }
+  ],
+  "new_ndcg5": [
+    {
+      "condition": "full",
+      "method": "hybrid_v2",
+      "ndcg5": null
+    },
+    {
+      "condition": "full",
+      "method": "legacy",
+      "ndcg5": 0.6483830953659394
+    },
+    {
+      "condition": "full",
+      "method": "original_legacy",
+      "ndcg5": 0.6483830953659394
+    },
+    {
+      "condition": "masked",
+      "method": "hybrid_v2",
+      "ndcg5": null
+    },
+    {
+      "condition": "masked",
+      "method": "legacy",
+      "ndcg5": 0.5992018243592693
+    },
+    {
+      "condition": "masked",
+      "method": "original_legacy",
+      "ndcg5": 0.5992018243592693
+    }
+  ],
+  "candidate_recall_improvement": [
+    {
+      "condition": "full",
+      "delta": 0.27655402331872925,
+      "ci95": [
+        0.19242483129615479,
+        0.3615346117662295
+      ]
+    },
+    {
+      "condition": "masked",
+      "delta": 0.2713606328312211,
+      "ci95": [
+        0.18453155069331542,
+        0.36278676919485736
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "condition": "full",
+      "method": "hybrid_v2",
+      "candidate_count": 373.2,
+      "known_relevant_candidate_recall": 0.906946637240755,
+      "known_relevant_recall5": 0.31480318700906934,
+      "known_relevant_recall30": 0.6141580151874269,
+      "known_relevant_recall50": 0.7139595099889218,
+      "ungraded_top5": 1.8666666666666667
+    },
+    {
+      "condition": "full",
+      "method": "legacy",
+      "candidate_count": 200.0,
+      "known_relevant_candidate_recall": 0.6303926139220256,
+      "known_relevant_recall5": 0.42487329663800255,
+      "known_relevant_recall30": 0.6074587939293822,
+      "known_relevant_recall50": 0.6131232819468113,
+      "ungraded_top5": 0.0
+    },
+    {
+      "condition": "full",
+      "method": "original_legacy",
+      "candidate_count": 200.0,
+      "known_relevant_candidate_recall": 0.6303926139220256,
+      "known_relevant_recall5": 0.42487329663800255,
+      "known_relevant_recall30": 0.6074587939293822,
+      "known_relevant_recall50": 0.6131232819468113,
+      "ungraded_top5": 0.0
+    },
+    {
+      "condition": "masked",
+      "method": "hybrid_v2",
+      "candidate_count": 371.6333333333333,
+      "known_relevant_candidate_recall": 0.9017532467532468,
+      "known_relevant_recall5": 0.3176359098417922,
+      "known_relevant_recall30": 0.5789847679553562,
+      "known_relevant_recall50": 0.6512856424621131,
+      "ungraded_top5": 1.9333333333333333
+    },
+    {
+      "condition": "masked",
+      "method": "legacy",
+      "candidate_count": 200.0,
+      "known_relevant_candidate_recall": 0.6303926139220256,
+      "known_relevant_recall5": 0.3996869089516148,
+      "known_relevant_recall30": 0.6032921272627155,
+      "known_relevant_recall50": 0.6111624976330858,
+      "ungraded_top5": 0.0
+    },
+    {
+      "condition": "masked",
+      "method": "original_legacy",
+      "candidate_count": 200.0,
+      "known_relevant_candidate_recall": 0.6303926139220256,
+      "known_relevant_recall5": 0.3996869089516148,
+      "known_relevant_recall30": 0.6032921272627155,
+      "known_relevant_recall50": 0.6111624976330858,
+      "ungraded_top5": 0.0
+    }
+  ]
+}

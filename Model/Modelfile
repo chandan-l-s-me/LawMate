@@ -1,0 +1,7 @@
+FROM ./legal-drafting-8b-q4_k_m.gguf
+
+TEMPLATE """{{ .Prompt }}"""
+
+PARAMETER temperature 0
+PARAMETER num_ctx 4096
+PARAMETER stop "<|eot_id|>"

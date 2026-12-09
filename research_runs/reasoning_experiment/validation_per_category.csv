@@ -1,0 +1,31 @@
+condition,method,offence_type,ndcg5,recall5
+full,cross_encoder_only,Cheating / breach of trust,0.5508754593693385,0.23076923076923078
+full,cross_encoder_only,Cheque dishonour (NI Act s.138),0.4706121595459414,0.42857142857142855
+full,cross_encoder_only,Cruelty / dowry,0.8992626240247859,0.38461538461538464
+full,cross_encoder_only,Murder / attempt to murder,0.5635661085757631,0.28025974025974026
+full,cross_encoder_only,Theft / house-breaking / robbery,0.7037606930630249,0.5625
+full,legacy,Cheating / breach of trust,0.784489736418389,0.3076923076923077
+full,legacy,Cheque dishonour (NI Act s.138),0.5941944105353352,0.42857142857142855
+full,legacy,Cruelty / dowry,0.5861877403099579,0.3076923076923077
+full,legacy,Murder / attempt to murder,0.6240579014102992,0.33064935064935064
+full,legacy,Theft / house-breaking / robbery,0.6775055949816409,0.6875
+full,selected_cross_encoder_fusion,Cheating / breach of trust,0.5508754593693385,0.23076923076923078
+full,selected_cross_encoder_fusion,Cheque dishonour (NI Act s.138),0.4706121595459414,0.42857142857142855
+full,selected_cross_encoder_fusion,Cruelty / dowry,0.8992626240247859,0.38461538461538464
+full,selected_cross_encoder_fusion,Murder / attempt to murder,0.5635661085757631,0.28025974025974026
+full,selected_cross_encoder_fusion,Theft / house-breaking / robbery,0.7037606930630249,0.5625
+masked,cross_encoder_only,Cheating / breach of trust,0.48381996600139465,0.15384615384615385
+masked,cross_encoder_only,Cheque dishonour (NI Act s.138),0.33620257030393214,0.2857142857142857
+masked,cross_encoder_only,Cruelty / dowry,0.7303235927049976,0.38461538461538464
+masked,cross_encoder_only,Murder / attempt to murder,0.473522562497521,0.2296103896103896
+masked,cross_encoder_only,Theft / house-breaking / robbery,0.5166270304763914,0.375
+masked,legacy,Cheating / breach of trust,0.7330162325193456,0.3076923076923077
+masked,legacy,Cheque dishonour (NI Act s.138),0.4060538451116901,0.2857142857142857
+masked,legacy,Cruelty / dowry,0.5861877403099579,0.3076923076923077
+masked,legacy,Murder / attempt to murder,0.5914698716635607,0.3488311688311688
+masked,legacy,Theft / house-breaking / robbery,0.6421129116680884,0.625
+masked,selected_cross_encoder_fusion,Cheating / breach of trust,0.5648303328593571,0.23076923076923078
+masked,selected_cross_encoder_fusion,Cheque dishonour (NI Act s.138),0.32431581087013506,0.2857142857142857
+masked,selected_cross_encoder_fusion,Cruelty / dowry,0.7558937075633925,0.38461538461538464
+masked,selected_cross_encoder_fusion,Murder / attempt to murder,0.5140485852072929,0.30207792207792206
+masked,selected_cross_encoder_fusion,Theft / house-breaking / robbery,0.5779773217169193,0.4375

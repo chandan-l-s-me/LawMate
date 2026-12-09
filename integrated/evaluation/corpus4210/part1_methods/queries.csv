@@ -1,0 +1,31 @@
+fir_code,syn_id,fir_id,offence_type,section_status,stated_sections,hidden_sections,hidden_recovered_from_similar_firs,field_given_when_hidden
+F01,SYN01,BelagaviDist_GokakRuralPS9001/2023,Murder / attempt to murder,CORRECT,302,302,302,[]
+F02,SYN02,Vijayapura_IndiRuralPS9002/2022,Murder / attempt to murder,CORRECT,302 34 504 506,302 506,506,"[Indian Penal Code, 1860:{504,34}]"
+F03,SYN03,Kalaburagi_AlandPS9003/2023,Murder / attempt to murder,CORRECT,143 147 148 149 302 307 324 504 506,147 324 504 506,147 324 504 506,"[Indian Penal Code, 1860:{143,148,302,307,149}]"
+F04,SYN04,Dharwad_NavalgundPS9004/2023,Murder / attempt to murder,WRONG,324 341 504,324 504,324 504,"[Indian Penal Code, 1860:{341}]"
+F05,SYN05,MysuruDist_HunsurRuralPS9005/2022,Murder / attempt to murder,CORRECT,302,302,,[]
+F06,SYN06,Tumakuru_TipturTownPS9006/2023,Murder / attempt to murder,WRONG,323 504 506,323 506,323 506,"[Indian Penal Code, 1860:{504}]"
+F07,SYN07,Mandya_MaddurPS9007/2024,Murder / attempt to murder,CORRECT,201 302 34,302,,"[Indian Penal Code, 1860:{201,34}]"
+F08,SYN08,Vijayapura_ChadchanPS9008/2023,Murder / attempt to murder,CORRECT,307 34,307,,"[Indian Penal Code, 1860:{34}, ARMS ACT, 1959:{25,27}]"
+F09,SYN09,Hassan_ArsikereRuralPS9009/2022,Murder / attempt to murder,CORRECT,120B 201 302 34,302,302,"[Indian Penal Code, 1860:{201,120B,34}]"
+F10,SYN10,Shivamogga_BhadravathiOldTownPS9010/2023,Murder / attempt to murder,CORRECT,143 147 148 149 307 326 504 506,147 307 504 506,307 504 506,"[Indian Penal Code, 1860:{143,148,326,149}]"
+F11,SYN11,Davanagere_HariharRuralPS9011/2023,Murder / attempt to murder,CORRECT,302 34 504 506,302 506,302 506,"[Indian Penal Code, 1860:{504,34}]"
+F12,SYN12,Raichur_SindhanurRuralPS9012/2022,Murder / attempt to murder,CORRECT,302 498A 504,302 498A,498A,"[Indian Penal Code, 1860:{504}]"
+F13,SYN13,BengaluruCity_KengeriPS9013/2022,Cheating / breach of trust,CORRECT,120B 34 406 420 467 468 471,467 468 471,471,"[Indian Penal Code, 1860:{406,420,120B,34}]"
+F14,SYN14,Haveri_RanebennurTownPS9014/2023,Cheating / breach of trust,WRONG,379,379,,[]
+F15,SYN15,Gadag_RonPS9015/2023,Cheating / breach of trust,CORRECT,409 420 467 468 471 477A,420 468 477A,420 468,"[Indian Penal Code, 1860:{409,467,471}]"
+F16,SYN16,Udupi_KundapuraPS9016/2024,Cheating / breach of trust,CORRECT,120B 34 420,420,420,"[Indian Penal Code, 1860:{120B,34}]"
+F17,SYN17,DakshinaKannada_PutturTownPS9017/2023,Cheating / breach of trust,CORRECT,406 420 468 471,406 420,420,"[Indian Penal Code, 1860:{468,471}]"
+F18,SYN18,Chitradurga_HiriyurTownPS9018/2023,Cheating / breach of trust,CORRECT,120B 34 406 420,406,406,"[Indian Penal Code, 1860:{420,120B,34}, KARNATAKA PROTECTION OF INTEREST OF DEPOSITORS IN FINANCIAL ESTABLISHMENTS ACT, 2004:{9}]"
+F19,SYN19,Koppal_GangavathiTownPS9019/2023,Cheque dishonour (NI Act s.138),CORRECT,,,,"[NEGOTIABLE INSTRUMENTS ACT, 1881:{138}]"
+F20,SYN20,Bidar_BasavakalyanTownPS9020/2022,Cheque dishonour (NI Act s.138),CORRECT,420,420,420,"[NEGOTIABLE INSTRUMENTS ACT, 1881:{138}]"
+F21,SYN21,BengaluruCity_PeenyaPS9021/2023,Cheque dishonour (NI Act s.138),CORRECT,,,,"[NEGOTIABLE INSTRUMENTS ACT, 1881:{138,141}]"
+F22,SYN22,Chikkamagaluru_KadurPS9022/2023,Cheque dishonour (NI Act s.138),WRONG,447 504 506,447 506,506,"[Indian Penal Code, 1860:{504}]"
+F23,SYN23,KGF_BangarpetPS9023/2024,Cheque dishonour (NI Act s.138),CORRECT,420,420,420,"[NEGOTIABLE INSTRUMENTS ACT, 1881:{138}]"
+F24,SYN24,Yadgir_ShahapurPS9024/2022,Cruelty / dowry,CORRECT,323 34 498A 504 506,498A 504,498A 504,"[Indian Penal Code, 1860:{323,506,34}, DOWRY PROHIBITION ACT, 1961:{3,4}]"
+F25,SYN25,Ballari_KampliPS9025/2023,Cruelty / dowry,WRONG,354 509,354,,"[Indian Penal Code, 1860:{509}]"
+F26,SYN26,Chamarajanagar_KollegalTownPS9026/2024,Cruelty / dowry,CORRECT,306 34 498A,498A,498A,"[Indian Penal Code, 1860:{306,34}]"
+F27,SYN27,Bagalkot_MudholPS9027/2024,Cruelty / dowry,CORRECT,201 302 304B 34 498A,304B 498A,,"[Indian Penal Code, 1860:{302,201,34}, DOWRY PROHIBITION ACT, 1961:{3,4}]"
+F28,SYN28,BelagaviCity_MalmarutiPS9028/2023,Theft / house-breaking / robbery,WRONG,420,420,,[]
+F29,SYN29,MysuruCity_VijayanagarPS9029/2024,Theft / house-breaking / robbery,CORRECT,34 392,392,392,"[Indian Penal Code, 1860:{34}]"
+F30,SYN30,BengaluruCity_RajajinagarPS9030/2022,Theft / house-breaking / robbery,CORRECT,379,379,379,[]

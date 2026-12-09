@@ -1,0 +1,73 @@
+/* The case-report download: the hero's call to action. A rotating gradient border
+   and a soft glow set it apart from the plain buttons around it. */
+
+.report { display: grid; gap: 8px; }
+
+.report-btn {
+  position: relative; isolation: isolate;
+  display: flex; align-items: center; gap: 13px; width: 100%; min-width: 0;
+  padding: 12px 14px 12px 12px; border: 0; border-radius: 18px;
+  background: rgba(10, 13, 28, 0.86); color: var(--text); text-align: left; cursor: pointer;
+  box-shadow: 0 18px 40px -24px rgba(230, 57, 155, 0.8);
+  transition: transform 0.25s var(--ease), box-shadow 0.3s;
+}
+.report-btn::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; padding: 1.5px;
+  background: conic-gradient(from var(--ang), #6d5df6, #e6399b, #ff8a1f, #ffb627, #14c3d6, #6d5df6);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+  animation: turn 6s linear infinite;
+}
+.report-btn::after {
+  content: ""; position: absolute; inset: 22% 10%; z-index: -2; border-radius: 50%;
+  background: var(--g-brand); filter: blur(26px); opacity: 0.32; transition: opacity 0.3s;
+}
+.report-btn:hover { transform: translateY(-2px); box-shadow: 0 22px 46px -22px rgba(230, 57, 155, 0.95); }
+.report-btn:hover::before { animation-duration: 2.4s; }
+.report-btn:hover::after { opacity: 0.58; }
+.report-btn:active { transform: translateY(0); }
+.report-btn:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+.rb-ico {
+  width: 42px; height: 42px; flex: none; display: grid; place-items: center; border-radius: 13px;
+  color: #fff; background: var(--g-brand);
+  box-shadow: 0 10px 22px -10px rgba(230, 57, 155, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  transition: background 0.3s;
+}
+.report-btn:hover:not(:disabled) .rb-ico svg { animation: nudge 0.9s var(--ease) infinite; }
+@keyframes nudge { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(2.5px); } }
+
+.rb-text { display: grid; gap: 3px; flex: 1; min-width: 0; }
+.rb-text b { font: 700 15px/1.2 var(--display); letter-spacing: -0.01em; }
+.rb-text small {
+  font-size: 11.5px; color: var(--text-2);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.rb-tag {
+  flex: none; padding: 3px 8px; border-radius: 8px;
+  font: 600 10.5px/1.4 var(--mono); letter-spacing: 0.06em;
+  color: #ffd38a; background: rgba(255, 182, 39, 0.12); border: 1px solid rgba(255, 182, 39, 0.3);
+}
+
+/* Building: the border spins faster and a light sweeps along the bottom edge. */
+.report-btn.building { cursor: progress; }
+.report-btn.building::before { animation-duration: 1.5s; }
+.rb-progress {
+  position: absolute; left: 16px; right: 16px; bottom: 6px; height: 2px;
+  border-radius: 2px; overflow: hidden; background: rgba(255, 255, 255, 0.07);
+}
+.rb-progress::after {
+  content: ""; position: absolute; inset: 0; width: 38%; border-radius: inherit;
+  background: var(--g-heat); animation: sweep 1.2s var(--ease) infinite;
+}
+@keyframes sweep { from { transform: translateX(-110%); } to { transform: translateX(270%); } }
+
+.report-btn.done .rb-ico { background: linear-gradient(135deg, #34d399, #14c3d6); box-shadow: 0 10px 22px -10px rgba(52, 211, 153, 0.9); }
+.report-btn.error .rb-ico { background: linear-gradient(135deg, #fb7185, #e6399b); }
+
+.report-btn:disabled { cursor: not-allowed; }
+.report-btn.building:disabled { cursor: progress; }
+.report-btn:disabled:not(.building) { opacity: 0.5; transform: none; box-shadow: none; }
+.report-btn:disabled:not(.building)::before { animation: none; }
+
+.report-err { margin: 0; padding: 0 4px; font-size: 12.5px; line-height: 1.45; color: #ffc7d0; }

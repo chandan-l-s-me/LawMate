@@ -1,0 +1,151 @@
+query_id,query_title,retrieved_doc_id,retrieved_title,section_overlap,semantic_score,hybrid_score,crossencoder_score,final_rank,graded_relevance
+val_338,"Arun Bhandari v. State Of U.P. & Another, 2020",train_946,"_______________________________________________________________ v. State Of Himachal Pradesh & Others, 2020",0.2608695652173913,,0.694011484823626,0.09527101367712021,1,2
+val_338,"Arun Bhandari v. State Of U.P. & Another, 2020",train_2091,"________________________________________________________________ v. State Of Himachal Pradesh, 2020",0.25,,0.6367924528301887,0.05063307657837868,2,2
+val_338,"Arun Bhandari v. State Of U.P. & Another, 2020",train_3,"Union Of India (Central v. Students Islamic Movement Of, 2020",0.2222222222222222,,,0.04980958625674248,3,1
+val_338,"Arun Bhandari v. State Of U.P. & Another, 2020",train_395,"Raees v. State Of U.P, 2020",0.2222222222222222,,,0.014095047488808632,4,1
+val_338,"Arun Bhandari v. State Of U.P. & Another, 2020",train_1800,"Friday v. By Advs.Sri.P.Vijaya Bhanu, 2020",0.23076923076923078,,,0.013464315794408321,5,1
+val_338,"Arun Bhandari v. State Of U.P. & Another, 2020",train_1054,"State Of Andhra Pradesh v. G. Sanjeeva Reddy & Ors, 2019",0.22727272727272727,,,0.007902583107352257,6,1
+val_338,"Arun Bhandari v. State Of U.P. & Another, 2020",train_1131,"Usmanbhai Pareedbhai & Ors v. State Of Gujarat, 2019",0.22580645161290322,,,0.005080945324152708,7,2
+val_338,"Arun Bhandari v. State Of U.P. & Another, 2020",train_1369,"Cr.M.P. No. 395 Of 2015 v. State Of Himachal Pradesh, 2015",0.25,,0.6367924528301887,0.0021049357019364834,8,1
+val_338,"Arun Bhandari v. State Of U.P. & Another, 2020",train_411,"Prema Devi v. State Of U.P. & 13 Others, 2020",0.28,,0.7947169811320757,0.0019401031313464046,9,2
+val_338,"Arun Bhandari v. State Of U.P. & Another, 2020",train_1757,"Ansar Miyan & Ans v. State, 2020",0.24,,,0.001886994345113635,10,1
+val_311,(untitled),train_899,(untitled),0.2222222222222222,,0.36666666666666653,0.19665774703025818,1,1
+val_311,(untitled),train_769,"5 Whether It Is To Be Circulated To v. State Of Gujarat & 2, 2020",0.3,,0.5999999999999999,0.17805515229701996,2,2
+val_311,(untitled),train_715,(untitled),0.2,,,0.16594988107681274,3,0
+val_311,(untitled),train_818,"Sakir @ Suramsur Rahemanbhai v. Commissioner Of Police, 2020",0.2222222222222222,,0.36666666666666653,0.07610031962394714,4,1
+val_311,(untitled),train_651,"State v. Mohd. Irshad, 2020",0.2,,,0.0560382641851902,5,1
+val_311,(untitled),train_13,"Shri Raj Chawla v. Securities & Exchange Board Of, 2020",0.2,,,0.022576021030545235,6,1
+val_311,(untitled),train_314,"State v. Sanjay Kumar @ Raj Kumar S/O, 2020",0.2,,,0.02071484923362732,7,1
+val_311,(untitled),train_157,"A.M. Ramadasan v. State Of Kerala, 2020",0.2,,,0.02036304585635662,8,1
+val_311,(untitled),train_385,"Z.A. Hashmi & Others v. State Of U.P. & Another, 2020",0.2222222222222222,0.6931940913200378,0.3711548928612351,0.0163931492716074,9,1
+val_311,(untitled),train_1938,"E. Micheal Raj v. Intelligence Officer, Narcotic, 2020",0.4,,0.9,0.014721494168043137,10,1
+val_286,"Sh. Sumit Kumar Singh v. Tushar Sharma, 2020",train_1064,"Iind Address v. Sh. Jagdish, 2020",1.0,,0.9,0.33196672797203064,1,3
+val_286,"Sh. Sumit Kumar Singh v. Tushar Sharma, 2020",train_1210,") Ashwini @ Sonu v. ) Shri Sher Singh, 2020",1.0,,0.9,0.17021049559116364,2,3
+val_286,"Sh. Sumit Kumar Singh v. Tushar Sharma, 2020",train_1675,"Smt. Sujan Devi v. Shashank, 2020",0.6,0.8838088512420654,0.616,0.14465568959712982,3,3
+val_286,"Sh. Sumit Kumar Singh v. Tushar Sharma, 2020",train_1753,(untitled),0.6666666666666666,,,0.042794663459062576,4,2
+val_286,"Sh. Sumit Kumar Singh v. Tushar Sharma, 2020",train_2119,"Permanent v. Shri Rishi Bhagwan, 2020",1.0,,0.9,0.033563170582056046,5,3
+val_286,"Sh. Sumit Kumar Singh v. Tushar Sharma, 2020",train_507,"Farhan v. Sh. Narender Kumar, 2020",1.0,,0.9,0.030253341421484947,6,3
+val_286,"Sh. Sumit Kumar Singh v. Tushar Sharma, 2020",train_162,"Ms. Pinki v. Vinod, 2020",1.0,,0.9,0.030079860240221024,7,3
+val_286,"Sh. Sumit Kumar Singh v. Tushar Sharma, 2020",train_296,") Brijesh Kumar Srivastva v. ) Sh. Naresh Kumar, 2020",0.75,,0.6599999999999999,0.025376304984092712,8,3
+val_286,"Sh. Sumit Kumar Singh v. Tushar Sharma, 2020",train_159,"Shyam Sunder @ Shyam v. ) Narender @ Bijender, 2020",0.6,,,0.023817986249923706,9,2
+val_286,"Sh. Sumit Kumar Singh v. Tushar Sharma, 2020",train_1667,"Shri Mithlesh Singh v. Shri Gurpinder Singh, 2020",1.0,,0.9,0.014451173134148121,10,3
+val_406,"Gulshan Ali & Ors v. State Of Rajasthan & Ors, 2019",train_1217,"Vikram Taneja v. State Of Punjab & Anr, 2020",0.42857142857142855,0.7781331539154053,0.6320414910385078,0.33263304829597473,1,2
+val_406,"Gulshan Ali & Ors v. State Of Rajasthan & Ors, 2019",train_1056,"Kedar v. State Of U.P. & Others, 2020",0.375,,,0.31276318430900574,2,2
+val_406,"Gulshan Ali & Ors v. State Of Rajasthan & Ors, 2019",train_565,(untitled),0.6,,0.9,0.2951311767101288,3,2
+val_406,"Gulshan Ali & Ors v. State Of Rajasthan & Ors, 2019",train_685,"Ajit Kumar Shukla v. State Of U.P. Thru, 2020",0.42857142857142855,,0.6227678571428571,0.22786372900009155,4,2
+val_406,"Gulshan Ali & Ors v. State Of Rajasthan & Ors, 2019",train_1315,"Ajaypal Singh v. State Of Punjab & Others, 2020",0.42857142857142855,,0.6227678571428571,0.20009201765060425,5,2
+val_406,"Gulshan Ali & Ors v. State Of Rajasthan & Ors, 2019",train_2058,"Sanchit Agrawal & Another v. State Of U.P. & Another, 2020",0.5,,0.73828125,0.18468931317329407,6,2
+val_406,"Gulshan Ali & Ors v. State Of Rajasthan & Ors, 2019",train_808,"Parvesh Kumar v. State Of Punjab & Another, 2020",0.42857142857142855,,0.6227678571428571,0.14796516299247742,7,2
+val_406,"Gulshan Ali & Ors v. State Of Rajasthan & Ors, 2019",train_6,(untitled),0.375,,,0.07604371011257172,8,2
+val_406,"Gulshan Ali & Ors v. State Of Rajasthan & Ors, 2019",train_922,"Vivek Thakur v. State Of Himachal Pradesh, 2020",0.42857142857142855,,0.6227678571428571,0.03672075644135475,9,2
+val_406,"Gulshan Ali & Ors v. State Of Rajasthan & Ors, 2019",train_1454,"Vijay Pal & Others v. State Of Haryana & Others, 2020",0.375,,,0.03479112684726715,10,2
+val_128,(untitled),train_811,(untitled),0.0,0.7756741046905518,,0.9596143364906311,1,1
+val_128,(untitled),train_719,(untitled),0.0,0.8126275539398193,,0.9050038456916809,2,1
+val_128,(untitled),train_1434,(untitled),0.0,0.7088372707366943,,0.8022139072418213,3,2
+val_128,(untitled),train_1,(untitled),0.0,0.7243042588233948,,0.7609348297119141,4,1
+val_128,(untitled),train_1100,(untitled),0.0,0.7531664371490479,,0.6340631246566772,5,1
+val_128,(untitled),train_315,(untitled),0.0,0.7246547341346741,,0.5554064512252808,6,1
+val_128,(untitled),train_1682,(untitled),0.0,0.7041246891021729,,0.4897421896457672,7,1
+val_128,(untitled),train_151,"Central Bureau Of Investigation v. Col. Sumant Mehta & Anr, 2020",0.125,,0.726923076923077,0.4517178237438202,8,3
+val_128,(untitled),train_969,"M.K. Vijayalakshmi W/O K v. The State By Cbi/Spe, 2020",0.1,,0.4846153846153847,0.11891620606184006,9,3
+val_128,(untitled),train_1731,"Smt. Ratnavva & Ors v. State By Betageri Police, 2020",0.1111111111111111,,0.5923076923076923,0.09415687620639801,10,3
+val_618,"Naresh Kumar & Ors v. State & Anr, 2020",train_474,"Vishal Kaushik & Ors v. The State, 2020",1.0,0.939989447593689,0.9952205694333002,0.1863432377576828,1,3
+val_618,"Naresh Kumar & Ors v. State & Anr, 2020",train_1079,"Naveen Kalra & Ors v. State, 2020",0.7142857142857143,0.9425332546234131,,0.18503104150295258,2,3
+val_618,"Naresh Kumar & Ors v. State & Anr, 2020",train_618,"Dr Rohit Tyagi & Ors v. State, 2020",0.8333333333333334,0.9127392172813416,0.7915957490895945,0.11609337478876114,3,3
+val_618,"Naresh Kumar & Ors v. State & Anr, 2020",train_308,"Dinesh Talreja & Ors v. State & Anr, 2020",0.6666666666666666,0.7886197566986084,,0.08949708193540573,4,3
+val_618,"Naresh Kumar & Ors v. State & Anr, 2020",train_97,"Ved Prakash Gulati & Ors v. State & Anr, 2020",0.7142857142857143,0.8786363005638123,,0.07197621464729309,5,3
+val_618,"Naresh Kumar & Ors v. State & Anr, 2020",train_1311,"Harish & Ors v. State & Ors, 2020",0.8,,,0.0531577505171299,6,3
+val_618,"Naresh Kumar & Ors v. State & Anr, 2020",train_1244,"Davinder Bakshi & Ors v. State Nct Of Delhi & Anr, 2020",0.8,0.8873860836029053,0.7390935006304504,0.03510298579931259,7,3
+val_618,"Naresh Kumar & Ors v. State & Anr, 2020",train_1876,"Tarun Gupta & Ors v. State & Anr, 2020",0.8333333333333334,0.9427609443664551,0.809360551445627,0.022092320024967194,8,3
+val_618,"Naresh Kumar & Ors v. State & Anr, 2020",train_682,"Javed Ali & Ors v. State & Anr, 2020",0.7142857142857143,0.8079473972320557,,0.020031124353408813,9,3
+val_618,"Naresh Kumar & Ors v. State & Anr, 2020",train_605,"Neeraj Verma & Ors v. State Of Punjab & Anr, 2020",0.8,0.813269853591919,0.6952365908068884,0.013721608556807041,10,3
+val_38,"Gopal Sen v. The State, 2020",train_1790,(untitled),0.2,,,0.9282331466674805,1,1
+val_38,"Gopal Sen v. The State, 2020",train_238,"Nadeem Ahmad Dar v. State Of J & K; & Ors, 2020",0.2222222222222222,,,0.7327007055282593,2,0
+val_38,"Gopal Sen v. The State, 2020",train_1604,"Wernli Mnonika Barbara v. State, 2020",0.3333333333333333,,0.9,0.5013129115104675,3,2
+val_38,"Gopal Sen v. The State, 2020",train_515,"State Of Haryana v. Surjit Singh, 2020",0.25,,0.6187500000000001,0.48604050278663635,4,1
+val_38,"Gopal Sen v. The State, 2020",train_226,"Movinuddin v. State Of U.P. & Another, 2020",0.25,,0.6187500000000001,0.31629911065101624,5,1
+val_38,"Gopal Sen v. The State, 2020",train_1144,(untitled),0.2,0.8189437389373779,0.5302446633972161,0.1540759801864624,6,1
+val_38,"Gopal Sen v. The State, 2020",train_1775,"Parvesh Kumar @ Vikkey v. State Of Himachal Pradesh, 2020",0.2,,,0.11870498955249786,7,1
+val_38,"Gopal Sen v. The State, 2020",train_276,"State v. Khairaj Mal & Another, 2020",0.25,0.8270413875579834,0.7065555092395746,0.09748531132936478,8,2
+val_38,"Gopal Sen v. The State, 2020",train_1293,"Directorate Of Revenue v. Raj Kumar Arora & Anr, 2020",0.23076923076923078,0.790073037147522,0.6071339886847258,0.06767144799232483,9,2
+val_38,"Gopal Sen v. The State, 2020",train_632,"N. Rajan Alias Dwararaj v. State Rep. By Circles Inspector Of, 2019",0.18181818181818182,,,0.06240573525428772,10,1
+val_663,"Against The Orderin Cp 59/2014 Of v. By Advs.Sri.Lijin Thamban, 2014",train_320,(untitled),0.5,,,0.27999186515808105,1,3
+val_663,"Against The Orderin Cp 59/2014 Of v. By Advs.Sri.Lijin Thamban, 2014",train_9,"Umesh Sharma v. State, 2020",0.5,,0.6000000000000001,0.13754843175411224,2,3
+val_663,"Against The Orderin Cp 59/2014 Of v. By Advs.Sri.Lijin Thamban, 2014",train_762,(untitled),0.5,0.7213085293769836,0.6017805768496942,0.11036934703588486,3,2
+val_663,"Against The Orderin Cp 59/2014 Of v. By Advs.Sri.Lijin Thamban, 2014",train_942,"State Of Haryana v. Brij Lal Mittal & Ors, 2019",0.5,,,0.0799788385629654,4,3
+val_663,"Against The Orderin Cp 59/2014 Of v. By Advs.Sri.Lijin Thamban, 2014",train_724,(untitled),0.5,,,0.06779343634843826,5,3
+val_663,"Against The Orderin Cp 59/2014 Of v. By Advs.Sri.Lijin Thamban, 2014",train_124,"D. Vinod Shivappa v. Nanda Belliappa, 2020",0.5,,0.6000000000000001,0.06548269838094711,6,3
+val_663,"Against The Orderin Cp 59/2014 Of v. By Advs.Sri.Lijin Thamban, 2014",train_271,"Mandip v. Deepak, 2020",0.5,,0.6000000000000001,0.057026877999305725,7,3
+val_663,"Against The Orderin Cp 59/2014 Of v. By Advs.Sri.Lijin Thamban, 2014",train_1176,"State Of Orissa & Anr v. Saroj Kumar Sahoo, 2020",0.5,,,0.04943983256816864,8,3
+val_663,"Against The Orderin Cp 59/2014 Of v. By Advs.Sri.Lijin Thamban, 2014",train_62,"Moosa v. Sub Inspector Of Police, 2020",0.5,0.7447875738143921,0.6281051665732184,0.02607565186917782,9,3
+val_663,"Against The Orderin Cp 59/2014 Of v. By Advs.Sri.Lijin Thamban, 2014",train_1059,"Maluk Singh & Another v. State Of Punjab & Another, 2020",0.5,,,0.025085600093007088,10,3
+val_509,"Jervas Christic Bai v. Central Bank Of India, 2020",train_1926,"Standard Chartered Bank v. Directorate Of Enforcement, 2020",1.0,0.7004148960113525,0.9115234007894243,0.9921074509620667,1,3
+val_509,"Jervas Christic Bai v. Central Bank Of India, 2020",train_711,"Madan Mohan Singh v. State Of Gujarat & Anr, 2020",1.0,,,0.9813112616539001,2,3
+val_509,"Jervas Christic Bai v. Central Bank Of India, 2020",train_62,"Moosa v. Sub Inspector Of Police, 2020",1.0,0.6982362270355225,0.9090341811426221,0.9806221723556519,3,3
+val_509,"Jervas Christic Bai v. Central Bank Of India, 2020",train_271,"Mandip v. Deepak, 2020",1.0,,0.9,0.9731013774871826,4,3
+val_509,"Jervas Christic Bai v. Central Bank Of India, 2020",train_163,"Saju v. State Of Kerala, 2020",1.0,,0.9,0.9728778600692749,5,3
+val_509,"Jervas Christic Bai v. Central Bank Of India, 2020",train_9,"Umesh Sharma v. State, 2020",1.0,0.69666588306427,0.9072399980386976,0.9692121744155884,6,3
+val_509,"Jervas Christic Bai v. Central Bank Of India, 2020",train_1059,"Maluk Singh & Another v. State Of Punjab & Another, 2020",1.0,,,0.9606207013130188,7,3
+val_509,"Jervas Christic Bai v. Central Bank Of India, 2020",train_1176,"State Of Orissa & Anr v. Saroj Kumar Sahoo, 2020",1.0,,,0.9559419751167297,8,3
+val_509,"Jervas Christic Bai v. Central Bank Of India, 2020",train_724,(untitled),1.0,,,0.9506406188011169,9,3
+val_509,"Jervas Christic Bai v. Central Bank Of India, 2020",train_1047,"State Of Punjab v. Davinder Pal Singh Bhullar, 2020",1.0,,,0.9386427402496338,10,3
+val_11,"Ashok Kumar Sharma v. The Regional Passport Officer, 2020",train_382,"The Case Of The Cbi v. Unknown, 2020",0.7142857142857143,,0.7516483516483516,0.7072753310203552,1,3
+val_11,"Ashok Kumar Sharma v. The Regional Passport Officer, 2020",train_685,"Ajit Kumar Shukla v. State Of U.P. Thru, 2020",0.5714285714285714,,,0.6235334873199463,2,2
+val_11,"Ashok Kumar Sharma v. The Regional Passport Officer, 2020",train_2038,(untitled),0.625,,,0.5947778224945068,3,3
+val_11,"Ashok Kumar Sharma v. The Regional Passport Officer, 2020",train_151,"Central Bureau Of Investigation v. Col. Sumant Mehta & Anr, 2020",0.5555555555555556,0.7057913541793823,,0.4376457929611206,4,2
+val_11,"Ashok Kumar Sharma v. The Regional Passport Officer, 2020",train_155,"Rakesh Chandra Goyal v. The State Of U.P Thru S.P., C.B.I /, 2020",0.75,,0.796153846153846,0.4033360779285431,5,3
+val_11,"Ashok Kumar Sharma v. The Regional Passport Officer, 2020",train_2058,"Sanchit Agrawal & Another v. State Of U.P. & Another, 2020",0.6666666666666666,,0.6923076923076923,0.25062674283981323,6,2
+val_11,"Ashok Kumar Sharma v. The Regional Passport Officer, 2020",train_1302,"Shiv Nath Yadav & Another v. State Of U.P. & Another, 2020",0.5714285714285714,0.6931955814361572,,0.21921700239181519,7,2
+val_11,"Ashok Kumar Sharma v. The Regional Passport Officer, 2020",train_1056,"Kedar v. State Of U.P. & Others, 2020",0.7142857142857143,,0.7516483516483516,0.14398466050624847,8,3
+val_11,"Ashok Kumar Sharma v. The Regional Passport Officer, 2020",train_808,"Parvesh Kumar v. State Of Punjab & Another, 2020",0.5714285714285714,,,0.09909322112798691,9,2
+val_11,"Ashok Kumar Sharma v. The Regional Passport Officer, 2020",train_840,"M/S Impartial Builders Pvt v. State Of Haryana & Another, 2020",0.5714285714285714,,,0.0526222325861454,10,2
+val_505,"Baljinder Singh & Anr v. The State Of Punjab & Ors, 2020",train_382,"The Case Of The Cbi v. Unknown, 2020",0.4444444444444444,,,0.6830552220344543,1,2
+val_505,"Baljinder Singh & Anr v. The State Of Punjab & Ors, 2020",train_1056,"Kedar v. State Of U.P. & Others, 2020",0.4444444444444444,,,0.6803566813468933,2,2
+val_505,"Baljinder Singh & Anr v. The State Of Punjab & Ors, 2020",train_993,"Balubhai Ravjibhai Ahir v. State Of Gujarat, 2020",0.46153846153846156,,,0.23469437658786774,3,2
+val_505,"Baljinder Singh & Anr v. The State Of Punjab & Ors, 2020",train_840,"M/S Impartial Builders Pvt v. State Of Haryana & Another, 2020",0.5,,,0.20262719690799713,4,2
+val_505,"Baljinder Singh & Anr v. The State Of Punjab & Ors, 2020",train_151,"Central Bureau Of Investigation v. Col. Sumant Mehta & Anr, 2020",0.5,,0.5769230769230769,0.1884470283985138,5,2
+val_505,"Baljinder Singh & Anr v. The State Of Punjab & Ors, 2020",train_2038,(untitled),0.5555555555555556,,0.6666666666666667,0.11704578995704651,6,2
+val_505,"Baljinder Singh & Anr v. The State Of Punjab & Ors, 2020",train_66,"Surinder Kumar Bansal & Others v. State Of Punjab & Another, 2020",0.45454545454545453,0.7604220509529114,,0.1154068112373352,7,2
+val_505,"Baljinder Singh & Anr v. The State Of Punjab & Ors, 2020",train_893,"State Of U.P v. Ram Babu Misra, 2019",0.4444444444444444,,,0.10205081850290298,8,2
+val_505,"Baljinder Singh & Anr v. The State Of Punjab & Ors, 2020",train_1517,"Amardeep Singh v. Kuldip Gandotra, 2020",0.5555555555555556,,0.6666666666666667,0.08566467463970184,9,2
+val_505,"Baljinder Singh & Anr v. The State Of Punjab & Ors, 2020",train_1447,"Mohd. Daud & Anr v. State Of U.P. & Anr, 2020",0.5,,,0.05795116350054741,10,2
+val_144,"Sunil Khergade v. State Of Maharashtra, 2020",train_1271,(untitled),0.5,0.7899550199508667,0.5769885434020896,0.41475096344947815,1,2
+val_144,"Sunil Khergade v. State Of Maharashtra, 2020",train_426,(untitled),0.5,,0.5478260869565218,0.30562394857406616,2,2
+val_144,"Sunil Khergade v. State Of Maharashtra, 2020",train_1706,"Javed v. State Govt. Of Nct Of Delhi, 2020",0.4444444444444444,0.7721798419952393,,0.08192650973796844,3,2
+val_144,"Sunil Khergade v. State Of Maharashtra, 2020",train_535,"Naveen Alias Titu & Another v. State Of Haryana, 2020",0.7142857142857143,0.7990732192993164,0.936629948657269,0.020062878727912903,4,3
+val_144,"Sunil Khergade v. State Of Maharashtra, 2020",train_249,"Lalla v. State Of Rajasthan, 2020",0.5555555555555556,,0.6391304347826088,0.017783479765057564,5,2
+val_144,"Sunil Khergade v. State Of Maharashtra, 2020",train_1462,"State Of Andhra Pradesh v. Rayavarapu Punnayya & Another, 2019",0.5,,,0.01108931377530098,6,2
+val_144,"Sunil Khergade v. State Of Maharashtra, 2020",train_1397,"Dil Bahadur v. State Of U.P, 2020",0.5714285714285714,0.8180184364318848,0.7173628223480042,0.010594937950372696,7,2
+val_144,"Sunil Khergade v. State Of Maharashtra, 2020",train_1184,"Lalwa @ Ramlal Kole v. The State Of M.P, 2020",0.5,0.8550798892974854,0.6303235754681098,0.01019105315208435,8,2
+val_144,"Sunil Khergade v. State Of Maharashtra, 2020",train_1043,"Munna @ Nikhlesh Sharma v. State Of U.P, 2020",0.5,,0.5478260869565218,0.009958175010979176,9,2
+val_144,"Sunil Khergade v. State Of Maharashtra, 2020",train_713,"Inder Jeet Singh & Ors v. State, 2020",0.4444444444444444,,,0.009373031556606293,10,2
+val_380,(untitled),train_219,(untitled),0.4444444444444444,,0.42857142857142855,0.9338880181312561,1,2
+val_380,(untitled),train_931,"Amallappa S/O Bheemanna Hosmani v. The State Of Karnatka, 2020",0.5,,0.5142857142857143,0.9087452292442322,2,2
+val_380,(untitled),train_1174,"Meenu @ Meenu Kumari & Anr v. State Of Haryana, 2020",0.4,,,0.8619785308837891,3,2
+val_380,(untitled),train_858,"Manoj Kumar & Ors v. State Of U.P. & Anr, 2020",0.4444444444444444,0.6622504591941833,0.4291941369322651,0.8254299759864807,4,2
+val_380,(untitled),train_760,"Meharban Singh & Others v. State Of Haryana & Another, 2020",0.4,,,0.785198450088501,5,2
+val_380,(untitled),train_1842,"Gurdeep Singh & Others v. State Of Haryana & Another, 2020",0.75,,0.9,0.7292288541793823,6,3
+val_380,(untitled),train_1378,"Priya v. State Of U.P. & 8 Others, 2020",0.4444444444444444,,,0.6866121888160706,7,2
+val_380,(untitled),train_836,"Harish Kathuria & Ors v. State Of Haryana & Anr, 2020",0.4444444444444444,,0.42857142857142855,0.6690390706062317,8,2
+val_380,(untitled),train_1854,"Sukhwinder Singh & Others v. State Of Punjab & Another, 2020",0.4,,,0.6676923036575317,9,2
+val_380,(untitled),train_1141,"Y. Abraham Ajith & Ors v. Inspector Of Police, Chennai & Anr, 2020",0.42857142857142855,,,0.6105146408081055,10,2
+val_399,(untitled),train_1929,(untitled),1.0,,0.9,0.9915432929992676,1,2
+val_399,(untitled),train_2014,(untitled),0.3333333333333333,,,0.9722235202789307,2,3
+val_399,(untitled),train_587,(untitled),1.0,,0.9,0.9688366055488586,3,2
+val_399,(untitled),train_23,"Madan Lal v. M/S Raj Trading Company Anaj Mandi, 2020",0.5,,0.4125,0.9104976654052734,4,2
+val_399,(untitled),train_1420,"Nirmal Jeet v. Amar Singh, 2020",0.3333333333333333,,,0.8615888953208923,5,2
+val_399,(untitled),train_56,"Ranbir Singh v. State Of Haryana & Another, 2020",0.5,,0.4125,0.8143587708473206,6,2
+val_399,(untitled),train_1734,"Ghurey Lal v. State Of U.P, 2020",0.5,,0.4125,0.7623602151870728,7,2
+val_399,(untitled),train_1368,"M/S Ravi Marble Pvt.Ltd v. Jai Shree Krishna Trading Company, 2020",0.3333333333333333,,,0.6752748489379883,8,2
+val_399,(untitled),train_195,"In Re: State v. Arjun @ Raju, 2020",0.3333333333333333,0.6237481832504272,0.28762354939097634,0.45574072003364563,9,3
+val_399,(untitled),train_1638,"Mahadev Prasad v. Satya Pal & Ors, 2020",0.3333333333333333,,,0.4235777258872986,10,3
+val_241,"M/S. Skytrack Tours & Travels v. Makarand Nerurkar & Ors, 2020",train_2014,(untitled),0.3333333333333333,,0.9,0.8121213912963867,1,2
+val_241,"M/S. Skytrack Tours & Travels v. Makarand Nerurkar & Ors, 2020",train_124,"D. Vinod Shivappa v. Nanda Belliappa, 2020",0.2,,,0.6064141988754272,2,1
+val_241,"M/S. Skytrack Tours & Travels v. Makarand Nerurkar & Ors, 2020",train_1138,"S.P. Bobati & Ors v. Mahadev Virupaxappa Latti, 2020",0.2,0.7140149474143982,,0.5461366176605225,3,1
+val_241,"M/S. Skytrack Tours & Travels v. Makarand Nerurkar & Ors, 2020",train_157,"A.M. Ramadasan v. State Of Kerala, 2020",0.2,,,0.4479789435863495,4,0
+val_241,"M/S. Skytrack Tours & Travels v. Makarand Nerurkar & Ors, 2020",train_2028,"S.Anbazhagan v. The Sub Inspector Of Police, 2020",0.25,,0.5400000000000001,0.43834394216537476,5,1
+val_241,"M/S. Skytrack Tours & Travels v. Makarand Nerurkar & Ors, 2020",train_1518,(untitled),0.2222222222222222,,,0.36056315898895264,6,1
+val_241,"M/S. Skytrack Tours & Travels v. Makarand Nerurkar & Ors, 2020",train_1134,"Crime No. 157/2016 Of Ernakulam v. By Advs.Sri.Philip T.Varghese, 2016",0.25,,0.5400000000000001,0.31254902482032776,7,1
+val_241,"M/S. Skytrack Tours & Travels v. Makarand Nerurkar & Ors, 2020",train_567,"G.E. Capital Transportation v. Deepak Bhavanji Thakkar, 2020",0.3333333333333333,,0.9,0.26155978441238403,8,2
+val_241,"M/S. Skytrack Tours & Travels v. Makarand Nerurkar & Ors, 2020",train_13,"Shri Raj Chawla v. Securities & Exchange Board Of, 2020",0.2,,,0.21609902381896973,9,1
+val_241,"M/S. Skytrack Tours & Travels v. Makarand Nerurkar & Ors, 2020",train_1356,(untitled),0.2,0.6988083720207214,,0.2159581333398819,10,1

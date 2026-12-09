@@ -1,0 +1,17 @@
+fir_code,doc_id,system
+F08,aila_C221,LawMate act-aware 0.4; LawMate act-aware 0.45
+F08,aila_C2872,LawMate act-aware 0.4; LawMate act-aware 0.45; LawMate act-aware 0.5; LawMate act-aware 0.55; LawMate act-aware 0.6
+F18,cjpe_SupremeCourt_2016_721,LawMate act-aware 0.4; LawMate act-aware 0.45
+F19,aila_C805,LawMate act-aware 0.4
+F20,train_1213,LawMate act-aware 0.55; LawMate act-aware 0.6
+F20,train_660,LawMate act-aware 0.45; LawMate act-aware 0.5; LawMate act-aware 0.55; LawMate act-aware 0.6
+F21,aila_C2277,LawMate as graded 0.55
+F21,train_1103,LawMate act-aware 0.4
+F21,train_1839,LawMate act-aware 0.4; LawMate act-aware 0.45; LawMate act-aware 0.5; LawMate act-aware 0.55; LawMate act-aware 0.6
+F21,train_2081,LawMate act-aware 0.4; LawMate act-aware 0.45; LawMate act-aware 0.5
+F21,train_91,LawMate act-aware 0.4; LawMate act-aware 0.45; LawMate act-aware 0.5; LawMate act-aware 0.55
+F23,aila_C805,LawMate act-aware 0.4
+F24,aila_C1431,LawMate act-aware 0.4; LawMate act-aware 0.45; LawMate act-aware 0.5; LawMate act-aware 0.55; LawMate act-aware 0.6
+F24,train_292,LawMate act-aware 0.4
+F27,aila_C1431,LawMate act-aware 0.4; LawMate act-aware 0.45; LawMate act-aware 0.5; LawMate act-aware 0.55; LawMate act-aware 0.6
+F27,aila_C1882,LawMate act-aware 0.4

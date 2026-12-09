@@ -1,0 +1,62 @@
+{
+  "status": "historical reproduction and exploratory retrieval; not new independent evaluation",
+  "grade_source": "integrated/evaluation/real_two_way/results/per_pair_grades.csv",
+  "grade_source_sha256": "ae4f39002c057538fa30d1eab7da4fa1f6529b7e15a854e66a986ff2a36529a2",
+  "original_workbooks_present": false,
+  "original_ndcg3": {
+    "B": 0.3024901363304301,
+    "E": 0.7158243323922686
+  },
+  "supplementary_ndcg5": [
+    {
+      "condition": "historical_withheld",
+      "method": "B",
+      "n": 30,
+      "ndcg5": 0.3510491499448009,
+      "ndcg5_ci95": [
+        0.2838945104825317,
+        0.42204761451081046
+      ],
+      "recall5": 0.4336507936507937
+    },
+    {
+      "condition": "historical_withheld",
+      "method": "E",
+      "n": 30,
+      "ndcg5": 0.8167825185602928,
+      "ndcg5_ci95": [
+        0.7492465336432583,
+        0.8717547041087238
+      ],
+      "recall5": 0.7813492063492063
+    }
+  ],
+  "ndcg5_paired_delta": 0.4657333686154921,
+  "ndcg5_paired_ci95": [
+    0.34441123190227335,
+    0.5677632576347218
+  ],
+  "retrieval_diagnostics": [
+    {
+      "method": "hybrid_v2",
+      "candidate_count": 345.3,
+      "known_relevant_candidate_recall": 0.911547619047619,
+      "known_relevant_recall5": 0.0,
+      "known_relevant_recall30": 0.033650793650793646,
+      "known_relevant_recall50": 0.07095238095238095,
+      "ungraded_top5": 4.966666666666667
+    },
+    {
+      "method": "legacy",
+      "candidate_count": 200.0,
+      "known_relevant_candidate_recall": 0.9001190476190477,
+      "known_relevant_recall5": 0.26376984126984127,
+      "known_relevant_recall30": 0.8142063492063493,
+      "known_relevant_recall50": 0.8792857142857143,
+      "ungraded_top5": 3.3333333333333335
+    }
+  ],
+  "self_neighbors": 0,
+  "new_ndcg5": null,
+  "reason": "New top-five pairs lack grades; pooled recall is not corpus-wide recall"
+}

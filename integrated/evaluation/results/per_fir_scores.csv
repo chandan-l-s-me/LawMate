@@ -1,0 +1,481 @@
+grader,,fir,category,variant,nDCG@5,P@5,MRR,Mean grade
+Lawyer C,0,F01,Murder / attempt to murder,A,0.43194772473900894,0.4,1.0,1.4
+Lawyer C,1,F01,Murder / attempt to murder,B,0.39505717158855047,0.6,0.5,1.6
+Lawyer C,2,F01,Murder / attempt to murder,C,0.33901268495390774,0.4,0.5,1.4
+Lawyer C,3,F01,Murder / attempt to murder,D,0.4639784217843843,0.6,0.3333333333333333,1.8
+Lawyer C,4,F02,Murder / attempt to murder,A,0.5983494111400032,1.0,1.0,2.2
+Lawyer C,5,F02,Murder / attempt to murder,B,0.13192903800747233,0.2,0.2,0.8
+Lawyer C,6,F02,Murder / attempt to murder,C,0.8352618319893308,0.8,1.0,2.2
+Lawyer C,7,F02,Murder / attempt to murder,D,0.7604620106392853,0.6,1.0,1.8
+Lawyer C,8,F03,Murder / attempt to murder,A,0.8061941684150765,1.0,1.0,2.8
+Lawyer C,9,F03,Murder / attempt to murder,B,0.3164575706490151,0.4,0.5,1.6
+Lawyer C,10,F03,Murder / attempt to murder,C,0.5237511623715323,0.6,1.0,1.8
+Lawyer C,11,F03,Murder / attempt to murder,D,0.5612383273750585,0.8,1.0,2.0
+Lawyer C,12,F04,Cruelty / dowry,A,0.38722318364691355,0.8,0.5,1.8
+Lawyer C,13,F04,Cruelty / dowry,B,0.20867721730057875,0.4,0.5,1.2
+Lawyer C,14,F04,Cruelty / dowry,C,0.5535403758653302,1.0,1.0,2.2
+Lawyer C,15,F04,Cruelty / dowry,D,0.5975090673368679,0.8,1.0,2.0
+Lawyer C,16,F05,Cruelty / dowry,A,0.8747985572776802,0.8,1.0,2.6
+Lawyer C,17,F05,Cruelty / dowry,B,0.14940093525709605,0.4,0.25,1.0
+Lawyer C,18,F05,Cruelty / dowry,C,0.9250256699929476,1.0,1.0,2.8
+Lawyer C,19,F05,Cruelty / dowry,D,0.9250256699929476,1.0,1.0,2.8
+Lawyer C,20,F06,Cruelty / dowry,A,1.0,1.0,1.0,3.0
+Lawyer C,21,F06,Cruelty / dowry,B,0.0,0.0,0.0,0.0
+Lawyer C,22,F06,Cruelty / dowry,C,0.7796712963042549,0.8,1.0,2.4
+Lawyer C,23,F06,Cruelty / dowry,D,0.5587673329568479,0.4,1.0,1.8
+Lawyer C,24,F07,Sexual offences against women,A,0.9659238902765536,1.0,1.0,2.4
+Lawyer C,25,F07,Sexual offences against women,B,0.09759845106038711,0.2,0.3333333333333333,0.4
+Lawyer C,26,F07,Sexual offences against women,C,0.4439731298514547,0.6,1.0,1.4
+Lawyer C,27,F07,Sexual offences against women,D,0.4411217097171026,0.6,1.0,1.4
+Lawyer C,28,F08,Sexual offences against women,A,0.7244803965980496,0.8,1.0,2.0
+Lawyer C,29,F08,Sexual offences against women,B,0.14688963623629647,0.2,0.3333333333333333,0.6
+Lawyer C,30,F08,Sexual offences against women,C,0.5277884704917104,0.6,1.0,1.4
+Lawyer C,31,F08,Sexual offences against women,D,0.5115981850679547,0.6,1.0,1.4
+Lawyer C,32,F09,Sexual offences against women,A,0.7244803965980496,0.8,1.0,2.0
+Lawyer C,33,F09,Sexual offences against women,B,0.258728546971824,0.2,0.5,0.8
+Lawyer C,34,F09,Sexual offences against women,C,0.5436994217131517,0.6,1.0,1.6
+Lawyer C,35,F09,Sexual offences against women,D,0.5436994217131517,0.6,1.0,1.6
+Lawyer C,36,F10,Cheating / breach of trust,A,1.0,1.0,1.0,2.0
+Lawyer C,37,F10,Cheating / breach of trust,B,0.21739710475421564,0.2,0.25,0.6
+Lawyer C,38,F10,Cheating / breach of trust,C,1.0,1.0,1.0,2.0
+Lawyer C,39,F10,Cheating / breach of trust,D,1.0,1.0,1.0,2.0
+Lawyer C,40,F11,Cheating / breach of trust,A,0.8304198973631919,0.8,1.0,1.6
+Lawyer C,41,F11,Cheating / breach of trust,B,0.14606834984270645,0.2,0.25,0.4
+Lawyer C,42,F11,Cheating / breach of trust,C,1.0,1.0,1.0,2.0
+Lawyer C,43,F11,Cheating / breach of trust,D,1.0,1.0,1.0,2.0
+Lawyer C,44,F12,Cheating / breach of trust,A,0.8975399490993844,0.8,1.0,2.2
+Lawyer C,45,F12,Cheating / breach of trust,B,0.03253281702012904,0.0,0.0,0.2
+Lawyer C,46,F12,Cheating / breach of trust,C,0.2421850083776067,0.2,0.2,1.2
+Lawyer C,47,F12,Cheating / breach of trust,D,0.2739470509136496,0.2,0.5,1.2
+Lawyer C,48,F13,Cheating / breach of trust,A,0.90976723004651,1.0,1.0,2.6
+Lawyer C,49,F13,Cheating / breach of trust,B,0.0,0.0,0.0,0.0
+Lawyer C,50,F13,Cheating / breach of trust,C,0.691813650347287,0.6,1.0,1.8
+Lawyer C,51,F13,Cheating / breach of trust,D,0.5084888971670851,0.4,1.0,1.2
+Lawyer C,52,F14,Theft / house-breaking / robbery,A,0.2020130305572952,0.0,0.0,1.0
+Lawyer C,53,F14,Theft / house-breaking / robbery,B,0.06851478091175753,0.0,0.0,0.2
+Lawyer C,54,F14,Theft / house-breaking / robbery,C,0.8569652888015743,0.8,1.0,2.2
+Lawyer C,55,F14,Theft / house-breaking / robbery,D,0.8569652888015743,0.8,1.0,2.2
+Lawyer C,56,F15,Theft / house-breaking / robbery,A,0.214682615273016,0.0,0.0,1.0
+Lawyer C,57,F15,Theft / house-breaking / robbery,B,0.08234503087804876,0.0,0.0,0.4
+Lawyer C,58,F15,Theft / house-breaking / robbery,C,0.9899048708410192,0.6,1.0,2.0
+Lawyer C,59,F15,Theft / house-breaking / robbery,D,0.9835230984902238,0.6,1.0,2.0
+Lawyer C,60,F16,Theft / house-breaking / robbery,A,0.3333333333333333,0.0,0.0,1.0
+Lawyer C,61,F16,Theft / house-breaking / robbery,B,0.0,0.0,0.0,0.0
+Lawyer C,62,F16,Theft / house-breaking / robbery,C,1.0,1.0,1.0,2.0
+Lawyer C,63,F16,Theft / house-breaking / robbery,D,1.0,1.0,1.0,2.0
+Lawyer C,64,F17,Theft / house-breaking / robbery,A,0.8869465982421278,0.8,1.0,1.8
+Lawyer C,65,F17,Theft / house-breaking / robbery,B,0.3156484524795145,0.2,0.25,0.8
+Lawyer C,66,F17,Theft / house-breaking / robbery,C,0.9125299483251055,0.8,1.0,1.8
+Lawyer C,67,F17,Theft / house-breaking / robbery,D,0.9125299483251055,0.8,1.0,1.8
+Lawyer C,68,F18,Theft / house-breaking / robbery,A,0.9719643720954755,0.8,1.0,1.8
+Lawyer C,69,F18,Theft / house-breaking / robbery,B,0.07816593312080208,0.0,0.0,0.2
+Lawyer C,70,F18,Theft / house-breaking / robbery,C,0.6595245679994903,0.4,1.0,1.0
+Lawyer C,71,F18,Theft / house-breaking / robbery,D,0.6595245679994903,0.4,1.0,1.0
+Lawyer C,72,F19,Rioting / unlawful assembly,A,0.7895676983469901,0.6,1.0,1.6
+Lawyer C,73,F19,Rioting / unlawful assembly,B,0.2442584792702138,0.2,0.2,0.6
+Lawyer C,74,F19,Rioting / unlawful assembly,C,0.7714160225925204,0.6,1.0,1.4
+Lawyer C,75,F19,Rioting / unlawful assembly,D,0.7557415207297861,0.6,1.0,1.4
+Lawyer C,76,F20,Rioting / unlawful assembly,A,0.8994167599480843,0.8,1.0,1.8
+Lawyer C,77,F20,Rioting / unlawful assembly,B,0.0,0.0,0.0,0.0
+Lawyer C,78,F20,Rioting / unlawful assembly,C,0.3257840403397678,0.4,0.5,1.0
+Lawyer C,79,F20,Rioting / unlawful assembly,D,0.16819734926565633,0.2,0.2,0.6
+Lawyer C,80,F21,Rioting / unlawful assembly,A,0.7698724385020871,0.6,1.0,1.6
+Lawyer C,81,F21,Rioting / unlawful assembly,B,0.28959830749588605,0.0,0.0,0.8
+Lawyer C,82,F21,Rioting / unlawful assembly,C,0.9026211001048622,0.8,1.0,1.8
+Lawyer C,83,F21,Rioting / unlawful assembly,D,0.9026211001048622,0.8,1.0,1.8
+Lawyer C,84,F22,Road accident,A,0.7775786113636151,1.0,1.0,2.4
+Lawyer C,85,F22,Road accident,B,0.4408440509668648,0.6,0.5,1.6
+Lawyer C,86,F22,Road accident,C,0.6728216095463568,1.0,1.0,2.2
+Lawyer C,87,F22,Road accident,D,0.6728216095463568,1.0,1.0,2.2
+Lawyer C,88,F23,Road accident,A,1.0,1.0,1.0,2.2
+Lawyer C,89,F23,Road accident,B,0.1774678940646964,0.2,0.5,0.6
+Lawyer C,90,F23,Road accident,C,0.2971909083959397,0.2,1.0,0.8
+Lawyer C,91,F23,Road accident,D,0.21099564074866825,0.2,0.5,0.8
+Lawyer C,92,F24,Road accident,A,0.9250256699929476,1.0,1.0,2.8
+Lawyer C,93,F24,Road accident,B,0.11593412812005581,0.2,0.5,0.6
+Lawyer C,94,F24,Road accident,C,0.8777221344374128,1.0,1.0,2.8
+Lawyer C,95,F24,Road accident,D,0.8777221344374128,1.0,1.0,2.8
+Lawyer C,96,F25,Road accident,A,0.5890442449142237,0.4,0.5,1.4
+Lawyer C,97,F25,Road accident,B,0.33916020527361607,0.2,1.0,0.4
+Lawyer C,98,F25,Road accident,C,0.7020976466720956,0.4,1.0,1.4
+Lawyer C,99,F25,Road accident,D,0.9125299483251055,0.8,1.0,1.8
+Lawyer C,100,F26,Road accident,A,1.0,1.0,1.0,3.0
+Lawyer C,101,F26,Road accident,B,0.0,0.0,0.0,0.0
+Lawyer C,102,F26,Road accident,C,1.0,1.0,1.0,3.0
+Lawyer C,103,F26,Road accident,D,1.0,1.0,1.0,3.0
+Lawyer C,104,F27,Hurt / intimidation,A,0.8420809200104147,0.6,0.5,1.6
+Lawyer C,105,F27,Hurt / intimidation,B,0.05973058617951576,0.0,0.0,0.2
+Lawyer C,106,F27,Hurt / intimidation,C,0.08750372712995078,0.0,0.0,0.2
+Lawyer C,107,F27,Hurt / intimidation,D,0.2520733770000682,0.0,0.0,0.6
+Lawyer C,108,F28,Hurt / intimidation,A,0.6487511665549138,0.2,0.5,1.0
+Lawyer C,109,F28,Hurt / intimidation,B,0.0,0.0,0.0,0.0
+Lawyer C,110,F28,Hurt / intimidation,C,0.16520887526157216,0.0,0.0,0.4
+Lawyer C,111,F28,Hurt / intimidation,D,0.16520887526157216,0.0,0.0,0.4
+Lawyer C,112,F29,Hurt / intimidation,A,0.8357926221960373,1.0,1.0,2.2
+Lawyer C,113,F29,Hurt / intimidation,B,0.123155533352972,0.2,0.5,0.4
+Lawyer C,114,F29,Hurt / intimidation,C,0.4924221571835162,0.8,0.5,1.8
+Lawyer C,115,F29,Hurt / intimidation,D,0.5644635259513183,0.8,1.0,1.8
+Lawyer C,116,F30,Hurt / intimidation,A,0.7941908824660883,0.8,1.0,2.2
+Lawyer C,117,F30,Hurt / intimidation,B,0.14120412735054283,0.4,0.25,0.8
+Lawyer C,118,F30,Hurt / intimidation,C,0.3822102236607039,0.4,1.0,1.4
+Lawyer C,119,F30,Hurt / intimidation,D,0.3427114438658122,0.6,1.0,1.4
+Lawyer Cl,0,F01,Murder / attempt to murder,A,0.32758630080004736,0.2,0.2,1.0
+Lawyer Cl,1,F01,Murder / attempt to murder,B,0.2712278622699186,0.4,0.5,1.0
+Lawyer Cl,2,F01,Murder / attempt to murder,C,0.1994185332610003,0.2,0.3333333333333333,0.8
+Lawyer Cl,3,F01,Murder / attempt to murder,D,0.3855541147932433,0.6,0.3333333333333333,1.4
+Lawyer Cl,4,F02,Murder / attempt to murder,A,0.4468535299918563,0.0,0.0,0.6
+Lawyer Cl,5,F02,Murder / attempt to murder,B,0.0,0.0,0.0,0.0
+Lawyer Cl,6,F02,Murder / attempt to murder,C,0.8539316501572937,0.0,0.0,0.8
+Lawyer Cl,7,F02,Murder / attempt to murder,D,0.6992148198508501,0.0,0.0,0.6
+Lawyer Cl,8,F03,Murder / attempt to murder,A,0.5958337834156117,0.0,0.0,1.0
+Lawyer Cl,9,F03,Murder / attempt to murder,B,0.17921797188361427,0.0,0.0,0.4
+Lawyer Cl,10,F03,Murder / attempt to murder,C,0.3901571199623462,0.0,0.0,0.6
+Lawyer Cl,11,F03,Murder / attempt to murder,D,0.6246863731748977,0.2,0.2,1.0
+Lawyer Cl,12,F04,Cruelty / dowry,A,0.37969205486958296,0.4,0.25,1.4
+Lawyer Cl,13,F04,Cruelty / dowry,B,0.04141928397981419,0.0,0.0,0.2
+Lawyer Cl,14,F04,Cruelty / dowry,C,0.18049550451603064,0.2,0.25,0.8
+Lawyer Cl,15,F04,Cruelty / dowry,D,0.3256116171832809,0.2,0.3333333333333333,0.8
+Lawyer Cl,16,F05,Cruelty / dowry,A,0.23376233170843602,0.0,0.0,0.6
+Lawyer Cl,17,F05,Cruelty / dowry,B,0.12609315558371445,0.0,0.0,0.4
+Lawyer Cl,18,F05,Cruelty / dowry,C,1.0,0.8,1.0,1.8
+Lawyer Cl,19,F05,Cruelty / dowry,D,1.0,0.8,1.0,1.8
+Lawyer Cl,20,F06,Cruelty / dowry,A,0.5306235547196083,0.2,0.3333333333333333,1.4
+Lawyer Cl,21,F06,Cruelty / dowry,B,0.0,0.0,0.0,0.0
+Lawyer Cl,22,F06,Cruelty / dowry,C,0.5093805819905108,0.4,1.0,1.2
+Lawyer Cl,23,F06,Cruelty / dowry,D,0.3021192278489482,0.2,1.0,0.6
+Lawyer Cl,24,F07,Sexual offences against women,A,1.0,0.0,0.0,1.0
+Lawyer Cl,25,F07,Sexual offences against women,B,0.16958010263680806,0.0,0.0,0.2
+Lawyer Cl,26,F07,Sexual offences against women,C,0.7227265726449519,0.0,0.0,0.6
+Lawyer Cl,27,F07,Sexual offences against women,D,0.7227265726449519,0.0,0.0,0.6
+Lawyer Cl,28,F08,Sexual offences against women,A,0.46833353769986336,0.0,0.0,0.8
+Lawyer Cl,29,F08,Sexual offences against women,B,0.10104155414609708,0.0,0.0,0.2
+Lawyer Cl,30,F08,Sexual offences against women,C,0.7337495705923308,0.2,1.0,0.6
+Lawyer Cl,31,F08,Sexual offences against women,D,0.7337495705923308,0.2,1.0,0.6
+Lawyer Cl,32,F09,Sexual offences against women,A,0.4172467043670346,0.2,0.2,0.8
+Lawyer Cl,33,F09,Sexual offences against women,B,0.26261611549809705,0.0,0.0,0.4
+Lawyer Cl,34,F09,Sexual offences against women,C,1.0,0.4,1.0,1.4
+Lawyer Cl,35,F09,Sexual offences against women,D,1.0,0.4,1.0,1.4
+Lawyer Cl,36,F10,Cheating / breach of trust,A,0.5087403079104241,0.0,0.0,0.4
+Lawyer Cl,37,F10,Cheating / breach of trust,B,0.0,0.0,0.0,0.0
+Lawyer Cl,38,F10,Cheating / breach of trust,C,0.6608397947263839,0.0,0.0,0.8
+Lawyer Cl,39,F10,Cheating / breach of trust,D,0.6608397947263839,0.0,0.0,0.8
+Lawyer Cl,40,F11,Cheating / breach of trust,A,0.830419897363192,0.0,0.0,0.8
+Lawyer Cl,41,F11,Cheating / breach of trust,B,0.0,0.0,0.0,0.0
+Lawyer Cl,42,F11,Cheating / breach of trust,C,1.0,0.0,0.0,1.0
+Lawyer Cl,43,F11,Cheating / breach of trust,D,0.8687949224876582,0.0,0.0,0.8
+Lawyer Cl,44,F12,Cheating / breach of trust,A,0.7377358869215069,0.4,1.0,1.6
+Lawyer Cl,45,F12,Cheating / breach of trust,B,0.0,0.0,0.0,0.0
+Lawyer Cl,46,F12,Cheating / breach of trust,C,0.2887724885847211,0.0,0.0,1.0
+Lawyer Cl,47,F12,Cheating / breach of trust,D,0.2887724885847211,0.0,0.0,1.0
+Lawyer Cl,48,F13,Cheating / breach of trust,A,0.876413307619323,0.2,1.0,1.4
+Lawyer Cl,49,F13,Cheating / breach of trust,B,0.0,0.0,0.0,0.0
+Lawyer Cl,50,F13,Cheating / breach of trust,C,0.8482162740378228,0.4,1.0,1.2
+Lawyer Cl,51,F13,Cheating / breach of trust,D,0.723469372288559,0.2,1.0,0.8
+Lawyer Cl,52,F14,Theft / house-breaking / robbery,A,0.0,0.0,0.0,0.0
+Lawyer Cl,53,F14,Theft / house-breaking / robbery,B,0.41607037852292533,0.2,1.0,0.4
+Lawyer Cl,54,F14,Theft / house-breaking / robbery,C,0.6628891614718674,0.4,0.5,1.2
+Lawyer Cl,55,F14,Theft / house-breaking / robbery,D,0.6628891614718674,0.4,0.5,1.2
+Lawyer Cl,56,F15,Theft / house-breaking / robbery,A,0.0,0.0,0.0,0.0
+Lawyer Cl,57,F15,Theft / house-breaking / robbery,B,0.3318562444770065,0.2,0.5,0.6
+Lawyer Cl,58,F15,Theft / house-breaking / robbery,C,0.7383121460922933,0.4,1.0,1.0
+Lawyer Cl,59,F15,Theft / house-breaking / robbery,D,0.7322342245590217,0.4,1.0,1.0
+Lawyer Cl,60,F16,Theft / house-breaking / robbery,A,0.0,0.0,0.0,0.0
+Lawyer Cl,61,F16,Theft / house-breaking / robbery,B,0.0,0.0,0.0,0.0
+Lawyer Cl,62,F16,Theft / house-breaking / robbery,C,1.0,0.0,0.0,1.0
+Lawyer Cl,63,F16,Theft / house-breaking / robbery,D,1.0,0.0,0.0,1.0
+Lawyer Cl,64,F17,Theft / house-breaking / robbery,A,0.20567666345326543,0.0,0.0,0.4
+Lawyer Cl,65,F17,Theft / house-breaking / robbery,B,0.3901571199623462,0.0,0.0,0.6
+Lawyer Cl,66,F17,Theft / house-breaking / robbery,C,0.4667740360254303,0.2,0.25,0.8
+Lawyer Cl,67,F17,Theft / house-breaking / robbery,D,0.4667740360254303,0.2,0.25,0.8
+Lawyer Cl,68,F18,Theft / house-breaking / robbery,A,0.6240505200038379,0.0,0.0,0.4
+Lawyer Cl,69,F18,Theft / house-breaking / robbery,B,0.0,0.0,0.0,0.0
+Lawyer Cl,70,F18,Theft / house-breaking / robbery,C,1.0,0.0,0.0,0.4
+Lawyer Cl,71,F18,Theft / house-breaking / robbery,D,1.0,0.0,0.0,0.4
+Lawyer Cl,72,F19,Rioting / unlawful assembly,A,0.6508205185601091,0.0,0.0,0.4
+Lawyer Cl,73,F19,Rioting / unlawful assembly,B,0.0,0.0,0.0,0.0
+Lawyer Cl,74,F19,Rioting / unlawful assembly,C,0.2960819109658652,0.0,0.0,0.2
+Lawyer Cl,75,F19,Rioting / unlawful assembly,D,0.49818925746641285,0.0,0.0,0.4
+Lawyer Cl,76,F20,Rioting / unlawful assembly,A,0.7653606369886217,0.0,0.0,0.4
+Lawyer Cl,77,F20,Rioting / unlawful assembly,B,0.0,0.0,0.0,0.0
+Lawyer Cl,78,F20,Rioting / unlawful assembly,C,0.2960819109658652,0.0,0.0,0.2
+Lawyer Cl,79,F20,Rioting / unlawful assembly,D,0.18154179253735267,0.0,0.0,0.2
+Lawyer Cl,80,F21,Rioting / unlawful assembly,A,0.46833353769986336,0.0,0.0,0.8
+Lawyer Cl,81,F21,Rioting / unlawful assembly,B,0.08703245752405495,0.0,0.0,0.2
+Lawyer Cl,82,F21,Rioting / unlawful assembly,C,0.850834274847108,0.2,0.5,1.2
+Lawyer Cl,83,F21,Rioting / unlawful assembly,D,0.6327080164462338,0.2,0.3333333333333333,0.8
+Lawyer Cl,84,F22,Road accident,A,1.0,0.0,0.0,1.0
+Lawyer Cl,85,F22,Road accident,B,0.4912596920895758,0.0,0.0,0.6
+Lawyer Cl,86,F22,Road accident,C,1.0,0.0,0.0,1.0
+Lawyer Cl,87,F22,Road accident,D,1.0,0.0,0.0,1.0
+Lawyer Cl,88,F23,Road accident,A,1.0,0.0,0.0,0.6
+Lawyer Cl,89,F23,Road accident,B,0.0,0.0,0.0,0.0
+Lawyer Cl,90,F23,Road accident,C,0.0,0.0,0.0,0.0
+Lawyer Cl,91,F23,Road accident,D,0.0,0.0,0.0,0.0
+Lawyer Cl,92,F24,Road accident,A,0.9213963208540731,0.4,1.0,1.4
+Lawyer Cl,93,F24,Road accident,B,0.10159378150546945,0.0,0.0,0.2
+Lawyer Cl,94,F24,Road accident,C,0.47476776900380596,0.0,0.0,1.0
+Lawyer Cl,95,F24,Road accident,D,0.47476776900380596,0.0,0.0,1.0
+Lawyer Cl,96,F25,Road accident,A,0.5307212739772434,0.0,0.0,0.4
+Lawyer Cl,97,F25,Road accident,B,0.0,0.0,0.0,0.0
+Lawyer Cl,98,F25,Road accident,C,0.0,0.0,0.0,0.0
+Lawyer Cl,99,F25,Road accident,D,0.20210734650054757,0.0,0.0,0.2
+Lawyer Cl,100,F26,Road accident,A,1.0,0.2,1.0,1.4
+Lawyer Cl,101,F26,Road accident,B,0.0,0.0,0.0,0.0
+Lawyer Cl,102,F26,Road accident,C,0.3294935004685617,0.0,0.0,1.0
+Lawyer Cl,103,F26,Road accident,D,0.3294935004685617,0.0,0.0,1.0
+Lawyer Cl,104,F27,Hurt / intimidation,A,0.8539316501572937,0.0,0.0,0.8
+Lawyer Cl,105,F27,Hurt / intimidation,B,0.0,0.0,0.0,0.0
+Lawyer Cl,106,F27,Hurt / intimidation,C,0.21398626473452756,0.0,0.0,0.2
+Lawyer Cl,107,F27,Hurt / intimidation,D,0.13120507751234178,0.0,0.0,0.2
+Lawyer Cl,108,F28,Hurt / intimidation,A,0.8539316501572937,0.0,0.0,0.8
+Lawyer Cl,109,F28,Hurt / intimidation,B,0.0,0.0,0.0,0.0
+Lawyer Cl,110,F28,Hurt / intimidation,C,0.14606834984270645,0.0,0.0,0.2
+Lawyer Cl,111,F28,Hurt / intimidation,D,0.14606834984270645,0.0,0.0,0.2
+Lawyer Cl,112,F29,Hurt / intimidation,A,0.8613098738256916,0.4,1.0,1.4
+Lawyer Cl,113,F29,Hurt / intimidation,B,0.08750372712995078,0.0,0.0,0.2
+Lawyer Cl,114,F29,Hurt / intimidation,C,0.37589443221561203,0.2,0.5,0.8
+Lawyer Cl,115,F29,Hurt / intimidation,D,0.46010856626153085,0.2,0.3333333333333333,1.0
+Lawyer Cl,116,F30,Hurt / intimidation,A,0.8687949224876582,0.0,0.0,0.8
+Lawyer Cl,117,F30,Hurt / intimidation,B,0.27727342735504823,0.0,0.0,0.4
+Lawyer Cl,118,F30,Hurt / intimidation,C,0.13120507751234178,0.0,0.0,0.2
+Lawyer Cl,119,F30,Hurt / intimidation,D,0.27727342735504823,0.0,0.0,0.4
+Lawyer G,0,F01,Murder / attempt to murder,A,0.16831393202817843,0.0,0.0,0.6
+Lawyer G,1,F01,Murder / attempt to murder,B,0.3053400658787685,0.2,0.25,1.0
+Lawyer G,2,F01,Murder / attempt to murder,C,0.26301296307806876,0.2,0.3333333333333333,1.0
+Lawyer G,3,F01,Murder / attempt to murder,D,0.5469005193306294,0.4,0.25,1.6
+Lawyer G,4,F02,Murder / attempt to murder,A,0.42260326488270356,0.2,0.2,0.8
+Lawyer G,5,F02,Murder / attempt to murder,B,0.0,0.0,0.0,0.0
+Lawyer G,6,F02,Murder / attempt to murder,C,0.5088013258915567,0.0,0.0,0.8
+Lawyer G,7,F02,Murder / attempt to murder,D,0.4166158115319974,0.0,0.0,0.6
+Lawyer G,8,F03,Murder / attempt to murder,A,0.6932839584834676,0.6,0.5,1.8
+Lawyer G,9,F03,Murder / attempt to murder,B,0.032046332562471594,0.0,0.0,0.2
+Lawyer G,10,F03,Murder / attempt to murder,C,0.20709641989907093,0.2,0.3333333333333333,0.6
+Lawyer G,11,F03,Murder / attempt to murder,D,0.23914275246154254,0.2,0.3333333333333333,0.8
+Lawyer G,12,F04,Cruelty / dowry,A,0.3815838630240996,0.2,0.25,1.2
+Lawyer G,13,F04,Cruelty / dowry,B,0.0,0.0,0.0,0.0
+Lawyer G,14,F04,Cruelty / dowry,C,0.29659013738956924,0.4,0.3333333333333333,1.2
+Lawyer G,15,F04,Cruelty / dowry,D,0.2664740266289441,0.4,0.3333333333333333,1.0
+Lawyer G,16,F05,Cruelty / dowry,A,0.35901802081512124,0.4,1.0,1.2
+Lawyer G,17,F05,Cruelty / dowry,B,0.11656431399989824,0.2,0.2,0.6
+Lawyer G,18,F05,Cruelty / dowry,C,0.7674086810188682,0.8,1.0,2.2
+Lawyer G,19,F05,Cruelty / dowry,D,0.7674086810188682,0.8,1.0,2.2
+Lawyer G,20,F06,Cruelty / dowry,A,0.44546489951043755,0.4,1.0,1.4
+Lawyer G,21,F06,Cruelty / dowry,B,0.0,0.0,0.0,0.0
+Lawyer G,22,F06,Cruelty / dowry,C,0.5115981850679547,0.6,1.0,1.4
+Lawyer G,23,F06,Cruelty / dowry,D,0.4443598262757187,0.4,1.0,1.0
+Lawyer G,24,F07,Sexual offences against women,A,0.421233766040066,0.4,0.3333333333333333,1.4
+Lawyer G,25,F07,Sexual offences against women,B,0.044601765273589916,0.0,0.0,0.2
+Lawyer G,26,F07,Sexual offences against women,C,0.680705875376095,0.2,1.0,0.8
+Lawyer G,27,F07,Sexual offences against women,D,0.680705875376095,0.2,1.0,0.8
+Lawyer G,28,F08,Sexual offences against women,A,0.5698737021911827,0.2,1.0,1.2
+Lawyer G,29,F08,Sexual offences against women,B,0.10277217136763628,0.2,0.3333333333333333,0.4
+Lawyer G,30,F08,Sexual offences against women,C,0.7230603043464732,0.6,1.0,1.6
+Lawyer G,31,F08,Sexual offences against women,D,0.7183106239108228,0.6,1.0,1.6
+Lawyer G,32,F09,Sexual offences against women,A,0.2996886141076125,0.4,0.25,1.0
+Lawyer G,33,F09,Sexual offences against women,B,0.047270623840320845,0.0,0.0,0.2
+Lawyer G,34,F09,Sexual offences against women,C,0.8843333803984387,0.4,1.0,1.4
+Lawyer G,35,F09,Sexual offences against women,D,0.8843333803984387,0.4,1.0,1.4
+Lawyer G,36,F10,Cheating / breach of trust,A,0.47190437955845815,0.2,0.3333333333333333,0.8
+Lawyer G,37,F10,Cheating / breach of trust,B,0.23323426801486458,0.0,0.0,0.6
+Lawyer G,38,F10,Cheating / breach of trust,C,0.6134648581575844,0.2,0.25,1.2
+Lawyer G,39,F10,Cheating / breach of trust,D,0.47476776900380596,0.0,0.0,1.0
+Lawyer G,40,F11,Cheating / breach of trust,A,0.6218898876824085,0.4,0.5,1.2
+Lawyer G,41,F11,Cheating / breach of trust,B,0.0,0.0,0.0,0.0
+Lawyer G,42,F11,Cheating / breach of trust,C,0.5839296214770747,0.2,0.5,1.2
+Lawyer G,43,F11,Cheating / breach of trust,D,0.5302769568308306,0.2,0.5,1.0
+Lawyer G,44,F12,Cheating / breach of trust,A,0.884347777265354,0.6,1.0,1.8
+Lawyer G,45,F12,Cheating / breach of trust,B,0.14057603514985534,0.0,0.0,0.6
+Lawyer G,46,F12,Cheating / breach of trust,C,0.028167449177448314,0.0,0.0,0.2
+Lawyer G,47,F12,Cheating / breach of trust,D,0.04593913094571233,0.0,0.0,0.2
+Lawyer G,48,F13,Cheating / breach of trust,A,0.7797481355613947,0.8,1.0,2.0
+Lawyer G,49,F13,Cheating / breach of trust,B,0.0,0.0,0.0,0.0
+Lawyer G,50,F13,Cheating / breach of trust,C,0.7292536516229781,0.6,1.0,1.6
+Lawyer G,51,F13,Cheating / breach of trust,D,0.5309719078307141,0.4,1.0,1.0
+Lawyer G,52,F14,Theft / house-breaking / robbery,A,0.06132923145603689,0.0,0.0,0.4
+Lawyer G,53,F14,Theft / house-breaking / robbery,B,0.4218038672742483,0.2,1.0,0.6
+Lawyer G,54,F14,Theft / house-breaking / robbery,C,0.6384538280506442,0.6,0.5,2.0
+Lawyer G,55,F14,Theft / house-breaking / robbery,D,0.6384538280506442,0.6,0.5,2.0
+Lawyer G,56,F15,Theft / house-breaking / robbery,A,0.12609315558371445,0.0,0.0,0.4
+Lawyer G,57,F15,Theft / house-breaking / robbery,B,0.2964428357775808,0.2,0.5,0.6
+Lawyer G,58,F15,Theft / house-breaking / robbery,C,0.7693968268775773,0.4,1.0,1.4
+Lawyer G,59,F15,Theft / house-breaking / robbery,D,0.8761099271696507,0.6,1.0,1.6
+Lawyer G,60,F16,Theft / house-breaking / robbery,A,0.3038254429214473,0.0,0.0,0.6
+Lawyer G,61,F16,Theft / house-breaking / robbery,B,0.10159378150546945,0.0,0.0,0.2
+Lawyer G,62,F16,Theft / house-breaking / robbery,C,0.6587802053559759,0.4,0.3333333333333333,1.2
+Lawyer G,63,F16,Theft / house-breaking / robbery,D,0.6587802053559759,0.4,0.3333333333333333,1.2
+Lawyer G,64,F17,Theft / house-breaking / robbery,A,0.0,0.0,0.0,0.0
+Lawyer G,65,F17,Theft / house-breaking / robbery,B,0.0,0.0,0.0,0.0
+Lawyer G,66,F17,Theft / house-breaking / robbery,C,0.0,0.0,0.0,0.0
+Lawyer G,67,F17,Theft / house-breaking / robbery,D,0.0,0.0,0.0,0.0
+Lawyer G,68,F18,Theft / house-breaking / robbery,A,0.0,0.0,0.0,0.0
+Lawyer G,69,F18,Theft / house-breaking / robbery,B,0.0,0.0,0.0,0.0
+Lawyer G,70,F18,Theft / house-breaking / robbery,C,0.0,0.0,0.0,0.0
+Lawyer G,71,F18,Theft / house-breaking / robbery,D,0.0,0.0,0.0,0.0
+Lawyer G,72,F19,Rioting / unlawful assembly,A,0.0,0.0,0.0,0.0
+Lawyer G,73,F19,Rioting / unlawful assembly,B,0.0,0.0,0.0,0.0
+Lawyer G,74,F19,Rioting / unlawful assembly,C,0.0,0.0,0.0,0.0
+Lawyer G,75,F19,Rioting / unlawful assembly,D,0.0,0.0,0.0,0.0
+Lawyer G,76,F20,Rioting / unlawful assembly,A,0.0,0.0,0.0,0.0
+Lawyer G,77,F20,Rioting / unlawful assembly,B,0.0,0.0,0.0,0.0
+Lawyer G,78,F20,Rioting / unlawful assembly,C,0.0,0.0,0.0,0.0
+Lawyer G,79,F20,Rioting / unlawful assembly,D,0.0,0.0,0.0,0.0
+Lawyer G,80,F21,Rioting / unlawful assembly,A,0.0,0.0,0.0,0.0
+Lawyer G,81,F21,Rioting / unlawful assembly,B,0.0,0.0,0.0,0.0
+Lawyer G,82,F21,Rioting / unlawful assembly,C,0.0,0.0,0.0,0.0
+Lawyer G,83,F21,Rioting / unlawful assembly,D,0.0,0.0,0.0,0.0
+Lawyer G,84,F22,Road accident,A,0.0,0.0,0.0,0.0
+Lawyer G,85,F22,Road accident,B,0.0,0.0,0.0,0.0
+Lawyer G,86,F22,Road accident,C,0.0,0.0,0.0,0.0
+Lawyer G,87,F22,Road accident,D,0.0,0.0,0.0,0.0
+Lawyer G,88,F23,Road accident,A,0.0,0.0,0.0,0.0
+Lawyer G,89,F23,Road accident,B,0.0,0.0,0.0,0.0
+Lawyer G,90,F23,Road accident,C,0.0,0.0,0.0,0.0
+Lawyer G,91,F23,Road accident,D,0.0,0.0,0.0,0.0
+Lawyer G,92,F24,Road accident,A,0.0,0.0,0.0,0.0
+Lawyer G,93,F24,Road accident,B,0.0,0.0,0.0,0.0
+Lawyer G,94,F24,Road accident,C,0.0,0.0,0.0,0.0
+Lawyer G,95,F24,Road accident,D,0.0,0.0,0.0,0.0
+Lawyer G,96,F25,Road accident,A,0.0,0.0,0.0,0.0
+Lawyer G,97,F25,Road accident,B,0.0,0.0,0.0,0.0
+Lawyer G,98,F25,Road accident,C,0.0,0.0,0.0,0.0
+Lawyer G,99,F25,Road accident,D,0.0,0.0,0.0,0.0
+Lawyer G,100,F26,Road accident,A,0.0,0.0,0.0,0.0
+Lawyer G,101,F26,Road accident,B,0.0,0.0,0.0,0.0
+Lawyer G,102,F26,Road accident,C,0.0,0.0,0.0,0.0
+Lawyer G,103,F26,Road accident,D,0.0,0.0,0.0,0.0
+Lawyer G,104,F27,Hurt / intimidation,A,0.38685280723454163,0.0,0.0,0.2
+Lawyer G,105,F27,Hurt / intimidation,B,0.0,0.0,0.0,0.0
+Lawyer G,106,F27,Hurt / intimidation,C,0.0,0.0,0.0,0.0
+Lawyer G,107,F27,Hurt / intimidation,D,0.0,0.0,0.0,0.0
+Lawyer G,108,F28,Hurt / intimidation,A,0.38685280723454163,0.0,0.0,0.2
+Lawyer G,109,F28,Hurt / intimidation,B,0.0,0.0,0.0,0.0
+Lawyer G,110,F28,Hurt / intimidation,C,0.0,0.0,0.0,0.0
+Lawyer G,111,F28,Hurt / intimidation,D,0.0,0.0,0.0,0.0
+Lawyer G,112,F29,Hurt / intimidation,A,0.6131471927654584,0.0,0.0,0.2
+Lawyer G,113,F29,Hurt / intimidation,B,0.0,0.0,0.0,0.0
+Lawyer G,114,F29,Hurt / intimidation,C,0.3065735963827292,0.0,0.0,0.2
+Lawyer G,115,F29,Hurt / intimidation,D,0.0,0.0,0.0,0.0
+Lawyer G,116,F30,Hurt / intimidation,A,0.0,0.0,0.0,0.0
+Lawyer G,117,F30,Hurt / intimidation,B,0.0,0.0,0.0,0.0
+Lawyer G,118,F30,Hurt / intimidation,C,0.0,0.0,0.0,0.0
+Lawyer G,119,F30,Hurt / intimidation,D,0.0,0.0,0.0,0.0
+Consensus,0,F01,Murder / attempt to murder,A,0.33056903128459925,0.2,0.2,1.0
+Consensus,1,F01,Murder / attempt to murder,B,0.338486689147905,0.4,0.5,1.2
+Consensus,2,F01,Murder / attempt to murder,C,0.3021340851621225,0.2,0.3333333333333333,1.0666666666666667
+Consensus,3,F01,Murder / attempt to murder,D,0.5207032314302175,0.6,0.3333333333333333,1.6
+Consensus,4,F02,Murder / attempt to murder,A,0.527158456376343,0.2,0.2,1.2
+Consensus,5,F02,Murder / attempt to murder,B,0.07776562538888539,0.0,0.0,0.26666666666666666
+Consensus,6,F02,Murder / attempt to murder,C,0.7470486150515121,0.0,0.0,1.2666666666666666
+Consensus,7,F02,Murder / attempt to murder,D,0.6462890205209707,0.0,0.0,1.0
+Consensus,8,F03,Murder / attempt to murder,A,0.8260832077568006,0.6,0.5,1.8666666666666667
+Consensus,9,F03,Murder / attempt to murder,B,0.2038448736209491,0.0,0.0,0.7333333333333333
+Consensus,10,F03,Murder / attempt to murder,C,0.4296671674945342,0.2,0.3333333333333333,1.0
+Consensus,11,F03,Murder / attempt to murder,D,0.5100951675242553,0.4,0.3333333333333333,1.2666666666666668
+Consensus,12,F04,Cruelty / dowry,A,0.39436503469280515,0.4,0.25,1.4666666666666668
+Consensus,13,F04,Cruelty / dowry,B,0.08111760572163955,0.0,0.0,0.4666666666666666
+Consensus,14,F04,Cruelty / dowry,C,0.3745503575523163,0.4,0.3333333333333333,1.4
+Consensus,15,F04,Cruelty / dowry,D,0.4191455851729973,0.4,0.3333333333333333,1.2666666666666666
+Consensus,16,F05,Cruelty / dowry,A,0.4699282784664302,0.4,1.0,1.4666666666666666
+Consensus,17,F05,Cruelty / dowry,B,0.12643712479170197,0.2,0.2,0.6666666666666666
+Consensus,18,F05,Cruelty / dowry,C,0.890811577932382,0.8,1.0,2.2666666666666666
+Consensus,19,F05,Cruelty / dowry,D,0.890811577932382,0.8,1.0,2.2666666666666666
+Consensus,20,F06,Cruelty / dowry,A,0.7674968717720753,0.6,1.0,1.9333333333333336
+Consensus,21,F06,Cruelty / dowry,B,0.0,0.0,0.0,0.0
+Consensus,22,F06,Cruelty / dowry,C,0.7773697265469653,0.6,1.0,1.6666666666666667
+Consensus,23,F06,Cruelty / dowry,D,0.5067992680986456,0.2,1.0,1.1333333333333333
+Consensus,24,F07,Sexual offences against women,A,0.8167598403825546,0.4,0.3333333333333333,1.6
+Consensus,25,F07,Sexual offences against women,B,0.1012582473623,0.0,0.0,0.26666666666666666
+Consensus,26,F07,Sexual offences against women,C,0.6090590823993126,0.2,1.0,0.9333333333333332
+Consensus,27,F07,Sexual offences against women,D,0.6075412880567125,0.2,1.0,0.9333333333333332
+Consensus,28,F08,Sexual offences against women,A,0.6376647123702748,0.2,1.0,1.3333333333333335
+Consensus,29,F08,Sexual offences against women,B,0.13903177127711994,0.2,0.3333333333333333,0.4
+Consensus,30,F08,Sexual offences against women,C,0.7371653626168554,0.4,1.0,1.2
+Consensus,31,F08,Sexual offences against women,D,0.7290521063769643,0.4,1.0,1.2
+Consensus,32,F09,Sexual offences against women,A,0.4723498472500557,0.4,0.25,1.2666666666666668
+Consensus,33,F09,Sexual offences against women,B,0.181630122132614,0.0,0.0,0.4666666666666667
+Consensus,34,F09,Sexual offences against women,C,0.8459145623818566,0.4,1.0,1.4666666666666668
+Consensus,35,F09,Sexual offences against women,D,0.8459145623818566,0.4,1.0,1.4666666666666668
+Consensus,36,F10,Cheating / breach of trust,A,0.6551654939263606,0.2,0.3333333333333333,1.0666666666666669
+Consensus,37,F10,Cheating / breach of trust,B,0.1625110485486988,0.0,0.0,0.39999999999999997
+Consensus,38,F10,Cheating / breach of trust,C,0.7646658703533196,0.2,0.25,1.3333333333333333
+Consensus,39,F10,Cheating / breach of trust,D,0.713835757366499,0.0,0.0,1.2666666666666664
+Consensus,40,F11,Cheating / breach of trust,A,0.7466357196109541,0.4,0.5,1.2
+Consensus,41,F11,Cheating / breach of trust,B,0.04304672945530367,0.0,0.0,0.13333333333333333
+Consensus,42,F11,Cheating / breach of trust,C,0.8328292670922074,0.2,0.5,1.4
+Consensus,43,F11,Cheating / breach of trust,D,0.7714500501196575,0.2,0.5,1.2666666666666666
+Consensus,44,F12,Cheating / breach of trust,A,0.837290389802607,0.6,1.0,1.8666666666666667
+Consensus,45,F12,Cheating / breach of trust,B,0.05238536712647728,0.0,0.0,0.26666666666666666
+Consensus,46,F12,Cheating / breach of trust,C,0.16470855494987222,0.0,0.0,0.8
+Consensus,47,F12,Cheating / breach of trust,D,0.18262156846537922,0.0,0.0,0.7999999999999999
+Consensus,48,F13,Cheating / breach of trust,A,0.8486710184180984,0.8,1.0,2.0
+Consensus,49,F13,Cheating / breach of trust,B,0.0,0.0,0.0,0.0
+Consensus,50,F13,Cheating / breach of trust,C,0.7545024239443776,0.6,1.0,1.5333333333333332
+Consensus,51,F13,Cheating / breach of trust,D,0.5825399149334171,0.4,1.0,1.0
+Consensus,52,F14,Theft / house-breaking / robbery,A,0.095895789278642,0.0,0.0,0.4666666666666666
+Consensus,53,F14,Theft / house-breaking / robbery,B,0.2616124485786906,0.2,1.0,0.4
+Consensus,54,F14,Theft / house-breaking / robbery,C,0.748952873892971,0.4,0.5,1.8
+Consensus,55,F14,Theft / house-breaking / robbery,D,0.748952873892971,0.4,0.5,1.8
+Consensus,56,F15,Theft / house-breaking / robbery,A,0.12614865309983767,0.0,0.0,0.4666666666666666
+Consensus,57,F15,Theft / house-breaking / robbery,B,0.21476339443569123,0.2,0.5,0.5333333333333334
+Consensus,58,F15,Theft / house-breaking / robbery,C,0.8906403970320523,0.4,1.0,1.4666666666666668
+Consensus,59,F15,Theft / house-breaking / robbery,D,0.9063372677432535,0.4,1.0,1.5333333333333334
+Consensus,60,F16,Theft / house-breaking / robbery,A,0.2588256782104618,0.0,0.0,0.5333333333333333
+Consensus,61,F16,Theft / house-breaking / robbery,B,0.030662532831457597,0.0,0.0,0.06666666666666667
+Consensus,62,F16,Theft / house-breaking / robbery,C,0.8851552855463962,0.4,0.3333333333333333,1.4
+Consensus,63,F16,Theft / house-breaking / robbery,D,0.8851552855463962,0.4,0.3333333333333333,1.4
+Consensus,64,F17,Theft / house-breaking / robbery,A,0.5732270283475769,0.0,0.0,0.7333333333333333
+Consensus,65,F17,Theft / house-breaking / robbery,B,0.37821920684531823,0.0,0.0,0.4666666666666666
+Consensus,66,F17,Theft / house-breaking / robbery,C,0.6902022895004569,0.2,0.25,0.8666666666666666
+Consensus,67,F17,Theft / house-breaking / robbery,D,0.6902022895004569,0.2,0.25,0.8666666666666666
+Consensus,68,F18,Theft / house-breaking / robbery,A,0.8726879761566343,0.0,0.0,0.7333333333333333
+Consensus,69,F18,Theft / house-breaking / robbery,B,0.0719843330464863,0.0,0.0,0.06666666666666667
+Consensus,70,F18,Theft / house-breaking / robbery,C,0.7650343429469091,0.0,0.0,0.4666666666666667
+Consensus,71,F18,Theft / house-breaking / robbery,D,0.7650343429469091,0.0,0.0,0.4666666666666667
+Consensus,72,F19,Rioting / unlawful assembly,A,0.7657032555097888,0.0,0.0,0.6666666666666666
+Consensus,73,F19,Rioting / unlawful assembly,B,0.18656886346882692,0.0,0.0,0.2
+Consensus,74,F19,Rioting / unlawful assembly,C,0.6219385614995059,0.0,0.0,0.5333333333333333
+Consensus,75,F19,Rioting / unlawful assembly,D,0.68129739206848,0.0,0.0,0.6
+Consensus,76,F20,Rioting / unlawful assembly,A,0.853311758861357,0.0,0.0,0.7333333333333332
+Consensus,77,F20,Rioting / unlawful assembly,B,0.0,0.0,0.0,0.0
+Consensus,78,F20,Rioting / unlawful assembly,C,0.36532562003648195,0.0,0.0,0.4
+Consensus,79,F20,Rioting / unlawful assembly,D,0.20657171314815245,0.0,0.0,0.26666666666666666
+Consensus,80,F21,Rioting / unlawful assembly,A,0.6694649863338531,0.0,0.0,0.7999999999999999
+Consensus,81,F21,Rioting / unlawful assembly,B,0.23263647278608574,0.0,0.0,0.3333333333333333
+Consensus,82,F21,Rioting / unlawful assembly,C,0.893447851447523,0.2,0.5,1.0
+Consensus,83,F21,Rioting / unlawful assembly,D,0.7871376447458244,0.2,0.3333333333333333,0.8666666666666666
+Consensus,84,F22,Road accident,A,0.8710616682932447,0.0,0.0,1.1333333333333333
+Consensus,85,F22,Road accident,B,0.46203359698180774,0.0,0.0,0.7333333333333332
+Consensus,86,F22,Road accident,C,0.8103337269215612,0.0,0.0,1.0666666666666667
+Consensus,87,F22,Road accident,D,0.8103337269215612,0.0,0.0,1.0666666666666667
+Consensus,88,F23,Road accident,A,1.0,0.0,0.0,0.9333333333333332
+Consensus,89,F23,Road accident,B,0.15048277690214906,0.0,0.0,0.2
+Consensus,90,F23,Road accident,C,0.255476472369033,0.0,0.0,0.26666666666666666
+Consensus,91,F23,Road accident,D,0.18623566092753685,0.0,0.0,0.26666666666666666
+Consensus,92,F24,Road accident,A,1.0,0.4,1.0,1.4
+Consensus,93,F24,Road accident,B,0.1481440256637847,0.0,0.0,0.26666666666666666
+Consensus,94,F24,Road accident,C,0.8086225263259497,0.0,0.0,1.2666666666666664
+Consensus,95,F24,Road accident,D,0.8086225263259497,0.0,0.0,1.2666666666666664
+Consensus,96,F25,Road accident,A,0.6140380727946575,0.0,0.0,0.6
+Consensus,97,F25,Road accident,B,0.2249589817655716,0.0,0.0,0.13333333333333333
+Consensus,98,F25,Road accident,C,0.4980429244918508,0.0,0.0,0.4666666666666666
+Consensus,99,F25,Road accident,D,0.6828178869662053,0.0,0.0,0.6666666666666667
+Consensus,100,F26,Road accident,A,1.0,0.2,1.0,1.4666666666666663
+Consensus,101,F26,Road accident,B,0.0,0.0,0.0,0.0
+Consensus,102,F26,Road accident,C,0.7517076080248036,0.0,0.0,1.3333333333333333
+Consensus,103,F26,Road accident,D,0.7517076080248036,0.0,0.0,1.3333333333333333
+Consensus,104,F27,Hurt / intimidation,A,0.9031138991498829,0.0,0.0,0.8666666666666666
+Consensus,105,F27,Hurt / intimidation,B,0.04287077195860381,0.0,0.0,0.06666666666666667
+Consensus,106,F27,Hurt / intimidation,C,0.1419333149290381,0.0,0.0,0.13333333333333333
+Consensus,107,F27,Hurt / intimidation,D,0.22943963542743073,0.0,0.0,0.26666666666666666
+Consensus,108,F28,Hurt / intimidation,A,0.738905545093142,0.0,0.0,0.6666666666666667
+Consensus,109,F28,Hurt / intimidation,B,0.0,0.0,0.0,0.0
+Consensus,110,F28,Hurt / intimidation,C,0.1551826230772997,0.0,0.0,0.2
+Consensus,111,F28,Hurt / intimidation,D,0.1551826230772997,0.0,0.0,0.2
+Consensus,112,F29,Hurt / intimidation,A,0.916009715025675,0.4,1.0,1.2666666666666666
+Consensus,113,F29,Hurt / intimidation,B,0.10953170296867078,0.0,0.0,0.2
+Consensus,114,F29,Hurt / intimidation,C,0.4340658336095378,0.2,0.5,0.9333333333333332
+Consensus,115,F29,Hurt / intimidation,D,0.4863218228756061,0.2,0.3333333333333333,0.9333333333333332
+Consensus,116,F30,Hurt / intimidation,A,0.8396721733855478,0.0,0.0,0.9999999999999998
+Consensus,117,F30,Hurt / intimidation,B,0.20155025209056826,0.0,0.0,0.4
+Consensus,118,F30,Hurt / intimidation,C,0.3494049913178089,0.0,0.0,0.5333333333333333
+Consensus,119,F30,Hurt / intimidation,D,0.37840555882682736,0.0,0.0,0.6

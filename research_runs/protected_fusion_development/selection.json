@@ -1,0 +1,27 @@
+[
+  {
+    "fold": 1,
+    "model": "random_forest",
+    "learned_weight": 0.5
+  },
+  {
+    "fold": 2,
+    "model": "extra_trees",
+    "learned_weight": 1.0
+  },
+  {
+    "fold": 3,
+    "model": "logistic_1",
+    "learned_weight": 0.75
+  },
+  {
+    "fold": 4,
+    "model": "gradient_boosting",
+    "learned_weight": 0.75
+  },
+  {
+    "fold": 5,
+    "model": "extra_trees",
+    "learned_weight": 0.75
+  }
+]

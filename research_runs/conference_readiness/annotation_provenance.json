@@ -1,0 +1,9 @@
+{
+  "source": "/Users/chandanls/Documents/Lawyergrading.xlsx",
+  "column": "GRADE",
+  "scores": 455,
+  "sha256": "f8faffb7e0ea3183a513a731f9db897f5f7f15c3fa44a8625e0bd7441d562733",
+  "author_confirmation": "Lawyer graded independently",
+  "provenance_basis": "Explicit user confirmation in this conversation on 2026-11-18",
+  "note": "Human annotation independence is distinct from independence of the evaluation dataset. Older two-assessor experiments are excluded."
+}

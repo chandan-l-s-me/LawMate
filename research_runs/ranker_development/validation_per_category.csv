@@ -1,0 +1,21 @@
+condition,method,offence_type,ndcg5,recall5
+full,legacy,Cheating / breach of trust,0.784489736418389,0.3076923076923077
+full,legacy,Cheque dishonour (NI Act s.138),0.5941944105353352,0.42857142857142855
+full,legacy,Cruelty / dowry,0.5861877403099579,0.3076923076923077
+full,legacy,Murder / attempt to murder,0.6240579014102992,0.33064935064935064
+full,legacy,Theft / house-breaking / robbery,0.6775055949816409,0.6875
+full,rich_ridge,Cheating / breach of trust,0.7724145847706756,0.3076923076923077
+full,rich_ridge,Cheque dishonour (NI Act s.138),0.9266882738296994,0.5714285714285714
+full,rich_ridge,Cruelty / dowry,0.5495358557743814,0.3076923076923077
+full,rich_ridge,Murder / attempt to murder,0.6673124132257596,0.33064935064935064
+full,rich_ridge,Theft / house-breaking / robbery,0.355161889968788,0.3125
+masked,legacy,Cheating / breach of trust,0.7330162325193456,0.3076923076923077
+masked,legacy,Cheque dishonour (NI Act s.138),0.4060538451116901,0.2857142857142857
+masked,legacy,Cruelty / dowry,0.5861877403099579,0.3076923076923077
+masked,legacy,Murder / attempt to murder,0.5914698716635607,0.3488311688311688
+masked,legacy,Theft / house-breaking / robbery,0.6421129116680884,0.625
+masked,rich_ridge,Cheating / breach of trust,0.6507574575258357,0.38461538461538464
+masked,rich_ridge,Cheque dishonour (NI Act s.138),0.47404728713020206,0.14285714285714285
+masked,rich_ridge,Cruelty / dowry,0.6654056865308018,0.3076923076923077
+masked,rich_ridge,Murder / attempt to murder,0.6278131017412706,0.3488311688311688
+masked,rich_ridge,Theft / house-breaking / robbery,0.5824939474636304,0.625

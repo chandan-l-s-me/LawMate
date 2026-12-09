@@ -1,0 +1,114 @@
+[
+  {
+    "path": "integrated/backend/report_pdf.py",
+    "sha256": "336f530ee986d822c1d1131eff60cc358d202b40cbfb45fedd457b4fb0177a18"
+  },
+  {
+    "path": "integrated/backend/hybrid_retrieval.py",
+    "sha256": "efe311eccc4abc031a97994e41023118a511e5bfde22e4c70e91823d699b6003"
+  },
+  {
+    "path": "integrated/backend/single_source_ranker.py",
+    "sha256": "67b3a0d16e28795e26498eb25ae4000d2b583598456040bc95c95ed14e70ed13"
+  },
+  {
+    "path": "integrated/backend/pairwise_ranker.py",
+    "sha256": "aa10780e769db3a83966aaf66c8aa54351f65a60623e504e330ca31464e90d65"
+  },
+  {
+    "path": "integrated/backend/draft_api.py",
+    "sha256": "1510747b4fce68acbb307e8b20af7c8eb867b14eb8ee2a2d48db73bbb66e5d3f"
+  },
+  {
+    "path": "integrated/backend/reasoning_reranker.py",
+    "sha256": "7eb9c2e3ec3e32525da496cf8896d7cd97884a6373b113276a2033c8cad034ef"
+  },
+  {
+    "path": "integrated/backend/facts_only_draft.py",
+    "sha256": "05ab583574e1010a48431eb9bbaf8166dfd2720fb25340be1a75d5f5f3ca9fe4"
+  },
+  {
+    "path": "integrated/backend/learned_reranker.py",
+    "sha256": "57be83d7f56c78ba522e30c4c63065f8c80e0949e56436a628318d5880f48c2c"
+  },
+  {
+    "path": "integrated/backend/fir_pdf.py",
+    "sha256": "a57e6e99166d3bb22e8a5654b38c58793cc34f5f2fc305c1c8aae81bd002599b"
+  },
+  {
+    "path": "integrated/backend/multisource_retrieval.py",
+    "sha256": "309214e4a034901b951f7f7c63ea50a9638363bbd4532ec938a07b3c392ee908"
+  },
+  {
+    "path": "integrated/backend/pipeline.py",
+    "sha256": "c8fd48d6e44e40416a64f318ad1f161bad3ed0c3b4f924e1b8ca2a11364dad17"
+  },
+  {
+    "path": "integrated/backend/ensemble_ranker.py",
+    "sha256": "b6d96d11d86423876fd032974d1c1b72d740ea8fe9db1ad7c7bf6888055b4db2"
+  },
+  {
+    "path": "integrated/backend/paragraph_reranker.py",
+    "sha256": "61ce24d02b03aa768fbc7201d605f8ff1861e191c19d0b0f17dbbfc0386ef4cf"
+  },
+  {
+    "path": "integrated/backend/test_drafting.py",
+    "sha256": "46ef67b73604bf05de84127bb39924bb515cce4ae2781d0009609ca3007ce07c"
+  },
+  {
+    "path": "integrated/backend/docx_export.py",
+    "sha256": "990d1ff5caf94da77caa3e4ec22e39af817ef637eac47634c9cad17a33199f92"
+  },
+  {
+    "path": "integrated/backend/app.py",
+    "sha256": "e2801e90c18544c74b7da6590e1a9a9c7d9b9c5c42e3bb5682631c816af5bbd8"
+  },
+  {
+    "path": "integrated/backend/judgment_text.py",
+    "sha256": "b3a0b51ab24040d3de9572ec3c79af39edfaf45a8fd983d1fc21f29f2f93c887"
+  },
+  {
+    "path": "integrated/backend/training_resampling.py",
+    "sha256": "42e8b7985e0a8aeaa806a94474d83a85f65652a318106562a125e43d795fb434"
+  },
+  {
+    "path": "integrated/backend/precision_reranker.py",
+    "sha256": "a2455952cdf55e65893377d4e2ff271a8242f5c7fe4c174f3b8f94e12b3a07d4"
+  },
+  {
+    "path": "integrated/backend/drafting_model.py",
+    "sha256": "9c12520d89e547a1dc4eb1645302b3bd0c553fc70de8996c75488815f1e71dce"
+  },
+  {
+    "path": "integrated/backend/source_union_retriever.py",
+    "sha256": "02adeade298bb5f92a48d0ee708200ead68860bcea32bafdbc3dd1c3513c5cff"
+  },
+  {
+    "path": "integrated/backend/drafting.py",
+    "sha256": "676ac01a284dc7b0e17fe3f46ca84ea954d0a8d0aec39a003e5790d634be7ba8"
+  },
+  {
+    "path": "drafting/grouped_split.py",
+    "sha256": "75c35535e40c6e3241694eb3dd90887c615f693888ec1ccc5782488dc1b0c59c"
+  },
+  {
+    "path": "drafting/step2_prepare_finetune_data.ipynb",
+    "sha256": "40509268ddb337032589a023cf37053106fedd3586cd41d37652d5b830e6fb95"
+  },
+  {
+    "path": "integrated/frontend/src/DraftStage.jsx",
+    "sha256": "68fc87aa3680f832b8121dd7b57ab3302f0dec2491b17b2a30f3e9eef0570d15"
+  },
+  {
+    "path": "integrated/evaluation/train_pairwise_workbook.py",
+    "sha256": "69cff210d92284b887733329b7ef22b414d68519de239f918ddbd61a02600cd3"
+  },
+  {
+    "path": "research_runs/conference_requirements_lock.txt",
+    "sha256": "9d16153981ae2fade6ebaf9269aca1b5be03b5ea8b99930f9ac2720098304d4c"
+  },
+  {
+    "path": "paper/current_methods_results.tex",
+    "sha256": "1d06e5c62fcee0969a2794fb6ebfb8e715587bbcba8a09937e144b6292c5de66"
+  }
+]

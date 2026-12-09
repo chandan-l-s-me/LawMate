@@ -1,0 +1,61 @@
+fir_code,condition,method,split,ndcg5,recall5,candidate_recall,offence_type,section_status
+F02,full,selected_cross_encoder_fusion,validation,0.6996068055075549,0.35714285714285715,0.7857142857142857,Murder / attempt to murder,CORRECT
+F06,full,selected_cross_encoder_fusion,validation,0.5308848312790236,0.2,0.8,Murder / attempt to murder,WRONG
+F08,full,selected_cross_encoder_fusion,validation,0.401698997839211,0.2727272727272727,0.7272727272727273,Murder / attempt to murder,CORRECT
+F10,full,selected_cross_encoder_fusion,validation,0.5909679027046693,0.2857142857142857,0.6428571428571429,Murder / attempt to murder,CORRECT
+F11,full,selected_cross_encoder_fusion,validation,0.5946720055483565,0.2857142857142857,0.8571428571428571,Murder / attempt to murder,CORRECT
+F17,full,selected_cross_encoder_fusion,validation,0.5508754593693385,0.23076923076923078,0.6153846153846154,Cheating / breach of trust,CORRECT
+F20,full,selected_cross_encoder_fusion,validation,0.4706121595459414,0.42857142857142855,1.0,Cheque dishonour (NI Act s.138),CORRECT
+F24,full,selected_cross_encoder_fusion,validation,0.8992626240247859,0.38461538461538464,0.6923076923076923,Cruelty / dowry,CORRECT
+F28,full,selected_cross_encoder_fusion,validation,0.9315818198962444,0.75,1.0,Theft / house-breaking / robbery,WRONG
+F29,full,selected_cross_encoder_fusion,validation,0.4759395662298055,0.375,1.0,Theft / house-breaking / robbery,CORRECT
+F02,full,cross_encoder_only,validation,0.6996068055075549,0.35714285714285715,0.7857142857142857,Murder / attempt to murder,CORRECT
+F06,full,cross_encoder_only,validation,0.5308848312790236,0.2,0.8,Murder / attempt to murder,WRONG
+F08,full,cross_encoder_only,validation,0.401698997839211,0.2727272727272727,0.7272727272727273,Murder / attempt to murder,CORRECT
+F10,full,cross_encoder_only,validation,0.5909679027046693,0.2857142857142857,0.6428571428571429,Murder / attempt to murder,CORRECT
+F11,full,cross_encoder_only,validation,0.5946720055483565,0.2857142857142857,0.8571428571428571,Murder / attempt to murder,CORRECT
+F17,full,cross_encoder_only,validation,0.5508754593693385,0.23076923076923078,0.6153846153846154,Cheating / breach of trust,CORRECT
+F20,full,cross_encoder_only,validation,0.4706121595459414,0.42857142857142855,1.0,Cheque dishonour (NI Act s.138),CORRECT
+F24,full,cross_encoder_only,validation,0.8992626240247859,0.38461538461538464,0.6923076923076923,Cruelty / dowry,CORRECT
+F28,full,cross_encoder_only,validation,0.9315818198962444,0.75,1.0,Theft / house-breaking / robbery,WRONG
+F29,full,cross_encoder_only,validation,0.4759395662298055,0.375,1.0,Theft / house-breaking / robbery,CORRECT
+F02,full,legacy,validation,0.7493131272643909,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F06,full,legacy,validation,0.5832922225400339,0.4,0.4,Murder / attempt to murder,WRONG
+F08,full,legacy,validation,0.6126991265415122,0.18181818181818182,0.18181818181818182,Murder / attempt to murder,CORRECT
+F10,full,legacy,validation,0.5446056369747586,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F11,full,legacy,validation,0.6303793937308004,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F17,full,legacy,validation,0.784489736418389,0.3076923076923077,0.3076923076923077,Cheating / breach of trust,CORRECT
+F20,full,legacy,validation,0.5941944105353352,0.42857142857142855,0.42857142857142855,Cheque dishonour (NI Act s.138),CORRECT
+F24,full,legacy,validation,0.5861877403099579,0.3076923076923077,0.3076923076923077,Cruelty / dowry,CORRECT
+F28,full,legacy,validation,0.9884422051496702,1.0,1.0,Theft / house-breaking / robbery,WRONG
+F29,full,legacy,validation,0.36656898481361166,0.375,0.375,Theft / house-breaking / robbery,CORRECT
+F02,masked,selected_cross_encoder_fusion,validation,0.7628091892679633,0.35714285714285715,0.7142857142857143,Murder / attempt to murder,CORRECT
+F06,masked,selected_cross_encoder_fusion,validation,0.5797189216781256,0.4,1.0,Murder / attempt to murder,WRONG
+F08,masked,selected_cross_encoder_fusion,validation,0.28138033821909064,0.18181818181818182,0.45454545454545453,Murder / attempt to murder,CORRECT
+F10,masked,selected_cross_encoder_fusion,validation,0.4668083000355034,0.2857142857142857,0.7142857142857143,Murder / attempt to murder,CORRECT
+F11,masked,selected_cross_encoder_fusion,validation,0.4795261768357821,0.2857142857142857,0.7142857142857143,Murder / attempt to murder,CORRECT
+F17,masked,selected_cross_encoder_fusion,validation,0.5648303328593571,0.23076923076923078,0.6153846153846154,Cheating / breach of trust,CORRECT
+F20,masked,selected_cross_encoder_fusion,validation,0.32431581087013506,0.2857142857142857,0.2857142857142857,Cheque dishonour (NI Act s.138),CORRECT
+F24,masked,selected_cross_encoder_fusion,validation,0.7558937075633925,0.38461538461538464,0.6923076923076923,Cruelty / dowry,CORRECT
+F28,masked,selected_cross_encoder_fusion,validation,0.9315818198962444,0.75,1.0,Theft / house-breaking / robbery,WRONG
+F29,masked,selected_cross_encoder_fusion,validation,0.22437282353759413,0.125,0.25,Theft / house-breaking / robbery,CORRECT
+F02,masked,cross_encoder_only,validation,0.7493131272643909,0.35714285714285715,0.7142857142857143,Murder / attempt to murder,CORRECT
+F06,masked,cross_encoder_only,validation,0.48466697780952117,0.2,1.0,Murder / attempt to murder,WRONG
+F08,masked,cross_encoder_only,validation,0.2568968009146128,0.09090909090909091,0.45454545454545453,Murder / attempt to murder,CORRECT
+F10,masked,cross_encoder_only,validation,0.4668083000355034,0.2857142857142857,0.7142857142857143,Murder / attempt to murder,CORRECT
+F11,masked,cross_encoder_only,validation,0.4099276064635766,0.21428571428571427,0.7142857142857143,Murder / attempt to murder,CORRECT
+F17,masked,cross_encoder_only,validation,0.48381996600139465,0.15384615384615385,0.6153846153846154,Cheating / breach of trust,CORRECT
+F20,masked,cross_encoder_only,validation,0.33620257030393214,0.2857142857142857,0.2857142857142857,Cheque dishonour (NI Act s.138),CORRECT
+F24,masked,cross_encoder_only,validation,0.7303235927049976,0.38461538461538464,0.6923076923076923,Cruelty / dowry,CORRECT
+F28,masked,cross_encoder_only,validation,0.9315818198962444,0.75,1.0,Theft / house-breaking / robbery,WRONG
+F29,masked,cross_encoder_only,validation,0.1016722410565383,0.0,0.25,Theft / house-breaking / robbery,CORRECT
+F02,masked,legacy,validation,0.8455829456224034,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F06,masked,legacy,validation,0.5777601623608901,0.4,0.4,Murder / attempt to murder,WRONG
+F08,masked,legacy,validation,0.41667856316884205,0.2727272727272727,0.2727272727272727,Murder / attempt to murder,CORRECT
+F10,masked,legacy,validation,0.5446056369747586,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F11,masked,legacy,validation,0.5727220501909089,0.35714285714285715,0.35714285714285715,Murder / attempt to murder,CORRECT
+F17,masked,legacy,validation,0.7330162325193456,0.3076923076923077,0.3076923076923077,Cheating / breach of trust,CORRECT
+F20,masked,legacy,validation,0.4060538451116901,0.2857142857142857,0.2857142857142857,Cheque dishonour (NI Act s.138),CORRECT
+F24,masked,legacy,validation,0.5861877403099579,0.3076923076923077,0.3076923076923077,Cruelty / dowry,CORRECT
+F28,masked,legacy,validation,0.9825841380792397,1.0,1.0,Theft / house-breaking / robbery,WRONG
+F29,masked,legacy,validation,0.30164168525693713,0.25,0.25,Theft / house-breaking / robbery,CORRECT

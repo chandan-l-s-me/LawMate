@@ -1,0 +1,678 @@
+{
+ "IPC|379": {
+  "need": 31,
+  "filled": 31
+ },
+ "IPC|448": {
+  "need": 21,
+  "filled": 21
+ },
+ "IPC|504": {
+  "need": 59,
+  "filled": 59
+ },
+ "IPC|427": {
+  "need": 1,
+  "filled": 1
+ },
+ "NDPS Act|20B": {
+  "need": 13,
+  "filled": 13
+ },
+ "IPC|477": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|464": {
+  "need": 4,
+  "filled": 4
+ },
+ "IPC|408": {
+  "need": 8,
+  "filled": 8
+ },
+ "Immoral Traffic Act|3": {
+  "need": 3,
+  "filled": 3
+ },
+ "Immoral Traffic Act|4": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|370": {
+  "need": 3,
+  "filled": 3
+ },
+ "Immoral Traffic Act|5": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|177": {
+  "need": 1,
+  "filled": 1
+ },
+ "IPC|182": {
+  "need": 5,
+  "filled": 5
+ },
+ "IPC|496": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|493": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|497": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|495": {
+  "need": 3,
+  "filled": 3
+ },
+ "Dowry Prohibition Act|3": {
+  "need": 27,
+  "filled": 26
+ },
+ "Dowry Prohibition Act|4": {
+  "need": 26,
+  "filled": 26
+ },
+ "POCSO Act|87": {
+  "need": 3,
+  "filled": 0
+ },
+ "POCSO Act|77": {
+  "need": 3,
+  "filled": 0
+ },
+ "NDPS Act|20": {
+  "need": 19,
+  "filled": 19
+ },
+ "NDPS Act|27": {
+  "need": 37,
+  "filled": 21
+ },
+ "IPC|324": {
+  "need": 6,
+  "filled": 6
+ },
+ "IPC|273": {
+  "need": 3,
+  "filled": 3
+ },
+ "Karnataka Police Act|87": {
+  "need": 48,
+  "filled": 0
+ },
+ "Motor Vehicles Act|187": {
+  "need": 55,
+  "filled": 40
+ },
+ "IPC|279": {
+  "need": 42,
+  "filled": 42
+ },
+ "IPC|338": {
+  "need": 28,
+  "filled": 28
+ },
+ "IPC|337": {
+  "need": 59,
+  "filled": 59
+ },
+ "IPC|143": {
+  "need": 40,
+  "filled": 40
+ },
+ "Disaster Management Act|51": {
+  "need": 25,
+  "filled": 0
+ },
+ "IPC|270": {
+  "need": 10,
+  "filled": 4
+ },
+ "IPC|269": {
+  "need": 38,
+  "filled": 6
+ },
+ "Motor Vehicles Act|185": {
+  "need": 10,
+  "filled": 10
+ },
+ "Motor Vehicles Act|177": {
+  "need": 15,
+  "filled": 15
+ },
+ "Karnataka Police Act|78": {
+  "need": 63,
+  "filled": 3
+ },
+ "IPC|457": {
+  "need": 28,
+  "filled": 28
+ },
+ "IPC|380": {
+  "need": 29,
+  "filled": 29
+ },
+ "IPC|454": {
+  "need": 26,
+  "filled": 26
+ },
+ "IPC|354": {
+  "need": 7,
+  "filled": 7
+ },
+ "IPC|363": {
+  "need": 13,
+  "filled": 13
+ },
+ "IPC|509": {
+  "need": 12,
+  "filled": 12
+ },
+ "IPC|354A": {
+  "need": 13,
+  "filled": 13
+ },
+ "IPC|354B": {
+  "need": 26,
+  "filled": 24
+ },
+ "Excise Act|32": {
+  "need": 57,
+  "filled": 9
+ },
+ "Excise Act|34": {
+  "need": 38,
+  "filled": 10
+ },
+ "IPC|171E": {
+  "need": 3,
+  "filled": 3
+ },
+ "Epidemic Diseases Act|5": {
+  "need": 25,
+  "filled": 0
+ },
+ "Epidemic Diseases Act|4": {
+  "need": 22,
+  "filled": 0
+ },
+ "Karnataka Police Act|73": {
+  "need": 3,
+  "filled": 0
+ },
+ "IPC|341": {
+  "need": 11,
+  "filled": 11
+ },
+ "IPC|447": {
+  "need": 17,
+  "filled": 17
+ },
+ "IPC|384": {
+  "need": 2,
+  "filled": 2
+ },
+ "IPC|23": {
+  "need": 2,
+  "filled": 2
+ },
+ "Explosive Substances Act|9B": {
+  "need": 3,
+  "filled": 1
+ },
+ "IPC|336": {
+  "need": 2,
+  "filled": 2
+ },
+ "IPC|286": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|355": {
+  "need": 15,
+  "filled": 15
+ },
+ "Motor Vehicles Act|192": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|465": {
+  "need": 1,
+  "filled": 1
+ },
+ "IPC|419": {
+  "need": 18,
+  "filled": 18
+ },
+ "Excise Act|15": {
+  "need": 35,
+  "filled": 0
+ },
+ "Explosive Substances Act|9": {
+  "need": 3,
+  "filled": 2
+ },
+ "Explosive Substances Act|6": {
+  "need": 3,
+  "filled": 3
+ },
+ "Explosive Substances Act|5": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|429": {
+  "need": 3,
+  "filled": 3
+ },
+ "SC/ST Act|3": {
+  "need": 42,
+  "filled": 42
+ },
+ "IT Act|67A": {
+  "need": 13,
+  "filled": 3
+ },
+ "IT Act|67": {
+  "need": 20,
+  "filled": 20
+ },
+ "IPC|435": {
+  "need": 10,
+  "filled": 10
+ },
+ "Epidemic Diseases Act|3": {
+  "need": 3,
+  "filled": 0
+ },
+ "IPC|505": {
+  "need": 19,
+  "filled": 19
+ },
+ "IPC|153": {
+  "need": 3,
+  "filled": 3
+ },
+ "Motor Vehicles Act|134AB": {
+  "need": 21,
+  "filled": 1
+ },
+ "Essential Commodities Act|3": {
+  "need": 13,
+  "filled": 13
+ },
+ "Essential Commodities Act|7": {
+  "need": 13,
+  "filled": 13
+ },
+ "Karnataka Police Act|96": {
+  "need": 3,
+  "filled": 0
+ },
+ "IPC|290": {
+  "need": 12,
+  "filled": 8
+ },
+ "IPC|278": {
+  "need": 12,
+  "filled": 4
+ },
+ "IPC|171F": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|181": {
+  "need": 1,
+  "filled": 1
+ },
+ "Motor Vehicles Act|128": {
+  "need": 3,
+  "filled": 3
+ },
+ "IT Act|66": {
+  "need": 3,
+  "filled": 3
+ },
+ "IT Act|43": {
+  "need": 3,
+  "filled": 3
+ },
+ "IT Act|66C": {
+  "need": 53,
+  "filled": 3
+ },
+ "IT Act|66D": {
+  "need": 68,
+  "filled": 5
+ },
+ "IPC|170": {
+  "need": 9,
+  "filled": 9
+ },
+ "IPC|295A": {
+  "need": 3,
+  "filled": 3
+ },
+ "NDPS Act|21B": {
+  "need": 12,
+  "filled": 3
+ },
+ "Karnataka Police Act|80": {
+  "need": 3,
+  "filled": 1
+ },
+ "Karnataka Police Act|79": {
+  "need": 3,
+  "filled": 1
+ },
+ "IT Act|66E": {
+  "need": 10,
+  "filled": 7
+ },
+ "IPC|229A": {
+  "need": 3,
+  "filled": 2
+ },
+ "MMDR Act|41": {
+  "need": 17,
+  "filled": 0
+ },
+ "MMDR Act|21": {
+  "need": 15,
+  "filled": 9
+ },
+ "IPC|353": {
+  "need": 7,
+  "filled": 7
+ },
+ "IPC|441": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|442": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|354D": {
+  "need": 13,
+  "filled": 13
+ },
+ "IPC|211": {
+  "need": 1,
+  "filled": 1
+ },
+ "Motor Vehicles Act|134": {
+  "need": 12,
+  "filled": 12
+ },
+ "IPC|160": {
+  "need": 15,
+  "filled": 11
+ },
+ "IPC|297": {
+  "need": 2,
+  "filled": 2
+ },
+ "IPC|312": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|354C": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|224": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|146": {
+  "need": 2,
+  "filled": 2
+ },
+ "IT Act|67B": {
+  "need": 19,
+  "filled": 3
+ },
+ "IPC|287": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|292": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|506B": {
+  "need": 3,
+  "filled": 3
+ },
+ "IT Act|72": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|333": {
+  "need": 3,
+  "filled": 0
+ },
+ "IPC|327": {
+  "need": 12,
+  "filled": 12
+ },
+ "IPC|424": {
+  "need": 3,
+  "filled": 3
+ },
+ "NDPS Act|8C": {
+  "need": 16,
+  "filled": 12
+ },
+ "NDPS Act|21": {
+  "need": 3,
+  "filled": 3
+ },
+ "Motor Vehicles Act|119": {
+  "need": 3,
+  "filled": 1
+ },
+ "IPC|329": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|352": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|176": {
+  "need": 3,
+  "filled": 3
+ },
+ "IT Act|66F": {
+  "need": 3,
+  "filled": 1
+ },
+ "IPC|469": {
+  "need": 2,
+  "filled": 2
+ },
+ "Motor Vehicles Act|189": {
+  "need": 3,
+  "filled": 0
+ },
+ "Motor Vehicles Act|183": {
+  "need": 3,
+  "filled": 3
+ },
+ "Motor Vehicles Act|129": {
+  "need": 3,
+  "filled": 2
+ },
+ "IPC|283": {
+  "need": 3,
+  "filled": 3
+ },
+ "IT Act|66B": {
+  "need": 3,
+  "filled": 2
+ },
+ "IPC|470": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|473": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|472": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|268": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|289": {
+  "need": 3,
+  "filled": 3
+ },
+ "Cattle Act|5": {
+  "need": 3,
+  "filled": 3
+ },
+ "Cattle Act|4": {
+  "need": 10,
+  "filled": 0
+ },
+ "Cattle Act|12": {
+  "need": 12,
+  "filled": 0
+ },
+ "Cattle Act|7": {
+  "need": 3,
+  "filled": 0
+ },
+ "Excise Act|38A": {
+  "need": 3,
+  "filled": 1
+ },
+ "NDPS Act|22": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|503": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|390": {
+  "need": 3,
+  "filled": 3
+ },
+ "Forest Act|84": {
+  "need": 3,
+  "filled": 0
+ },
+ "Forest Act|86": {
+  "need": 3,
+  "filled": 0
+ },
+ "IPC|381": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|510": {
+  "need": 3,
+  "filled": 3
+ },
+ "Karnataka Police Act|103": {
+  "need": 3,
+  "filled": 0
+ },
+ "Arms Act|4": {
+  "need": 3,
+  "filled": 3
+ },
+ "Arms Act|251": {
+  "need": 3,
+  "filled": 0
+ },
+ "NDPS Act|22C": {
+  "need": 3,
+  "filled": 3
+ },
+ "NDPS Act|21C": {
+  "need": 3,
+  "filled": 2
+ },
+ "MMDR Act|4": {
+  "need": 15,
+  "filled": 4
+ },
+ "MMDR Act|211": {
+  "need": 3,
+  "filled": 0
+ },
+ "Karnataka Police Act|93": {
+  "need": 3,
+  "filled": 0
+ },
+ "Motor Vehicles Act|179": {
+  "need": 3,
+  "filled": 3
+ },
+ "Motor Vehicles Act|196": {
+  "need": 3,
+  "filled": 3
+ },
+ "Motor Vehicles Act|180": {
+  "need": 3,
+  "filled": 3
+ },
+ "Motor Vehicles Act|181": {
+  "need": 3,
+  "filled": 3
+ },
+ "Motor Vehicles Act|5": {
+  "need": 3,
+  "filled": 3
+ },
+ "Motor Vehicles Act|3": {
+  "need": 3,
+  "filled": 3
+ },
+ "Karnataka Police Act|113": {
+  "need": 3,
+  "filled": 0
+ },
+ "Karnataka Police Act|114": {
+  "need": 3,
+  "filled": 0
+ },
+ "Arms Act|27": {
+  "need": 3,
+  "filled": 3
+ },
+ "Motor Vehicles Act|192A": {
+  "need": 3,
+  "filled": 3
+ },
+ "Motor Vehicles Act|66": {
+  "need": 3,
+  "filled": 3
+ },
+ "IPC|153A": {
+  "need": 12,
+  "filled": 12
+ },
+ "Excise (any state)|*": {
+  "need": 58,
+  "filled": 58
+ },
+ "Gaming (any state)|*": {
+  "need": 79,
+  "filled": 31
+ }
+}

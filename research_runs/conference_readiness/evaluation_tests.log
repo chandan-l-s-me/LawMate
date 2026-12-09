@@ -1,0 +1,8 @@
+test_column_isolation_and_fold_filter (test_single_workbook.EvaluationContract.test_column_isolation_and_fold_filter) ... ok
+test_metrics_and_empty_runs (test_single_workbook.EvaluationContract.test_metrics_and_empty_runs) ... ok
+test_training_and_inference_guards (test_single_workbook.EvaluationContract.test_training_and_inference_guards) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.104s
+
+OK
