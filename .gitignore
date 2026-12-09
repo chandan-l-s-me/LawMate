@@ -11,3 +11,6 @@ __pycache__/
 integrated/demo/logs/
 research_runs/models/*/
 research_runs/matplotlib_cache/
+
+# Incomplete model downloads
+Model/*.part

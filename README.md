@@ -17,21 +17,124 @@ LawMate takes a Kannada police FIR and returns:
 3. ranked English judgments from a corpus of 4,210 Indian judgments (semantic similarity fused with section coverage),
 4. a court draft (criminal complaint or anticipatory bail) from a locally run, fine-tuned 8B model, with a facts-preserving mode.
 
-## Run the demo
+## Install and run
+
+Supported installation path: **Python 3.11**, **Node.js 22.12+**, and macOS or
+Ubuntu Linux. On Windows, use Ubuntu in **WSL2** and run all commands inside WSL;
+install Ollama inside WSL too. Native Windows setup is not covered by the launcher.
+Plan for at least **16 GB RAM** and **25 GB free disk space** for dependencies,
+model downloads and Ollama's imported model. CPU inference works but can be slow.
+These are planning estimates; Linux/WSL have not yet been tested end to end.
+
+### 1. Install system prerequisites
+
+macOS (with Homebrew installed):
 
 ```bash
-cd ~/Projects/PW26_VRB_04_LawMate
-sh integrated/demo/start_demo.sh --full   # model, backend :8000, web app :5173, 16 checks
-sh integrated/demo/stop_demo.sh           # stop (add --all to stop Ollama too)
+brew install python@3.11 node ollama tesseract tesseract-lang poppler
 ```
 
-Then set **Retrieval settings → "Use the evaluated setting (α = 0.6)"** in the app. The
-step-by-step demo guide is [integrated/demo/README.md](integrated/demo/README.md).
+Ubuntu / WSL2:
 
-**Needs on the machine:** Ollama (holds the `legal-drafter` model; registered from
-`Model/` on first run), Tesseract with Kannada (`kan`) data, poppler (`pdftoppm`,
-`pdftotext`), Node.js, and the `multilingual-e5-large` embedding model in the Hugging Face
-cache. The Python environment is `.venv-eval/` (Python 3.11).
+```bash
+sudo apt-get update
+sudo apt-get install -y git curl python3.11 python3.11-venv tesseract-ocr tesseract-ocr-kan poppler-utils lsof
+```
+
+Python 3.11 availability depends on your Ubuntu release; install it separately if
+it is not in your distribution's repositories. Install Node.js 22.12+ from
+[nodejs.org](https://nodejs.org/) and Ollama from [ollama.com](https://ollama.com/).
+Check `python3.11 --version`, `node --version`, `ollama --version`, and
+`tesseract --list-langs` (the list must contain `kan`).
+
+### 2. Download the repository and drafting model
+
+```bash
+git clone https://github.com/chandan-l-s-me/LawMate.git
+cd LawMate
+```
+
+GitHub's **Code → Download ZIP** also works; extract it and open a terminal in the
+extracted folder. The retrieval indexes, judgment corpus and report fonts are
+already included; you do **not** need to rebuild the indexes or run the notebooks.
+
+**Drafting model:** download `legal-drafting-8b-q4_k_m.gguf` (4,920,739,008 bytes)
+from the [recorded Google Drive source](https://drive.google.com/file/d/1OyNkoYMWqOlAcPrFkmUFD35_5sLqkjkW/view).
+This URL was recovered from the local file's download metadata; anonymous access
+has not yet been verified. If it requests access or is unavailable, ask the
+maintainer for a public copy, or use retrieval-only mode below. Place the file at:
+
+```text
+LawMate/Model/legal-drafting-8b-q4_k_m.gguf
+```
+
+If supplied through Google Drive, download the actual file in your browser and
+place it at that path. A Drive sharing page is not a direct model download URL.
+The installer checks this SHA-256 before using it:
+
+```text
+5050b43f04a816593b380e97cc26a00ce763789f491961874dce79f487c74236
+```
+
+### 3. Install and start
+
+```bash
+python3.11 scripts/setup.py
+sh integrated/demo/start_demo.sh
+```
+
+Setup creates `.venv-eval`, installs the pinned application dependencies, runs
+`npm ci`, and downloads `intfloat/multilingual-e5-large` into your Hugging Face
+cache. The first installation needs internet and several GB of downloads. The
+launcher imports the GGUF into Ollama as `legal-drafter`, starts the backend and
+frontend, and runs preflight checks. Open **http://localhost:5173**.
+
+If you have a direct HTTPS link to the original GGUF, setup can download it:
+
+```bash
+python3.11 scripts/setup.py --model-url 'https://YOUR-HOST/legal-drafting-8b-q4_k_m.gguf'
+```
+
+To try retrieval, FIR PDF ingestion and report export before obtaining the GGUF:
+
+```bash
+python3.11 scripts/setup.py --retrieval-only
+sh integrated/demo/start_demo.sh --retrieval-only
+```
+
+This mode skips Ollama setup. Model-generated drafting and translation remain
+unavailable unless you separately run the configured drafting model. After adding
+the GGUF, rerun setup and the launcher without `--retrieval-only`.
+
+To stop the web servers (requires `lsof`):
+
+```bash
+sh integrated/demo/stop_demo.sh
+# Also stop the local Ollama server:
+sh integrated/demo/stop_demo.sh --all
+```
+
+For the evaluated retrieval configuration, select **Retrieval settings → Use the
+evaluated setting (α = 0.6)**. Run `sh integrated/demo/start_demo.sh --full` to also
+check model translation and drafting. See [the demo guide](integrated/demo/README.md).
+
+### Troubleshooting and development
+
+- **Missing model:** obtain the exact GGUF above; the upstream Llama base model is
+  not the project's fine-tuned drafting model.
+- **Backend not ready:** inspect `integrated/demo/logs/backend.log`. The first
+  model load may take longer on a slow machine. Check available memory and retry.
+- **Missing Kannada OCR:** install the `kan` Tesseract language pack.
+- **Port occupied:** stop the existing application on ports 8000/5173 before starting.
+- **Dependency installation fails:** confirm Python 3.11 and a supported platform.
+  The installer stops on errors; rerun it after fixing the reported prerequisite.
+
+For development, start the backend with
+`LAWMATE_PYTHON="$PWD/.venv-eval/bin/python" sh integrated/backend/run_local.sh`
+and run `npm run dev` inside `integrated/frontend` in a second terminal.
+`requirements-runtime.txt` contains the app's direct dependency pins;
+`requirements.txt` adds optional research/training dependencies. MLX training is
+limited to Apple Silicon. Offline reranker models are not required by the app.
 
 ## Folder layout
 

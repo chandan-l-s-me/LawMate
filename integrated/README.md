@@ -63,17 +63,15 @@ traineddata, plus `pypdf` and `python-multipart` in the venv.
 
 ## Running it
 
-Two processes. Backend first — it loads ~2.2 GB of model and index, so give it a
-few seconds before the first request.
+For a fresh clone, follow the [installation guide](../README.md#install-and-run).
+It covers model downloads, system packages and the Python/frontend environments.
+After setup:
 
 ```bash
-# terminal 1
-cd integrated/backend
-../../.venv/bin/uvicorn app:app --reload --port 8000
-
-# terminal 2
-cd integrated/frontend
-npm run dev          # http://localhost:5173
+# From the repository root:
+sh integrated/demo/start_demo.sh
+# Or, without the drafting model:
+sh integrated/demo/start_demo.sh --retrieval-only
 ```
 
 The UI opens with five real FIRs from the corpus loaded as one-click samples, so the
@@ -118,7 +116,8 @@ slider in the UI because the right value is an open question — see below.
 
 ## Setup
 
-Two one-off steps before first use, in this order:
+The corpus and indexes below are already committed. These steps are only needed
+when rebuilding artifacts after changing the underlying data:
 
 1. `build_case_corpus.py` writes `artifacts/case_corpus.pkl`, the judgment corpus the
    service searches: the case module's 2,122 searchable ILPCSR judgments plus 2,088 added

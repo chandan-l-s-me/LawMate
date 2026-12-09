@@ -1,0 +1,17 @@
+# Application dependencies, pinned to the working Python 3.11 environment.
+# Research and Apple-only fine-tuning packages are in requirements.txt.
+fastapi==0.163.2
+uvicorn==0.54.0
+python-multipart==0.0.34
+pypdf==7.1.0
+python-docx==1.2.0
+requests==2.34.2
+fpdf2==2.9.0
+uharfbuzz==0.57.0
+sentence-transformers==6.3.0
+transformers==5.23.0
+torch==2.15.0
+numpy==2.4.6
+pandas==3.1.1
+faiss-cpu==1.16.0
+scikit-learn==1.9.1
