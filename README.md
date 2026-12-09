@@ -59,10 +59,10 @@ extracted folder. The retrieval indexes, judgment corpus and report fonts are
 already included; you do **not** need to rebuild the indexes or run the notebooks.
 
 **Drafting model:** download `legal-drafting-8b-q4_k_m.gguf` (4,920,739,008 bytes)
-from the [recorded Google Drive source](https://drive.google.com/file/d/1OyNkoYMWqOlAcPrFkmUFD35_5sLqkjkW/view).
-This URL was recovered from the local file's download metadata; anonymous access
-has not yet been verified. If it requests access or is unavailable, ask the
-maintainer for a public copy, or use retrieval-only mode below. Place the file at:
+from the [LawMate model download on Google Drive](https://drive.google.com/file/d/1ji2K5QHOKBvyw9nmbqlu_n-vNVzbDo9t/view).
+Download the file using the download button. If Google Drive requests access,
+contact the maintainer; retrieval-only mode below works without this file.
+Place the downloaded file at:
 
 ```text
 LawMate/Model/legal-drafting-8b-q4_k_m.gguf
